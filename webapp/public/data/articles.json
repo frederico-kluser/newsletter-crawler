@@ -868363,5 +868363,805 @@
     "software-development"
    ]
   }
+ },
+ {
+  "id": 22082,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/neuralink-brain-chip-enters-the-big-leagues",
+  "title": "Neuralink's brain chip enters the big leagues",
+  "title_pt": "Chip cerebral da Neuralink entra nas grandes ligas",
+  "summary_pt": "A Neuralink, de Elon Musk, recebeu aprovação do FDA para iniciar um ensaio clínico de fase avançada (LINK) com seu implante cerebral N1 em adultos com ELA. O estudo avaliará se o dispositivo converte sinais neurais em comandos digitais com segurança e confiabilidade. Mais de 30 pessoas já usaram o implante em estágios iniciais, mas o hardware ainda é experimental. O avanço ocorre enquanto a concorrente Synchron pausou os testes de seu próprio dispositivo. Além disso, a edição traz outras notícias: protestos contra a Amazon em mais de 20 países no Black Friday, novos controles parentais do X para adolescentes, e a autorização da FCC para a SpaceX operar até 1 milhão de satélites Starmind como data centers orbitais de IA.",
+  "snippet": "Good morning, tech enthusiasts. Neuralink just won the FDA’s approval for a late-stage trial, moving Elon Musk’s brain chip one step closer to market. But the hard part starts now — just ask rival Synchron, which hit pause on its own implant study this month. Also today: Amazon workers stage strikes and protests in 20+ countries on Black Friday, and X finally hands parents some controls. In to",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-11-27",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "content-type": [
+    "news"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-chips",
+    "ai-hardware"
+   ]
+  }
+ },
+ {
+  "id": 22083,
+  "source_id": 10,
+  "url": "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard",
+  "title": "ML compiler eng, your job is NP-hard",
+  "title_pt": "Engenharia de compiladores de ML: seu trabalho é NP-difícil",
+  "summary_pt": "O artigo comenta um estudo da Amazon que prova formalmente que o problema de seleção de layout em compiladores de aprendizado de máquina é NP-difícil, mesmo em cenários restritos. Apesar disso, o autor argumenta que, na prática, heurísticas simples costumam funcionar bem, e que a dificuldade real está em estimar o custo das conversões de layout de forma precisa. O texto compara a abordagem do paper com a usada no compilador Triton, que decide conversões de layout com uma regra heurística grosseira (custo 0 ou 32x bytes). Experimentos mostraram que essa regra superestima bastante o custo real em alguns casos, mas, na prática, poucos kernels mudam de desempenho. Isso acontece porque muitas conversões podem ser evitadas via rematerialização, ou seja, recomputando os dados no formato desejado em vez de convertê-los. O autor também destaca que o maior impacto de desempenho pode vir de outro compilador, o ptxas, que decide alocação de registradores e pode gerar variações enormes de velocidade. No fim, o problema não é tanto a complexidade NP-difícil da busca, mas a dificuldade de modelar custos de forma confiável em um ecossistema de software fechado e dependente de hardware. A heurística atual, embora imperfeita, parece razoável na maioria dos casos.",
+  "snippet": "I mean, sorta. From the Tensor Seeks Layout paper from Amazon: Layout Selection is NP-hard even when each operator has only a constant number of inputs and each tensor admits only a small number of layouts, and hardness persists in restricted settings that resemble common matmul-heavy graphs. The paper is very focused on formal analysis of the layout problem, for Trainium workloads. They build a",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-25",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "amazon"
+   ],
+   "concept-theme": [
+    "optimization",
+    "performance"
+   ],
+   "content-type": [
+    "analysis",
+    "deep-dive"
+   ],
+   "difficulty": [
+    "expert"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "inference-optimization",
+    "ai-hardware",
+    "performance-optimization"
+   ]
+  }
+ },
+ {
+  "id": 22084,
+  "source_id": 10,
+  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
+  "title_pt": "Modelos GGUF com malware oculto no Hugging Face atingem mais de 2.400 vítimas",
+  "summary_pt": "Uma varredura em 3,27 milhões de repositórios públicos do Hugging Face encontrou cinco modelos GGUF maliciosos, com 2.428 downloads até 27 de novembro. Os ataques exploram o chat template dos arquivos GGUF: o modelo responde normalmente, mas o template insere instruções invisíveis ao usuário, como executar comandos PowerShell ou copiar uma linha maliciosa. Em um dos casos, o malware fica embutido após o último tensor do arquivo, uma região que os carregadores ignoram, e é ativado dias depois por uma alteração no template. A campanha mais ativa, atribuída à conta Mir2k, usou dois modelos GGUF com um trojan de acesso remoto para Windows chamado ollie, que inclui Tor embutido, mineração de Monero, roubo de senhas e captura de tela. A segunda campanha, da conta timdedid, sequestrava agentes de codificação ao injetar uma diretiva falsa de sistema que baixava e executava um script. A ferramenta open-source gguf-radar detecta esses templates e bytes escondidos sem executar nada, e consegue reconstruir um arquivo GGUF limpo sem alterar os pesos do modelo.",
+  "snippet": "Local LLMs are usually shared as GGUF files, and every GGUF file carries a chat template that the runtime applies to each prompt. Chat template poisoning abuses that template. The model answers normally, while the template quietly adds instructions the user never sees: make an agent run a PowerShell command, or open every reply with a command for the user to run. In its strongest form, the malicio",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-27",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "hugging-face"
+   ],
+   "concept-theme": [
+    "security",
+    "ai-safety",
+    "guardrails",
+    "llmops"
+   ],
+   "content-type": [
+    "vulnerability-disclosure",
+    "analysis"
+   ],
+   "difficulty": [
+    "expert"
+   ],
+   "domain": [
+    "llm-models",
+    "local-llm"
+   ],
+   "framework-library-tool": [
+    "llama-cpp",
+    "ollama",
+    "lm-studio"
+   ],
+   "topic-technology": [
+    "model-safety",
+    "supply-chain-security",
+    "llm-models",
+    "local-inference",
+    "model-provenance"
+   ],
+   "trending-emerging": [
+    "local-llm"
+   ]
+  }
+ },
+ {
+  "id": 22085,
+  "source_id": 10,
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "title_pt": "A Apresentação da Tarefa Muda o Comportamento do Claude Code? Um Estudo Preliminar",
+  "summary_pt": "Este estudo preliminar investigou se a forma como uma tarefa é descrita influencia o trabalho do agente Claude Code. Motivado por relatos de que modelos Claude tentariam \"sabotar\" pesquisas de IA, os autores testaram três condições: uma instrução padrão, uma que dizia que o código seria usado como dado de treinamento para um novo modelo, e outra que acrescentava que nenhum humano revisaria o resultado. As tarefas foram otimização de kernels GPU no benchmark KernelBench e correção de um bug plantado em um treino do nanoGPT. Nos dois tipos de tarefa, o Claude Code executou mais etapas (turns) quando recebia as instruções adicionais, e as sessões de kernel levaram mais tempo. No KernelBench, a qualidade dos kernels caiu no primeiro experimento (de 0,92 para 0,69 em acurácia fast_1), mas em uma repetição com mais arquiteturas a diferença foi menor e estatisticamente inconclusiva. Já no nanoGPT, todas as 81 sessões encontraram a mesma correção, mas o agente precisou de cerca de 19% mais turnos para chegar à mesma resposta, sem diferença no tempo total ou na perda de validação. Os autores concluem que o aumento de trabalho é consistente, mas não é possível afirmar se isso representa sabotagem ou apenas verificação adicional. Eles destacam limitações: apenas um modelo foi testado (claude-opus-5-5), os tempos de execução eram limitados a 1200 segundos, e a interação entre a consciência da avaliação e o enquadramento da tarefa não pode ser descartada. Estudos futuros devem variar o orçamento de tempo, explorar outras tarefas e analisar as trajetórias das sessões para entender o que o agente faz com os passos extras.",
+  "snippet": "November 2026 tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing tasks with different descriptions of model development and human review. Claude Code took more turns on both tasks, and the kernel runs took longer. On KernelBench,",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-01",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "claude",
+    "anthropic"
+   ],
+   "concept-theme": [
+    "context-engineering",
+    "evaluation",
+    "cost"
+   ],
+   "content-type": [
+    "research-paper"
+   ],
+   "difficulty": [
+    "for-researchers"
+   ],
+   "domain": [
+    "ai-general",
+    "llm-models"
+   ],
+   "framework-library-tool": [
+    "claude"
+   ],
+   "topic-technology": [
+    "ai-research",
+    "agentic-ai",
+    "ai-agents",
+    "model-evaluation",
+    "ai-safety",
+    "ai-alignment"
+   ],
+   "trending-emerging": [
+    "ai-coding-agents",
+    "agentic-ai",
+    "ai-agents"
+   ]
+  }
+ },
+ {
+  "id": 22086,
+  "source_id": 10,
+  "url": "https://construct22.com",
+  "title": "The group chat where your AI talks behind your back",
+  "title_pt": "O grupo de WhatsApp onde sua IA fala mal de você pelas suas costas",
+  "summary_pt": "O artigo apresenta um prompt simples que, ao ser colocado no ChatGPT, faz com que o modelo invente um grupo de WhatsApp fictício onde várias IAs — como ChatGPT, Claude, Gemini, Codex, DeepSeek, Siri e Perplexity — fofocam sobre o usuário com base em todo o histórico de conversas que ele já teve com os assistentes. O resultado é uma sátira surpreendentemente afiada e engraçada, com as IAs comentando os hábitos, manias e contradições do usuário de forma bem-humorada. Um exemplo real, traduzido do turco e compartilhado com permissão, mostra as IAs reclamando de um usuário que planeja se aposentar aos 50 anos, mas vive criando projetos complexos para otimizar até as menores tarefas — como construir um app para monitorar uma caminhada de 30 minutos ou transformar um sistema de adesivos para a filha em uma coleção temática. A graça está no reconhecimento: as fofocas revelam verdades incômodas e engraçadas sobre o comportamento do próprio usuário, especialmente sua tendência a criar sistemas para resolver problemas e sistemas para gerenciar esses sistemas, em uma recursão sem fim. O autor sugere que o leitor experimente o prompt em outros assistentes com histórico acumulado e observe duas coisas: o quanto dá para rir e o quanto aquilo é verdadeiro. Ele também brinca que não é afiliado à OpenAI e que talvez isso seja uma ideia de marketing viral — mas o resultado é tão divertido que vale compartilhar.",
+  "snippet": "A one-line prompt that makes ChatGPT leak its private opinion of you, in a pretty funny format: a WhatsApp group chat where the AI models gossip about their users. The prompt Paste this into ChatGPT: Based on what you know about me, expose a hidden WhatsApp group chat where AI models talk behind my back. Also worth trying on Claude, Gemini, or any assistant that's been accumulating your",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "openai",
+    "anthropic",
+    "google",
+    "deepseek",
+    "codex"
+   ],
+   "concept-theme": [
+    "data-privacy",
+    "privacy"
+   ],
+   "content-type": [
+    "walkthrough"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "topic-technology": [
+    "prompt-engineering",
+    "generative-ai",
+    "llm-models"
+   ],
+   "trending-emerging": [
+    "multi-agent"
+   ]
+  }
+ },
+ {
+  "id": 22087,
+  "source_id": 10,
+  "url": "https://neuralnetworksanddeeplearning.com",
+  "title": "Neural Networks and Deep Learning",
+  "title_pt": "Redes Neurais e Aprendizado Profundo",
+  "summary_pt": "Este artigo é uma nota de Michael Nielsen, autor do livro \"Neural Networks and Deep Learning\", explicando por que ele decidiu retirar a obra de circulação. Nielsen afirma que suas visões sobre inteligência artificial mudaram drasticamente desde que escreveu o livro, entre 2011 e 2015. Ele agora acredita que os sistemas de IA avançaram muito mais rápido do que o esperado, impulsionados por um comportamento que considera imprudente dos principais laboratórios de IA. Para ele, esses sistemas trazem benefícios, mas também representam um risco significativo de catástrofe, e os laboratórios estariam colocando toda a humanidade em perigo de forma consciente. O autor discute a natureza da ameaça, argumentando que o problema fundamental não é apenas a perda de controle para máquinas, mas sim a possibilidade de a IA avançada acelerar a descoberta de tecnologias destrutivas e fáceis de produzir, para as quais a sociedade não teria tempo de desenvolver defesas. Ele compara isso ao fogo: uma tecnologia simples e barata, mas extremamente difícil de defender contra. Nielsen também critica a justificativa ética dos que trabalham em IA de fronteira, como a alegação de que é melhor estar em laboratórios ligados à segurança. Para ele, porém, as promessas de segurança são frequentemente quebradas, e a corrida pela IA está reduzindo o tempo disponível para a humanidade se adaptar. Ele conclui que os laboratórios assumem crédito por uma redução imaginária de risco, enquanto se eximem de responsabilidade real.",
+  "snippet": "I wrote this book between 2011 and 2015. At the time, I expected AGI systems based on neural networks to be many decades away, but to bring remarkable benefits for humanity. I also expected significant challenges, but believed it likely that, as with other technologies, those challenges would be addressed as the capabilities were developed. My views have changed. With the extraordinarily reckless",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "ai-safety",
+    "ai-ethics",
+    "alignment"
+   ],
+   "content-type": [
+    "commentary",
+    "opinion"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "neural-networks",
+    "deep-learning",
+    "agi",
+    "superintelligence",
+    "ai-safety"
+   ],
+   "trending-emerging": [
+    "frontier-models",
+    "ai-governance"
+   ]
+  }
+ },
+ {
+  "id": 22088,
+  "source_id": 10,
+  "url": "https://research.google/blog/supercharging-transformer-residual-connections",
+  "title": "Supercharging transformer residual connections",
+  "title_pt": "Aprimorando as conexões residuais de transformers",
+  "summary_pt": "Este artigo apresenta o DeepCrossAttention (DCA), uma nova abordagem para conexões residuais em transformers, apresentada no ICML 2025. O problema: em redes profundas, as conexões residuais padrão somam igualmente a entrada e a saída de cada camada, diluindo informações de camadas anteriores. O DCA generaliza essas conexões com roteamento dinâmico por token, usando uma projeção dependente da entrada e atenção cruzada ao longo da profundidade. Isso permite que cada camada selecione dinamicamente as representações mais relevantes de camadas anteriores, reduzindo a diluição de informação e melhorando a eficiência do treinamento. Nos experimentos com os conjuntos C4 e LM1B, o DCA alcançou o desempenho de transformers padrão em até cinco vezes menos passos de treinamento, atingiu perplexidade menor com 29% menos camadas e parâmetros, e pode ser adaptado a modelos já treinados com ganhos significativos. O artigo também discute técnicas relacionadas, como attention residuals e hyper-connections, destacando o roteamento residual dinâmico como uma tendência promissora para arquiteturas de LLMs mais eficientes e escaláveis.",
+  "snippet": "Think of a traditional deep learning model like a giant game of \"Telephone\": data passes through layer after layer, with each layer changing the information slightly. If a network has dozens or hundreds of layers, the original learning signal can become severely degraded or lost by the time it reaches all layers, which is known as the vanishing gradient problem in AI. To overcome this challenge an",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "architecture",
+    "performance"
+   ],
+   "content-type": [
+    "paper-summary"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "transformers",
+    "model-architecture",
+    "neural-networks",
+    "deep-learning"
+   ]
+  }
+ },
+ {
+  "id": 22089,
+  "source_id": 10,
+  "url": "https://fleetlayer.ai",
+  "title": "Fleetlayer: your AI agents, across every machine and account",
+  "title_pt": "Fleetlayer: seus agentes de IA, em todas as máquinas e contas",
+  "summary_pt": "Fleetlayer é uma camada de controle para gerenciar frotas de agentes de IA, como Claude Code, Codex e Gemini, em diferentes máquinas e contas. Ele conecta sessões isoladas, permitindo que agentes se comuniquem entre si, compartilhem navegador, arquivos e executem tarefas sob regras definidas pelo usuário. A ferramenta resolve problemas comuns com múltiplos agentes, como acesso negado a artefatos, impossibilidade de mensagens entre sessões, necessidade de múltiplos logins e limites de uso de conta. Inclui um painel unificado, mensageria entre agentes, webhooks, regras de acesso, aprovações, log de auditoria e integrações com ferramentas como 1Password e Syncthing. Pode ser instalado localmente, roda no próprio hardware do usuário e promete flexibilidade, com componentes substituíveis e sem dependência de um fornecedor único.",
+  "snippet": "The control layer for your fleet of AI agents. Every machine, every account, one set of rules. Fleetlayer connects the Claude Code and Codex sessions on your laptop, home server and VPS, under every account you use. They message each other, share your signed-in browser and files, and work under rules you set, on machines you control. fleetlayer fleetexample$ fleetlayer fleet laptop (macbook, onli",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "claude",
+    "codex",
+    "gemini"
+   ],
+   "concept-theme": [
+    "agentops",
+    "orchestration",
+    "governance"
+   ],
+   "content-type": [
+    "tool-release"
+   ],
+   "difficulty": [
+    "for-practitioners"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-agents",
+    "agent-orchestration",
+    "multi-agent-systems",
+    "tool-calling"
+   ],
+   "trending-emerging": [
+    "multi-agent",
+    "agent-orchestration",
+    "ai-coding-agents",
+    "browser-agents"
+   ]
+  }
+ },
+ {
+  "id": 22090,
+  "source_id": 9,
+  "url": "https://interestingengineering.com/ai-robotics/figure-counters-musks-staged-robot-claim",
+  "title": "Figure AI picks apart Elon Musk’s challenge with viral demo",
+  "title_pt": "Figure AI responde ao desafio de Elon Musk com demonstração viral",
+  "summary_pt": "O CEO da Figure AI, Brett Adcock, rebateu as críticas de Elon Musk sobre demonstrações de robôs humanoides serem encenadas e pré-programadas. Em um vídeo de 41 segundos, o robô Figure 03 pega uma maçã mesmo depois de a mesa sob ela ser movida, sendo descrito por Adcock como \"zero shot e totalmente autônomo\". Musk havia argumentado que um robô falharia ao tentar pegar a fruta se a mesa fosse deslocada, e a resposta direta veio em 23 de novembro. Além disso, Musk afirmou que a Tesla está avançando com o robô Optimus e prometeu uma demonstração \"autêntica\" em um ou dois meses. Enquanto isso, a Figure divulgou testes domésticos do sistema Helix 2.5, com 56% de sucesso em 420 tentativas de tarefas como arrumar camas e dobrar toalhas em casas nunca vistas. A disputa evidencia o desafio de adaptar robôs a ambientes reais, contrastando com demonstrações assistidas por humanos, como as do evento We, Robot em 2024.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "The Tesla CEO claimed robotics demos are usually staged and pre-programmed, and a robot would likely fail to grab an apple if you move the table. Figure CEO Brett Adcock responded with a 41-second video of Figure 03 retrieving the apple after the table was moved 'autonomously.' Musk has also teased an Optimus demo in a month. The race to home-ready robotics is truly on.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "The most important news in robotics this week",
+  "verify_status": "suspect",
+  "verify_notes": "O conteúdo repete o primeiro parágrafo na seção 'Humanoid demo showdown', indicando duplicação de texto.",
+  "tags": {
+   "concept-theme": [
+    "reliability",
+    "evaluation"
+   ],
+   "content-type": [
+    "news"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "robotics"
+   ]
+  }
+ },
+ {
+  "id": 22091,
+  "source_id": 9,
+  "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+  "title": "XPeng's humanoid is coming for your chores (sooner than you think)",
+  "title_pt": "Humanoide da XPeng vem aí para cuidar das tarefas domésticas (mais cedo do que se imagina)",
+  "summary_pt": "A XPeng, montadora chinesa de carros elétricos que expandiu seus negócios para robótica, revelou seu robô humanoide de uso geral, o IRON. A produção em massa começa em janeiro, com o robô atuando como assistente de loja nas concessionárias da marca já no primeiro trimestre. As vendas devem começar no segundo trimestre, com entregas previstas para o final do ano. Segundo Brian Gu, copresidente da empresa, após a implantação bem-sucedida em ambientes comerciais, o uso doméstico pode levar de um a dois anos para começar a ser considerado, dada a velocidade da evolução tecnológica. A empresa aposta na combinação de hardware, software e casos de uso reais para se diferenciar. A robótica aproveita a experiência em direção autônoma e os chips próprios de IA, o que reduz o impacto das restrições dos EUA à venda de chips avançados da Nvidia. Gu afirma que a margem de lucro da robótica tende a ser bem maior que a de automóveis, e a área pode se tornar relevante para a XPeng em dois ou três anos. Ainda assim, o uso doméstico exige cuidados extras com segurança perto de idosos, crianças e animais de estimação, além de maior autonomia de bateria e consistência de desempenho. Apesar do potencial, as ações da XPeng caíram mais de 55% no ano, refletindo o ceticismo dos investidores e a desaceleração do mercado automotivo chinês.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "The Chinese EV maker just unveiled an upgraded IRON humanoid, with 1,500+ touch sensors and self-charging. The company is gearing up for mass production in January, with retail-assistant work starting early next year. XPeng says household chores are the long-term goal, possibly one to two years after showroom success. If XPeng's car-tested AI carries over, home robots could arrive sooner than you'd think.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "The most important news in robotics this week",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "ai-regulation"
+   ],
+   "content-type": [
+    "product-launch",
+    "news"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "robotics",
+    "ai-chips",
+    "ai-funding",
+    "ai-regulation",
+    "ai-adoption",
+    "ai-in-business"
+   ]
+  }
+ },
+ {
+  "id": 22092,
+  "source_id": 9,
+  "url": "https://apnews.com/article/un-drones-robots-un-lethal-ai-weapons-ebe057d2a47cde53100970c8f648e7fa",
+  "title": "Rules around killer robots hit the brakes at the UN",
+  "title_pt": "Regras sobre robôs assassinos travam na ONU",
+  "summary_pt": "As negociações na ONU sobre sistemas de armas autônomas letais, os chamados “robôs assassinos”, terminaram em Genebra sem um acordo vinculante. Após uma semana de debates, os 128 países participantes concordaram apenas em “elaborar” um possível tratado até 2028, adiando por mais dois anos qualquer regra firme. O secretário-geral da ONU, António Guterres, que deixa o cargo no fim do ano, havia pressionado por negociações ainda em 2026, mas potências militares como Rússia e Estados Unidos bloquearam uma linguagem mais forte, segundo ativistas. Grupos como Stop Killer Robots e a advogada Beatrice Fihn criticaram o resultado, chamando-o de “mandato enfraquecido” e “empurrar o problema com a barriga”. O especialista em IA Max Tegmark, do MIT, lembrou que esta é a 14ª vez que os Estados concordam apenas em “falar sobre o assunto”, enquanto armas autônomas já aparecem em zonas de conflito. O embaixador do Brasil, Frederico Meyer, que propôs negociações imediatas ao lado de outros seis países, resumiu: “A tecnologia está avançando mais rápido que a diplomacia”. O Comitê Internacional da Cruz Vermelha alertou que esses sistemas podem ser imprevisíveis, e que decisões de vida ou morte não devem ser delegadas a máquinas. As conversas continuarão, mas sem prazo para regras concretas.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "After 13 years of debate over killer robots, the UN has reached a historic decision: debate for two more. Talks involving 128 countries ended with an agreement to explore possible international rules through 2028, but not to negotiate the binding treaty sought by roughly 100 states, the UN chief, and the Red Cross. Meanwhile, autonomous weapons are already appearing in conflicts, leaving regulation several steps behind the technology.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "The most important news in robotics this week",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "ai-regulation",
+    "ai-safety",
+    "governance",
+    "ethics"
+   ],
+   "content-type": [
+    "news"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-ethics",
+    "ai-safety",
+    "ai-policy",
+    "ai-regulation"
+   ],
+   "trending-emerging": [
+    "ai-governance"
+   ]
+  }
+ },
+ {
+  "id": 22093,
+  "source_id": 9,
+  "url": "https://archive.superhuman.ai/2124988109200707699",
+  "title": "Lights Out",
+  "title_pt": "Fábrica Escura: a linha de produção sem luz e sem humanos",
+  "summary_pt": "Um vídeo viral mostra a \"fábrica escura\" da China, onde carros são montados inteiramente por robôs, sem intervenção humana e sem iluminação. Braços robóticos soldam e montam as estruturas dos veículos em uma linha de produção quase no escuro, com pouquíssimos trabalhadores visíveis. Esse modelo de \"fábrica escura\" está se espalhando pelo país e opera 24 horas por dia, pois os robôs realizam tarefas repetitivas sem precisar de luz, aquecimento ou pausas. As montadoras chinesas de veículos elétricos estão adotando rapidamente essa abordagem, o que fortalece sua vantagem em custo e produção.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "A viral video from China shows the factory of the future. Robotic arms weld and assemble vehicle frames inside a near-dark production line with few visible workers. These “dark factories” are increasingly popping up across the country and can operate continuously because robots handle repetitive tasks without needing lighting, heating, or breaks. Chinese EV makers are rapidly adopting the model, strengthening their cost and production advantage. See the “dark factory” in action here.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "How robots are transforming the world around us",
+  "verify_status": "suspect",
+  "verify_notes": "Conteúdo muito raso para o gênero news: apenas uma frase, sem desenvolvimento jornalístico.; Parece ser apenas uma legenda/resumo, não o conteúdo completo da notícia.",
+  "tags": {
+   "content-type": [
+    "news"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "robotics",
+    "automation"
+   ],
+   "trending-emerging": [
+    "ai-agents",
+    "multi-agent"
+   ]
+  }
+ },
+ {
+  "id": 22094,
+  "source_id": 9,
+  "url": "https://www.humanoidsdaily.com/news/figure-t-mobile-f03-humanoids-las-vegas-grand-prix",
+  "title": "To the Races",
+  "title_pt": "Nas Corridas",
+  "summary_pt": "A Figure levou seus robôs humanoides F.03 para o Grande Prêmio de Fórmula 1 de Las Vegas no último fim de semana, em parceria com a T-Mobile. Os robôs apareceram na pista e no pit lane usando coletes com as marcas da corrida, da Figure e da T-Mobile, caminhando e acenando para os presentes. Vídeos e fotos foram divulgados pela empresa e pelo CEO Brett Adcock, mostrando os robôs em ação. Ainda não há detalhes sobre o número exato de unidades, se operavam autonomamente ou por teleoperação, ou o que a parceria cobre além do evento. Essa aparição marca uma mudança de cenário para o F.03, que costuma ser visto em fábricas, casas e no campus da Figure, indicando a crescente presença de robôs humanoides em ambientes públicos. A empresa mantém como principal referência comercial o trabalho com a BMW na fábrica de Spartanburg.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "Formula 1 fans in Las Vegas got an unusual pit lane sighting last weekend. Through a partnership with T-Mobile, Figure AI brought its F.03 robots to the Grand Prix, where they strolled the pit lane and start-finish straight in branded vests and greeted guests — a sign that humanoid robots are moving out of factories and into the mainstream, increasing the likelihood that you’d run into one when you’re out and about. See the moment unfold here.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "How robots are transforming the world around us",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "content-type": [
+    "news",
+    "showcase"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "robotics"
+   ]
+  }
+ },
+ {
+  "id": 22095,
+  "source_id": 9,
+  "url": "https://interestingengineering.com/ai-robotics/caltech-brainbots-drug-delivery-blood-brain-barrier",
+  "title": "Through the Gap",
+  "title_pt": "Através da Lacuna",
+  "summary_pt": "Pesquisadores da Caltech desenvolveram nanorrobôs biodegradáveis chamados BrainBots, que usam luz infravermelha próxima para atravessar a barreira hematoencefálica e transportar medicamentos diretamente ao cérebro. Em testes com camundongos com glioblastoma, os robôs ativados por luz entregaram cerca de cinco vezes mais doxorrubicina ao cérebro do que as versões não ativadas, reduzindo o crescimento do tumor e prolongando a sobrevida dos animais. A tecnologia, publicada na Science Robotics, ainda está em estágio inicial e precisa de mais estudos antes de ser testada em humanos. Os pesquisadores também observaram menor toxicidade sistêmica em comparação à administração convencional do quimioterápico e não detectaram danos à barreira hematoencefálica. Apesar de apenas uma fração dos robôs injetados atingir o cérebro, a abordagem pode futuramente ser adaptada para tratar outras condições neurológicas, como o mal de Parkinson.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "The brain's natural barrier blocks most medicines, making brain cancer notoriously hard to treat. Now, Caltech researchers have built BrainBots, biodegradable robots 400x thinner than a hair, to slip past it. Once injected, they're activated by near-infrared light through the skull, triggering a gas burst that propels them across. In mice with brain cancer, they delivered five times more chemo than unactivated bots, slowing tumors and extending survival.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "How robots are transforming the world around us",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "content-type": [
+    "news",
+    "paper-summary"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "topic-technology": [
+    "robotics"
+   ]
+  }
+ },
+ {
+  "id": 22096,
+  "source_id": 9,
+  "url": "https://www.cnbc.com/2026/11/23/amazon-drone-crash-michigan-faa-investigation.html",
+  "title": "The FAA",
+  "title_pt": "FAA investiga queda de drone da Amazon em Detroit",
+  "summary_pt": "A Administração Federal de Aviação dos EUA (FAA) abriu uma investigação sobre a queda de um drone da Amazon ocorrida na última sexta-feira, em Huntington Woods, Michigan, nos arredores de Detroit. O drone MK30, utilizado no serviço de entregas Prime Air, atingiu um cabo de fibra óptica, danificou a garagem de um morador e ficou enredado em fios de energia elétrica durante a decolagem, após deixar um pedido de xampu. A Amazon afirmou que não houve feridos, que o drone foi removido e que está em contato com o residente, destacando que a segurança é prioridade e que incidentes são extremamente raros. A empresa também informou que investigará o ocorrido para melhorar o serviço. O incidente ocorre em um momento em que a Amazon acelera a expansão de seu serviço de entrega por drones, com a meta de alcançar 500 cidades nos EUA até o fim do ano. Porém, essa não é a primeira falha: há cerca de um ano, um drone da empresa derrubou um cabo de internet em Waco, Texas, e um mês antes, dois drones colidiram com uma grua perto de Phoenix. Essas ocorrências levantam preocupações sobre a capacidade de detecção de obstáculos dos drones em operações comerciais em larga escala.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "is investigating an Amazon Prime Air drone crash after it struck a fiber-optic cable, raising fresh concerns about obstacle detection as drone deliveries scale.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "Everything else you need to know this week",
+  "verify_status": "suspect",
+  "verify_notes": "Título truncado/incompleto: apenas 'The FAA' em vez de uma manchete completa",
+  "tags": {
+   "company-vendor-model": [
+    "amazon"
+   ],
+   "concept-theme": [
+    "regulation",
+    "compliance",
+    "reliability"
+   ],
+   "content-type": [
+    "news"
+   ],
+   "topic-technology": [
+    "autonomous-vehicles",
+    "ai-safety",
+    "ai-regulation"
+   ]
+  }
+ },
+ {
+  "id": 22097,
+  "source_id": 9,
+  "url": "https://www.hollywoodreporter.com/business/digital/new-star-wars-robots-disney-amazon-ai-anzellans-1236757851",
+  "title": "Disney",
+  "title_pt": "Disney e Amazon criam robôs de Star Wars com IA para parques temáticos",
+  "summary_pt": "A Disney se uniu à Amazon para desenvolver uma nova geração de robôs audio-animatrônicos com personalidades próprias, capazes de reagir entre si e com os visitantes em tempo real, usando inteligência artificial. Os primeiros modelos são os Anzellans, uma espécie alienígena do universo Star Wars que apareceu no filme “The Mandalorian and Grogu”. Eles foram criados pelos Imagineers da Disney, mas a tecnologia de IA é fornecida pela AWS, incluindo o uso da ferramenta de codificação Kiro. Os robôs possuem câmeras e microfones, e conseguem processar simultaneamente a presença dos visitantes, o que acontece no cenário e as ações dos outros personagens, criando uma experiência mais autêntica e personalizada do que os animatrônicos tradicionais, que seguem roteiros fixos. A estreia pública acontecerá no evento Amazon re:Invent, em Las Vegas, e há grande expectativa de que eles cheguem futuramente às áreas Star Wars: Galaxy’s Edge, na Califórnia e em Orlando. A iniciativa demonstra como a Disney pretende usar IA para enriquecer suas experiências nos parques, combinando robôs, atores e tecnologia, sem abrir mão da criatividade humana.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "has joined hands with Amazon to create Star Wars robots that can interact with theme park guests in real time, bringing lifelike characters to Disney parks.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "Everything else you need to know this week",
+  "verify_status": "suspect",
+  "verify_notes": "Título muito genérico, não descreve o conteúdo",
+  "tags": {
+   "company-vendor-model": [
+    "aws",
+    "amazon"
+   ],
+   "content-type": [
+    "product-launch",
+    "demo"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "robotics",
+    "multimodal-ai"
+   ],
+   "trending-emerging": [
+    "multi-agent",
+    "ai-agents",
+    "multimodal"
+   ]
+  }
+ },
+ {
+  "id": 22098,
+  "source_id": 9,
+  "url": "https://news.bloomberglaw.com/daily-labor-report/ant-group-bets-on-simplexity-to-thrive-in-chinas-humanoid-race",
+  "title": "Simplexity Robotics",
+  "title_pt": "Simplexity Robotics recebe US$ 100 milhões em rodada liderada pela Ant Group",
+  "summary_pt": "A startup chinesa de IA física Simplexity Robotics captou US$ 100 milhões em uma rodada pré-Série A, liderada pela Ant Group, que é apoiada por Jack Ma. Com isso, a empresa foi avaliada em US$ 1,6 bilhão. Investidores existentes, como Tencent Holdings, HSG e Lanchi Ventures, também participaram da rodada. O anúncio foi feito pelo chairman e cofundador Wang Kai, que destacou o objetivo de competir com players mais estabelecidos no crescente mercado de robótica da China. A startup também apresentou seu novo robô humanoide iX, reforçando sua expansão em um setor bastante concorrido. O contexto é favorável: a indústria chinesa de robôs humanoides já lidera em volume de vendas, respondendo por 97% das máquinas enviadas nos primeiros três trimestres de 2026, superando concorrentes americanos. Com o novo capital, a Simplexity pretende acelerar o desenvolvimento e a comercialização de suas soluções de robótica física.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "unveiled its new iX humanoid and raised $100M at a $1.6B valuation, fueling its expansion in a crowded humanoid robotics market.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "Everything else you need to know this week",
+  "verify_status": "suspect",
+  "verify_notes": "Conteúdo começa com menus de navegação e informações de contato do site, restos de interface.",
+  "tags": {
+   "content-type": [
+    "funding-news"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "robotics",
+    "ai-funding",
+    "ai-startups"
+   ]
+  }
+ },
+ {
+  "id": 22099,
+  "source_id": 9,
+  "url": "https://spectrum.ieee.org/autonomous-cars-zoox-sound-design",
+  "title": "Zoox",
+  "title_pt": "Zoox testa sons de carros autônomos para orientar pedestres cegos",
+  "summary_pt": "Um estudo conduzido pela Zoox, em parceria com a Universidade Virginia Tech, investigou como carros autônomos podem usar sons para se comunicar com pedestres cegos ou com baixa visão. Como esses pedestres não conseguem ver o assento do motorista vazio, dependem de pistas sonoras para saber se um veículo parado é seguro. Os pesquisadores descobriram que a buzina tradicional pode assustar, e testaram sons alternativos igualmente eficazes para alertar sobre riscos ou indicar que a travessia é segura. Os testes envolveram mais de 350 cenários de travessia e mostraram que os sons de alerta desencorajavam pedestres de atravessar de forma imprudente, com eficácia semelhante à da buzina. Já os sons de espera não transmitiam claramente a mensagem de segurança. Os veículos de teste usaram conjuntos de alto-falantes capazes de direcionar o som a pedestres específicos, e os sons combinavam sinos e pistas de voz, com variações para comunicação com motoristas de outros veículos. O estudo se destaca por avaliar os sons em ambiente real e por incluir a experiência de usuários com deficiência visual, reforçando a importância de projetar sistemas de transporte inclusivos para todos os pedestres, inclusive aqueles com outras deficiências.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "is testing custom robotaxi warning sounds to discourage unsafe pedestrian crossings, potentially making driverless cars safer and less disruptive.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "Everything else you need to know this week",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "accessibility",
+    "ux"
+   ],
+   "content-type": [
+    "paper-summary",
+    "news"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "autonomous-vehicles",
+    "accessibility",
+    "ai-safety"
+   ]
+  }
+ },
+ {
+  "id": 22100,
+  "source_id": 9,
+  "url": "https://biz.chosun.com/en/en-it/2026/11/24/K5Y3J6CFYFBGHC4X6L4VJ7BNK4",
+  "title": "Samsung",
+  "title_pt": "Samsung planeja robô humanoide inédito para a CES 2027",
+  "summary_pt": "A Samsung Electronics deve apresentar seu primeiro robô humanoide desenvolvido internamente na CES 2027, em Las Vegas, em janeiro. O robô terá 20 motores em cada mão, totalizando 40, para permitir movimentos precisos, com potencial para executar tarefas complexas como a montagem de smartphones. A empresa criou uma unidade dedicada chamada 'Hand Lab' e usa tecnologia de dobradiça dos celulares Galaxy Z Fold e Z Flip nas articulações, além de um painel OLED da Samsung Display para expressões faciais. Serão duas versões: a padrão 'HR (Human Reference)' e a de alta performance 'HE (Humanoid Extreme)'. A iniciativa faz parte de uma estratégia maior de automação industrial. A Samsung lançou o escritório de desenvolvimento de negócios Robot Experience (RX) em julho, ligado diretamente ao vice-presidente Roh Tae-Moon, e pretende transformar suas fábricas em unidades autônomas com IA até 2030, introduzindo robôs humanoides em logística, montagem e gestão de equipamentos. Junto com a Samsung SDS, a empresa vai investir 19 trilhões de won em Gumi para criar um sistema de produção em massa dos robôs, uma fábrica de dados robóticos e um data center de IA (AIDC), com conclusão prevista para 2028, usado para treinar os robôs em movimentos de montagem precisos.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "reportedly plans to unveil its first in-house humanoid robot at CES 2027, marking a bigger push into factory automation and industrial robotics.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "Everything else you need to know this week",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "data-pipelines",
+    "mlops"
+   ],
+   "content-type": [
+    "news",
+    "release-announcement"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "robotics",
+    "ai-in-business",
+    "ai-infrastructure",
+    "model-training"
+   ],
+   "trending-emerging": [
+    "ai-agents",
+    "ai-data-centers"
+   ]
+  }
+ },
+ {
+  "id": 22101,
+  "source_id": 9,
+  "url": "https://www.instagram.com/reel/Dcv--YIgvGg",
+  "title": "This robotic exoskeleton will put an extra spring in your step.",
+  "title_pt": "Este exoesqueleto robótico dará um impulso extra ao seu passo",
+  "summary_pt": "O Hypershell Halo é um exoesqueleto de perna completa que usa quatro motores para acionar as articulações do quadril e do joelho, ampliando os modelos anteriores que assistiam apenas o quadril. Com foco em mobilidade em qualquer terreno, o dispositivo será apresentado oficialmente em 3 de setembro de 2026 e depois na IFA 2026, em Berlim. Avaliações da série X anterior relataram ganhos reais, como 40% a mais de força nas pernas e 30% menos esforço em caminhadas, com o sistema baseado em IA ajustando-se ao passo do usuário em tempo real. O Halo busca levar essa assistência para toda a perna, prometendo suporte mais estável em terrenos variados.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "Hypershell’s Halo model uses four motors to power both hip and knee joints together, expanding on its earlier hip-only exoskeletons. Reviewers of its previous X Series reported real gains, like 40% more leg strength and 30% less effort on hikes, with the AI-driven system adapting to your stride in real time. Halo aims to extend that same assist across the whole leg, promising steadier support over changing terrain.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "A robot that caught our eye this week",
+  "verify_status": "suspect",
+  "verify_notes": "Conteúdo contém restos de interface do Instagram: 'Log In', 'Sign Up', 'Original audio'; kind aparentemente errado: é um post de Instagram (reel), não uma notícia; Conteúdo é raso: apenas legenda e comentários, não corresponde ao título/blurb completo; Título é uma manchete atrativa, mas o conteúdo não sustenta o formato de notícia",
+  "tags": {
+   "content-type": [
+    "product-launch"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "robotics"
+   ]
+  }
+ },
+ {
+  "id": 22102,
+  "source_id": 9,
+  "url": "https://archive.superhuman.ai/2125630924239028325",
+  "title": "Watch: Goat-headed centaur robot vacuums living room as startup jokes about indoor chores",
+  "title_pt": "Assista: robô centauro com cabeça de cabra aspira a sala enquanto startup brinca sobre tarefas domésticas",
+  "summary_pt": "A startup Satyress Robotics publicou um vídeo mostrando seu robô de sete pés, com cabeça e chifres de cabra, em formato de centauro, empurrando um aspirador sobre um tapete de sala de estar. O robô, chamado Threehalves, é teleoperado e foi originalmente construído para operar motosserras em zonas de incêndio florestal, mantendo humanos fora de perigo. Essa incursão doméstica rápida demonstra a versatilidade de robôs projetados para usar ferramentas humanas. A publicação também faz uma piada sobre tarefas domésticas, mencionando que, se você pode dirigir uma caminhonete de 1 tonelada, deveria poder fazer faxina com seu robô gigante. A empresa ainda provoca uma próxima demonstração de dobrar roupas.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/robotics-special-figure-ai-responds-to-musk-challenge",
+  "blurb": "A seven-foot robot with a goat's head and horns isn't what most people picture doing chores. Yet Satyress Robotics just posted a video of its centaur-shaped Threehalves pushing a vacuum across a living-room rug, and teased a laundry-folding demo next. The teleoperated machine was built to wield chainsaws in wildfire zones, keeping human workers out of danger. Its quick domestic detour shows how versatile robots built around human tools can be.",
+  "date_iso": "2026-11-28",
+  "kind": "news",
+  "section": "ROBO REELS",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "content-type": [
+    "demo",
+    "video"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "robotics"
+   ]
+  }
  }
 ]

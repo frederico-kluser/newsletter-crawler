@@ -870925,5 +870925,2842 @@
     "pii-detection"
    ]
   }
+ },
+ {
+  "id": 22148,
+  "source_id": 10,
+  "url": "https://astral.sh/blog/ty-1.0",
+  "title": "ty 1.0: an extremely fast Python type checker and language server",
+  "title_pt": "ty 1.0: um type checker e language server extremamente rápido para Python",
+  "summary_pt": "ty é um type checker e language server para Python, escrito em Rust e desenvolvido pela Astral, mesma equipe por trás do uv e do Ruff. A versão 1.0 foi anunciada como pronta para produção, sendo já o type checker padrão na OpenAI, onde a migração trouxe ganho mediano de 24x na velocidade e redução de 73% no pico de uso de memória. O ty se destaca pela arquitetura incremental, que permite atualizações muito rápidas em editores, e por uma abordagem baseada em tipagem gradual e set-teórica. A versão 1.0 inclui melhorias no núcleo do type checker, como um novo solucionador de genéricos e inferência bidirecional, além de suporte nativo a bibliotecas populares como Pydantic, Django, pytest e attrs. Também há recursos de inferência de tipo de retorno, diagnósticos com correções automáticas via ty check --fix, ferramentas de migração como ty check --add-ignore e integração com uv para checagem de scripts com metadados inline (PEP 723). Em benchmarks, o ty aparece como o type checker mais rápido em vários projetos do ecossistema, superando Pyrefly e Zuban em velocidade. A adoção cresceu rapidamente, inclusive em projetos como FastAPI e tox, e o ty já é usado em uma parcela significativa dos pacotes mais baixados do PyPI. O projeto busca equilibrar precisão e usabilidade, sendo mais rígido em alguns pontos e mais permissivo em outros, com opções para quem prioriza soundness.",
+  "snippet": "TL;DR: ty is an extremely fast Python type checker and language server, written in Rust, and designed as an alternative to tools like mypy, Pyright, and Pyrefly. Today, we're announcing the 1.0 release of ty. ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "release",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "openai"
+   ],
+   "concept-theme": [
+    "performance",
+    "static-analysis",
+    "type-safety",
+    "developer-productivity"
+   ],
+   "content-type": [
+    "tool-release",
+    "release-announcement"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "python"
+   ],
+   "ecosystem-language": [
+    "python",
+    "rust"
+   ],
+   "framework-library-tool": [
+    "mypy",
+    "pyright"
+   ],
+   "topic-technology": [
+    "type-hints",
+    "mypy",
+    "performance-python",
+    "cli-tools"
+   ]
+  }
+ },
+ {
+  "id": 22149,
+  "source_id": 10,
+  "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+  "title": "Anthropic suspended us in the most critical time of the year",
+  "title_pt": "Anthropic nos suspendeu na semana mais crítica do ano",
+  "summary_pt": "Uma empresa que desenvolve agentes de suporte baseados em IA para lojas online foi suspensa pela Anthropic justamente na semana mais movimentada do ano, logo após a Black Friday. O modelo Claude Opus 5.5, base do serviço, parou de responder sem aviso prévio. A suspensão veio depois que o provedor de inferência sinalizou tráfego \"inconsistente\" com as políticas de uso, tratando os testes automatizados da empresa como possível destilação de modelo. A equipe respondeu em horas, explicou a origem das requisições e ofereceu evidências, logs e reunião, mas recebeu apenas silêncio por uma semana até a suspensão. O impacto foi mitigado porque a empresa usa fallback automático para modelos da OpenAI, então os lojistas não notaram a interrupção. Ainda assim, o custo diário com a Anthropic é de cerca de US$ 1.300, quase mil dólares só com o Claude Opus 5.5. O autor critica a falta de canal humano, a ausência de um processo de contestação e o fato de a punição ter atingido justamente clientes que usam rotas de zero retenção de dados por privacidade. Ele pede que a Anthropic trate clientes como pessoas, ofereça explicações e um caminho para recorrer, e se coloca à disposição para provar que não há destilação.",
+  "snippet": "A suspension in the busiest week of the year The week after Black Friday is the most critical stretch of the year for us. We build an AI support agent for online stores, and right now every merchant we work with is buried under “where is my order” messages, returns and refunds, so our whole job these days is keeping their support teams afloat. Which is why it was a special kind of surprise when, t",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "anthropic",
+    "claude",
+    "claude-opus"
+   ],
+   "concept-theme": [
+    "reliability",
+    "compliance",
+    "transparency"
+   ],
+   "content-type": [
+    "incident-report",
+    "commentary"
+   ],
+   "difficulty": [
+    "for-practitioners"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "framework-library-tool": [
+    "claude-opus"
+   ],
+   "topic-technology": [
+    "model-distillation",
+    "ai-safety",
+    "evals",
+    "llm-as-a-judge",
+    "ai-agents",
+    "llm-models"
+   ],
+   "trending-emerging": [
+    "distillation",
+    "ai-agents"
+   ]
+  }
+ },
+ {
+  "id": 22150,
+  "source_id": 10,
+  "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+  "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+  "title_pt": "Como encontrar e corrigir vazamentos de memória no Android com Perfetto, SQL e agentes de IA",
+  "summary_pt": "O artigo mostra como a equipe de saúde do sistema Android do Google usa Perfetto, SQL e agentes de IA para detectar e corrigir vazamentos de memória em apps. O Perfetto captura grafos leves de retenção de objetos Java/Kotlin em builds de produção, diferentemente dos tradicionais arquivos .hprof, e permite correlacionar vazamentos com métricas de memória do kernel, CPU e ciclo de vida do app na mesma linha do tempo. As análises podem ser feitas por consultas SQL, em CI ou em larga escala com BigTrace, e o trace pode ser enviado diretamente a um agente de IA junto com o repositório. São descritos padrões reais de vazamento, como registros de callbacks com escopo errado, listeners presos à janela da Activity, retenção ilimitada de Bitmaps, corrotinas canceladas antes de concluir a limpeza e acúmulo de tarefas em filas de execução. Para cada caso, o artigo apresenta correções práticas, como usar APIs cientes do ciclo de vida, remover listeners no onDetach, implementar Closeable, usar NonCancellable em teardowns assíncronos e limitar filas. O texto também ensina três formas de capturar heap profiles com Perfetto: scripts CLI oficiais (java_heap_dump e heap_profile), gravação no navegador via ui.perfetto.dev com monitoramento ao vivo pelo Memscope, e configuração personalizada de TraceConfig que combina java_hprof com contadores de RSS/swap. Por fim, mostra como explorar os snapshots na interface web e usar o Heap Dump Explorer para análise visual interativa.",
+  "snippet": "All posts I work on Android system health at Google, which means my team spends a lot of time staring at heap dumps from apps that shouldn't be holding 200 MB of dead UI. Most of those bugs aren't exotic: an unregistered callback pins a destroyed Fragment, a window listener outlives its child View, or a coroutine teardown gets cancelled before unbind() runs. Historically, catching t",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-27",
+  "kind": "news",
+  "section": null,
+  "verify_status": "suspect",
+  "verify_notes": "Conteúdo começa com 'All posts', um resto de interface/navegação do site no topo.",
+  "tags": {
+   "company-vendor-model": [
+    "google"
+   ],
+   "concept-theme": [
+    "debugging",
+    "profiling",
+    "performance",
+    "optimization"
+   ],
+   "content-type": [
+    "tutorial"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "ai-general",
+    "backend"
+   ],
+   "topic-technology": [
+    "memory-leaks",
+    "profiling",
+    "sql",
+    "ai-agents"
+   ],
+   "trending-emerging": [
+    "ai-coding-agents",
+    "agentic-ai"
+   ]
+  }
+ },
+ {
+  "id": 22151,
+  "source_id": 10,
+  "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+  "title": "The Spaces Public Beta is Now Live",
+  "title_pt": "O Beta Público do Spaces Já Está no Ar",
+  "summary_pt": "O AT Protocol anunciou o lançamento do beta público do atproto spaces, a maior expansão do protocolo desde sua criação. A novidade permite que desenvolvedores criem aplicativos nos quais os usuários compartilham dados com grupos específicos — de um diário pessoal a comunidades com milhões de pessoas — em vez de expor tudo ao público. Isso amplia o conceito de internet social aberta, mantendo a interoperabilidade e a portabilidade típicas do atproto, e já está disponível em provedores como Bluesky, Self Hosted Social, Eurosky, Blacksky e Northsky, com mais de 1.300 hosts PDS habilitados em 24 horas. Os espaços funcionam como versões em miniatura da rede global do atproto: os dados continuam armazenados no PDS do usuário, definidos por lexicons, exibidos por aplicativos e reutilizáveis em diferentes modalidades. Para demonstrar o potencial da tecnologia, a comunidade criou o Atmosphere Groups, um spec para grupos sociais abertos e interoperáveis, já integrado a aplicativos como o Grain. O pacote de lançamento inclui documentação, tutoriais, exemplos, SDKs em TypeScript e Go, além de uma utilidade Jetstream. O beta marca o fim da fase inicial de design e o início do desenvolvimento colaborativo com o ecossistema.",
+  "snippet": "AT Protocol was built to solve many of the problems introduced by the dominant social media platforms. The initial protocol and apps were created to build social networks that gave people control over their online experience at internet scale. Most people’s lives on the internet happen outside of big, open, public spaces — we share photos with our families, organize in our local communities, get",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "data-privacy",
+    "community",
+    "architecture",
+    "open-source"
+   ],
+   "content-type": [
+    "product-launch"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "backend"
+   ],
+   "topic-technology": [
+    "distributed-systems",
+    "software-development",
+    "system-design"
+   ]
+  }
+ },
+ {
+  "id": 22152,
+  "source_id": 10,
+  "url": "https://blog.cloudflare.com/open-clairic",
+  "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
+  "title_pt": "Cloudflare lança Clairic e Clairic-flash atualizados com pesos abertos",
+  "summary_pt": "A Cloudflare anunciou duas novas versões de seus modelos de extração de dados com pesos abertos: o Clairic, agora em uma versão 27B redesenhada, e o Clairic-flash, um modelo mais leve de 9B. Ambos estão disponíveis no Workers AI e no Hugging Face. A empresa também se apresentou oficialmente como o time Workers AI Superintelligence, focado em pesquisa de modelos de IA de fronteira para clientes e para a comunidade open source. O Clairic foi reprojetado após o preview, com nova arquitetura que usa geração autoregressiva paralela para melhorar a precisão na extração de textos, imagens e PDFs. O modelo agora lida melhor com tabelas, listas, datas e cálculos, mantendo recursos como pontuação de confiança e spans de caracteres. Segundo a Cloudflare, a precisão em imagens saltou de 207 erros para 0 nos benchmarks internos, e as respostas continuam rápidas, geralmente abaixo de 1 segundo. Os preços são promocionais até 1º de dezembro de 2026: tanto o Clairic quanto o Clairic-flash custam US$ 0,10 por milhão de tokens de entrada. Depois disso, o Clairic passa a custar US$ 0,24, enquanto o flash permanece em US$ 0,10. A empresa incentiva testes e uso da versão mais barata para cargas sensíveis a custo, e reforça o objetivo de oferecer modelos menores, rápidos e especializados para reduzir a dependência de LLMs caros. O time Workers AI Superintelligence diz estar apenas começando e planeja expandir suas pesquisas em IA de fronteira na Cloudflare.",
+  "snippet": "Cloudflare has become a neolab. We’re building our own frontier AI models for our customers and the open-source community. Today, we’re announcing two open-weight model releases: We’re introducing an updated version of Clairic. Since the preview, we’ve improved extraction from complex documents including images and PDFs (new!), with more reliable handling of tables, lists, and dates, and better gr",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-18",
+  "kind": "release",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "cloudflare",
+    "hugging-face"
+   ],
+   "concept-theme": [
+    "open-source",
+    "performance"
+   ],
+   "content-type": [
+    "version-release",
+    "release-announcement"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "topic-technology": [
+    "open-weights",
+    "model-release",
+    "llm-models",
+    "frontier-models",
+    "nlp",
+    "multimodal-ai"
+   ],
+   "trending-emerging": [
+    "open-weights",
+    "frontier-models",
+    "multimodal",
+    "structured-output"
+   ]
+  }
+ },
+ {
+  "id": 22153,
+  "source_id": 10,
+  "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+  "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+  "title_pt": "Defensores cibernéticos do setor público dos EUA agora contam com Claude Mythos no AWS GovCloud",
+  "summary_pt": "Equipes de segurança cibernética do setor público dos EUA, devidamente verificadas, já podem usar os modelos Claude Mythos 5.2, Opus 5.5 e Sonnet 5.5 para defesa cibernética por meio do Amazon Bedrock no AWS GovCloud (US). É a primeira vez que o Claude Mythos, modelo mais avançado da Anthropic para cibersegurança, fica disponível nessa nuvem governamental, sendo também a primeira região em que clientes aprovados podem usá-lo com cargas de trabalho sujeitas à regulamentação ITAR. O acesso é controlado pelo Programa de Verificação Cibernética (CVP), e proprietários de contas e administradores podem solicitar a inclusão de suas equipes de segurança. O artigo destaca que a análise de código feita serviço por serviço pode deixar vulnerabilidades ocultas, especialmente as que surgem da interação entre sistemas e que, combinadas, formam cadeias de exploração capazes de comprometer dados e serviços críticos. O Claude Mythos 5.2 detecta mais vulnerabilidades que os modelos anteriores e ajuda as equipes a priorizar correções. Em um programa de acesso limitado, entre abril e julho de 2026, um grupo de organizações relatou a descoberta de pelo menos 129 mil vulnerabilidades de software verificadas. A Booz Allen, por exemplo, usou o Claude Mythos Preview para revisar oito sistemas de produção em 138 repositórios em doze dias — tarefa que, segundo a empresa, levaria meses com uma equipe maior. Com o aumento do volume de achados, a validação manual vira o novo gargalo: corrigir vulnerabilidades exige pessoas que conheçam os sistemas para confirmar cada descoberta, definir prioridades e aprovar os remédios. Por isso, líderes de TI devem ampliar a capacidade de validação e correção conforme aceleram a identificação de falhas. O programa CVP também se aplica aos modelos Opus 5.5 e Sonnet 5.5, já disponíveis no GovCloud, ajustando as salvaguardas cibernéticas para permitir mais ações defensivas. O acesso ao Mythos 5.2 é restrito a organizações verificadas e não é garantido a todos que solicitarem.} summary_pt",
+  "snippet": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US). This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR. Account owners and",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-30",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "anthropic",
+    "claude",
+    "claude-opus",
+    "claude-sonnet",
+    "aws-bedrock"
+   ],
+   "concept-theme": [
+    "security",
+    "sast",
+    "compliance"
+   ],
+   "content-type": [
+    "product-launch",
+    "tool-release"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "framework-library-tool": [
+    "claude",
+    "claude-opus",
+    "claude-sonnet"
+   ],
+   "topic-technology": [
+    "frontier-models",
+    "model-capabilities",
+    "llm-models",
+    "ai-infrastructure",
+    "model-release",
+    "ai-adoption"
+   ],
+   "trending-emerging": [
+    "frontier-models",
+    "ai-governance"
+   ]
+  }
+ },
+ {
+  "id": 22154,
+  "source_id": 10,
+  "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+  "title": "Claude's 5-minute timer is 23% of your coding bill",
+  "title_pt": "O timer de 5 minutos do Claude equivale a 23% da sua conta de codificação",
+  "summary_pt": "Uma análise de 30 dias de tráfego de agentes de codificação mostrou que 23,1% da fatura do Claude foi gasta na reconstrução de caches de prompt que expiraram enquanto o desenvolvedor estava longe, contra 9,3% nos modelos GPT. O motivo principal é o TTL padrão de cache: enquanto o Claude usa 5 minutos, o GPT-6.1 Sol usa 30 minutos. Em pausas de 5 a 30 minutos, o Claude perde 15,2% da conta, enquanto o GPT perde apenas 0,8%. Em pausas acima de 30 minutos, ambos perdem praticamente a mesma proporção, porque os dois caches já expiraram. O impacto prático é grande: uma pausa de 8 minutos em uma sessão com 210 mil tokens no Claude Opus 5.5 transforma uma leitura de cache de US$ 0,04 em uma gravação de US$ 1,05. Em um mês, pausas curtas e frequentes podem custar cerca de US$ 69 por desenvolvedor no Opus 5.5, ou US$ 1.380 por mês em uma equipe de 20 pessoas. Soluções como pings adaptativos com max_tokens: 0 reduzem o desperdício em cerca de 8% a 9% da conta, enquanto mudar para cache de 1 hora nem sempre compensa por causa do custo maior de gravação.",
+  "snippet": "Across 30 days of coding-agent traffic (October 24 to November 22, 2026), 23.1% of the total Claude bill across Claude Code, OpenCode, Codex, Pi, and Kilo went to rebuilding prompt caches that had expired while the developer was away. On GPT models across the same tools and window, the figure was 9.3%. On breaks longer than 30 minutes, both families lose roughly the same share of the bill (7.8% o",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "anthropic",
+    "openai"
+   ],
+   "concept-theme": [
+    "cost-optimization",
+    "caching",
+    "performance"
+   ],
+   "content-type": [
+    "analysis",
+    "deep-dive"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "framework-library-tool": [
+    "claude",
+    "gpt",
+    "claude-opus",
+    "claude-sonnet"
+   ],
+   "topic-technology": [
+    "caching-llm",
+    "model-pricing",
+    "inference-cost",
+    "token-economics",
+    "cost-optimization-llm",
+    "model-comparison"
+   ],
+   "trending-emerging": [
+    "coding-agents",
+    "frontier-models",
+    "context-windows",
+    "gpu-economics"
+   ]
+  }
+ },
+ {
+  "id": 22155,
+  "source_id": 10,
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush",
+  "title": "New York Governor Kathy Hochul signs ban on AI chatbot toys backed by $15,000 daily fines — takes effect in 90…",
+  "title_pt": "Governadora de Nova York sanciona proibição de brinquedos com chatbot de IA e multa de US$ 15 mil por dia",
+  "summary_pt": "A governadora de Nova York, Kathy Hochul, sancionou uma lei que proíbe a venda de brinquedos com chatbots de IA integrados no estado, devido a preocupações com o que esses dispositivos podem dizer a crianças. A proibição, que entra em vigor 90 dias após 24 de novembro, visa brinquedos como bichos de pelúcia, bonecas e robôs que usam microfone e alto-falante para permitir que crianças conversem com um chatbot relativamente rudimentar. Como muitas vezes faltam salvaguardas, é difícil prever o comportamento desses brinquedos e o que eles dirão aos pequenos, que podem não perceber com quem estão falando. A medida inclui multas diárias de até US$ 15 mil para infratores. A ação de Nova York segue movimentos semelhantes em outros estados americanos. A Califórnia já anunciou uma moratória de quatro anos sobre a venda e fabricação de brinquedos de IA para crianças menores de 16 anos, e a Pensilvânia também considera adotar medida parecida. Hochul sinalizou que novas propostas de segurança em IA estão sendo preparadas para 2027, incluindo padrões de segurança claros, supervisão de especialistas independentes dentro das empresas e a exigência de que humanos mantenham o controle, além de planos para conter riscos. Um relatório do Common Sense Media e do Your AI Safety Institute apontou que esses brinquedos podem prejudicar as relações das crianças com familiares e amigos.",
+  "snippet": "New York Governor Kathy Hochul has signed a bill that effectively bans the sale of toys with built-in AI chatbots within the state over concerns about what they might say to kids. But the ban will come too late for this Holiday season, leaving parents at risk of buying toys without realizing the risks that they could pose to their children. The ban will come into effect 90 days from Tuesday, Novem",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-26",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "ai-safety",
+    "ai-regulation",
+    "security",
+    "guardrails"
+   ],
+   "content-type": [
+    "news"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-regulation",
+    "ai-safety",
+    "ai-policy"
+   ],
+   "trending-emerging": [
+    "ai-governance"
+   ]
+  }
+ },
+ {
+  "id": 22156,
+  "source_id": 10,
+  "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
+  "title_pt": "Dario Amodei — Precisamos Controlar o Ritmo da Fronteira, Parte 2",
+  "summary_pt": "Dario Amodei, fundador da Anthropic, dá continuidade à sua defesa por um desenvolvimento mais cauteloso de IA. Ele parte de sua trajetória pessoal — da biologia à inteligência artificial — para explicar por que acredita que os riscos da IA não são um dado fixo, mas algo que pode ser reduzido por escolhas conscientes de empresas e governos. Nesse contexto, ele reafirma a estratégia da Anthropic de promover uma “corrida ao topo” em segurança, influenciando o resto do setor por meio de boas práticas, e defende que, no atual estágio de avanço da tecnologia, é preciso não apenas direcionar a IA corretamente, mas também desacelerar seu ritmo. O artigo propõe cinco princípios para uma legislação de fronteira em IA: (1) exigências de avaliação de risco, incluindo modelos usados internamente; (2) testes e auditorias obrigatórios por órgãos governamentais ou terceiros licenciados; (3) avaliadores integrados com acesso semelhante ao de funcionários, para verificar a adequação das práticas de segurança; (4) um “limite de velocidade” para impedir o aperfeiçoamento recursivo total (RSI), com um período de espera de 60 a 90 dias antes que modelos muito mais capazes possam ser usados para melhorar futuros modelos; e (5) o controle do ritmo da fronteira da IA, possivelmente bloqueando treinamento ou implantação de modelos que atinjam certos limiares de capacidade sem avanços proporcionais em segurança. Amodei também menciona ações voluntárias que a Anthropic já começou a tomar nesse sentido, como a adoção de avaliadores integrados e o compromisso com princípios que espera formalizar ao longo do tempo.",
+  "snippet": "November 2026 I started my career as a biologist, hoping to find better treatments for major diseases, including those which had affected my family and me. I joined the field of AI in 2014 because progress I had seen at the time convinced me that AI would eventually be the most effective way to accelerate these biomedical efforts. But I quickly came to understand that while these benefits were goi",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-01",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "anthropic"
+   ],
+   "concept-theme": [
+    "ai-safety",
+    "alignment",
+    "guardrails",
+    "governance"
+   ],
+   "content-type": [
+    "opinion"
+   ],
+   "difficulty": [
+    "for-leaders"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-safety",
+    "ai-ethics",
+    "ai-alignment",
+    "frontier-models",
+    "ai-research"
+   ],
+   "trending-emerging": [
+    "frontier-models",
+    "ai-governance"
+   ]
+  }
+ },
+ {
+  "id": 22157,
+  "source_id": 10,
+  "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+  "title": "The Exponential Rise of Agent Instruction Files",
+  "title_pt": "A ascensão exponencial dos arquivos de instrução para agentes",
+  "summary_pt": "O artigo analisa o crescimento explosivo dos arquivos de instrução para agentes de codificação, especialmente o formato AGENTS.md. Esses arquivos, escritos em Markdown, contêm regras que agentes de IA leem antes de executar tarefas, permitindo que desenvolvedores deleguem trabalhos longos sem supervisão passo a passo. Usando a busca de código do GitHub, o autor mostra que o número de arquivos AGENTS.md cresceu de cerca de 20 mil para 1,4 milhão entre agosto de 2025 e novembro de 2026; 719 mil estão na raiz de repositórios e o restante em subpastas de projetos maiores. O formato CLAUDE.md também cresceu, chegando a 1,1 milhão de arquivos no mesmo período. Entre os 100 repositórios mais estrelados do GitHub, 52 já tinham pelo menos um arquivo de instrução, com adoção aumentando ao longo de 2026. O autor também analisou o histórico de commits: cerca de 15% das alterações nesses arquivos foram feitas por agentes, com tendência de alta — muitos commits assinados por Claude. Por fim, o artigo discute que agentes nem sempre seguem as regras descritas e apresenta o InstructGuard (antes ContextCov), uma ferramenta que transforma regras em verificações executáveis para detectar descumprimento durante a execução.",
+  "snippet": "November 29, 2026 · Reshabh K Sharma Large language models first entered software development as assistants that a developer watched closely. As someone who would not try new things, I was convinced by some friends (AI researchers) to give GitHub Copilot a try. This was in March 2023. GitHub Copilot completed the line the developer was typing. It also generated code if you wrote comme",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-29",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "claude",
+    "codex",
+    "anthropic",
+    "openai",
+    "github"
+   ],
+   "concept-theme": [
+    "context-engineering",
+    "guardrails"
+   ],
+   "content-type": [
+    "opinion",
+    "analysis"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "ecosystem-language": [
+    "markdown"
+   ],
+   "topic-technology": [
+    "ai-agents",
+    "agentic-ai",
+    "multi-agent-systems",
+    "agent-orchestration",
+    "context-engineering",
+    "software-development"
+   ],
+   "trending-emerging": [
+    "coding-agents",
+    "multi-agent",
+    "agent-orchestration",
+    "agentic-ai"
+   ]
+  }
+ },
+ {
+  "id": 22158,
+  "source_id": 10,
+  "url": "https://usb2shell.com",
+  "title": "usb2shell: Root on Linux from a USB Plug-In (CVE-2026-98232)",
+  "title_pt": "usb2shell: root no Linux a partir de um dispositivo USB",
+  "summary_pt": "Pesquisadores da Drivesec divulgaram o usb2shell (CVE-2026-98232), uma vulnerabilidade física que permite obter execução de código como root em sistemas Linux apenas conectando um dispositivo USB malicioso. O ataque explora o suporte a Command Duration Limits (CDL), adicionado no kernel Linux 6.5, durante a varredura automática de dispositivos SCSI. Sem necessidade de interação do usuário ou montagem de disco, o dispositivo consegue vazar até 64 bytes da pilha do kernel e corromper um byte em um deslocamento controlado, o que pode ser encadeado para executar comandos como root. O problema afeta sistemas Linux 6.5 ou posterior que tenham suporte a USB mass storage (usb-storage ou uas) e portas USB acessíveis — incluindo carros, carregadores de VE, terminais de ponto de venda, quiosques, entretenimento de bordo, HMIs industriais e hubs domésticos. As versões corrigidas incluem 6.6.158, 6.12.112, 6.18.54, 7.2.8 e mainline 7.3. A correção upstream é o commit 3d676e458fe0, que valida os comprimentos do MODE SENSE em scsi_cdl_enable(). Em Android, o bug é apenas um vazamento de dados, pois os kernels verificados usam proteções de compilação que impedem a escrita fora do buffer. A prova de conceito usa um dispositivo USB Cynthion contra um kernel Debian 6.12.22+bpo-amd64: o vazamento de dados quebra o KASLR e a cadeia de exploração transforma a corrupção de um byte em uma escrita controlada, executando um comando como root quando o dispositivo é removido. Embora a exploração seja probabilística, falhas não causam crash. Mitigações incluem desativar o carregamento automático de usb-storage/uas quando não for necessário e usar listas de permissão USB com USBGuard ou authorized_default=0.",
+  "snippet": "The Cynthion USB device (left) attacks a stock Debian 6.12.22+bpo-amd64 kernel; the target's kernel log is on the right. The first two attempts miss and retry without a crash, the third runs whoami and uname as root. Why \"usb2shell\"?# This year brought a wave of \"2shell\" and \"4shell\" bugs, among them PHP2Shell, Java4Shell, wp2shell and KindaRails2Shell. Those are remote bugs in widely deployed s",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "security"
+   ],
+   "content-type": [
+    "cve",
+    "vulnerability-disclosure"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "topic-technology": [
+    "software-development"
+   ]
+  }
+ },
+ {
+  "id": 22159,
+  "source_id": 10,
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+  "title_pt": "Amazon Ergo: modelo de pesos abertos rápido e econômico",
+  "summary_pt": "A Amazon anunciou o Amazon Ergo, um modelo de raciocínio agêntico de pesos abertos, projetado para tarefas reais de trabalho, especialmente em ambientes empresariais e de desenvolvimento de software. O modelo se destaca por ser rápido e de baixo custo, além de permitir que clientes o executem em seus próprios equipamentos ou o personalizem com dados próprios. Em benchmarks públicos de codificação, como DeepSWE, AutomationBench-AA e Terminal-Bench Science 0.1, o Ergo ocupa as primeiras posições entre modelos de pesos abertos dos EUA. Em tarefas reais retidas do treinamento, vindas de diversas áreas da Amazon, o modelo superou todos os pesos abertos testados e também modelos proprietários da geração anterior, como GPT-5.5 e Opus 4.8. O Ergo é um transformer de mistura de especialistas com 1,1 trilhão de parâmetros, mas usa apenas 55 bilhões por token, o que contribui para sua eficiência. No Amazon Bedrock, o modelo roda a mais de 400 tokens por segundo, sendo duas vezes mais rápido que modelos comparáveis, com preço de US$ 1 por milhão de tokens de entrada e US$ 3 por milhão de tokens de saída. Há também um \"Turbo mode\" que, usando Trainium3SR, atinge 2.200 tokens por segundo, em prévia limitada. A Amazon afirma que a infraestrutura foi construída do zero em 11 meses, com treinamento estável e sem picos de perda. Em relação a segurança e privacidade, o Ergo foi avaliado em conteúdos nocivos, comportamento agêntico e privacidade, sendo treinado para recusar solicitações perigosas e resistir a instruções maliciosas. No Bedrock, há retenção zero de dados e uso de infraestrutura segura com AWS Nitro. Os pesos são disponibilizados sob a licença aberta Amazon Ergo Open-Weights License, permitindo uso comercial, ajuste fino e redistribuição. O modelo já está disponível no Amazon Bedrock e no Kiro, e a Amazon planeja continuar evoluindo o modelo na trajetória de inteligência de fronteira.",
+  "snippet": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today. We’re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open-weights put them in control of their AI, whether they",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "amazon",
+    "kimi",
+    "gpt",
+    "claude"
+   ],
+   "concept-theme": [
+    "open-source",
+    "performance",
+    "cost"
+   ],
+   "content-type": [
+    "product-launch"
+   ],
+   "difficulty": [
+    "for-practitioners"
+   ],
+   "domain": [
+    "llm-models",
+    "local-llm"
+   ],
+   "topic-technology": [
+    "open-weights",
+    "reasoning-models",
+    "agentic-ai",
+    "code-models",
+    "ai-benchmarks",
+    "inference-cost"
+   ],
+   "trending-emerging": [
+    "agentic-ai",
+    "open-weights",
+    "reasoning-models"
+   ]
+  }
+ },
+ {
+  "id": 22160,
+  "source_id": 10,
+  "url": "https://www.hetzner.com/ai/inference-api",
+  "title": "Hetzner Inference API",
+  "title_pt": "Hetzner Inference API",
+  "summary_pt": "A Hetzner lançou uma API de inferência de IA compatível com OpenAI, permitindo que desenvolvedores executem modelos de última geração com pesos abertos diretamente nos data centers da empresa na Europa. O serviço se destaca por zero retenção de dados — nem históricos de chat nem saídas geradas são armazenados ou usados para treinamento — e por estar em conformidade com GDPR e ISO 27001. Os usuários têm controle total de custos, com pagamento por uso e limites opcionais, além de cache de prompts para reduzir gastos com tokens repetidos. A API oferece modelos como GLM 5.3 Flash, GLM 5.3, Kolibri 1 e BGE M3 para embeddings, com preços transparentes por milhão de tokens. A migração é simples: basta alterar a URL base, adicionar uma chave de API e rodar o aplicativo. A infraestrutura usa eletricidade 100% renovável e resfriamento sem água, reforçando o compromisso sustentável.",
+  "snippet": "Hetzner Inference API OpenAI-compatible AI inference Keep full control with the Hetzner Inference API. Use the latest open-weight models at transparent prices with zero data retention.",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "data-privacy",
+    "compliance",
+    "cost"
+   ],
+   "content-type": [
+    "product-launch"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "topic-technology": [
+    "openai-compatible-api",
+    "open-weights",
+    "model-serving",
+    "inference-optimization",
+    "privacy-first-ai",
+    "ai-infrastructure"
+   ],
+   "trending-emerging": [
+    "open-weights",
+    "ai-data-centers",
+    "gpu-economics"
+   ]
+  }
+ },
+ {
+  "id": 22161,
+  "source_id": 10,
+  "url": "https://caveman.so/news/introducing-caveling-2-mini",
+  "title": "Introducing Caveling-2-Mini",
+  "title_pt": "Apresentando o Caveling-2-Mini",
+  "summary_pt": "O artigo apresenta o Caveling-2-Mini, uma versão pós-treinada do modelo Inkling-2-Mini, feita para reduzir o excesso de raciocínio que torna o modelo original lento. Em testes com esforço alto, o Caveling-2-Mini mantém 100,5% da precisão do modelo base usando 43,1% menos tokens de raciocínio, com cerca de 1,71× de ganho médio de velocidade até a resposta final. Em visão (domínio não treinado), mantém 99,3% da precisão com 54% menos tokens de saída. O modelo é aberto sob licença Apache-2.0 no Hugging Face.",
+  "snippet": "NewsRelease 29 November 2026 · The Caveman Team · 8 min read Thinking Machines' Inkling-2-Mini packs a lot into a small model: a looped mixture-of-experts with 26B total and 3.4B active parameters, a 1M-token context, native NVFP4/MXFP8 weights, and strong scores across math, coding and tool use. Its weak spot is how long it takes to get there. It overthinks, re-checking answers it already has an",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-29",
+  "kind": "release",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "hugging-face"
+   ],
+   "concept-theme": [
+    "performance",
+    "optimization",
+    "latency",
+    "token-economics"
+   ],
+   "content-type": [
+    "release-announcement"
+   ],
+   "difficulty": [
+    "for-practitioners"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "topic-technology": [
+    "mixture-of-experts",
+    "reasoning-models",
+    "small-language-models",
+    "post-training",
+    "inference-optimization",
+    "open-weights"
+   ],
+   "trending-emerging": [
+    "chain-of-thought",
+    "reasoning-models",
+    "small-language-models",
+    "mixture-of-experts"
+   ]
+  }
+ },
+ {
+  "id": 22162,
+  "source_id": 10,
+  "url": "https://scottaaronson.blog/?p=10405",
+  "title": "Now It Can Be Told",
+  "title_pt": "Agora Pode Ser Contado",
+  "summary_pt": "O artigo relata a iminente divulgação, pelo Anthropic, de um trabalho sobre algoritmos quânticos quase polinomiais para redes euclidianas integrais e modulares de posto pequeno sobre anéis ciclotômicos de potência de dois. A notícia veio a público depois que o executivo de criptomoedas Charles Hoskinson publicou um hash criptográfico do título do paper como forma de compromisso, e Michael DeBono conseguiu \"descriptografar\" o título usando as ferramentas Gemini e Fable, essencialmente adivinhando todas as possibilidades plausíveis. Após a divulgação oficial do paper, o autor explica que o ataque quântico tem escalonamento n^{O(log n)} para posto fixo, mas também é exponencial em uma função polinomial do posto r. Isso significa que, embora seja uma melhora significativa em relação ao que se conhecia classicamente, o impacto prático sobre esquemas baseados em RingLWE e ModuleLWE depende muito de a dependência do posto poder ser melhorada. O texto também menciona que padrões como o ML-KEM-512 usam posto r=2, tornando o ataque impraticável apenas por causa de constantes astronômicas, o que o autor considera desconfortável. O autor reflete sobre a experiência de ter comentado o assunto antes da publicação oficial, a dificuldade de lidar com uma comunidade de especialistas dividida entre sigilo e vazamentos, e as lições sobre como divulgar avanços matemáticos relevantes para criptografia. Ele enfatiza que não há risco iminente para a criptografia atualmente usada, pois o ataque exige computador quântico, tem constantes enormes, depende do posto e, além disso, sistemas baseados em ModuleLWE não são usados isoladamente na prática.",
+  "snippet": "So, it appears that Anthropic is going to imminently release a paper entitled “Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cyclotomic Rings.” What happened was that a cryptocurrency executive named Charles Hoskinson tweeted a cryptographic hash of the paper title, as a way of committing to it (and proving later that he knew it) with",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-30",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "anthropic"
+   ],
+   "concept-theme": [
+    "security",
+    "encryption"
+   ],
+   "content-type": [
+    "analysis",
+    "paper-summary"
+   ],
+   "difficulty": [
+    "expert"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-research"
+   ]
+  }
+ },
+ {
+  "id": 22163,
+  "source_id": 10,
+  "url": "https://gomodel.enterpilot.io",
+  "title": "GoModel - AI Gateway in Go and MCP proxy",
+  "title_pt": "GoModel: gateway de IA em Go e proxy MCP",
+  "summary_pt": "GoModel é um gateway de IA open-source escrito em Go, sob licença MIT, que centraliza o acesso a múltiplos provedores de modelos por trás de uma única API compatível com OpenAI e Anthropic. Ele resolve problemas como acoplamento a um único fornecedor, custos duplicados com cache de respostas, dificuldade de atribuir gastos a times/tenants e falta de rastreabilidade em incidentes. O gateway oferece 39 provedores, aliases e modelos virtuais, failover automático, orçamentos, limites de taxa, logs de auditoria e rastreamento de uso/custo por requisição, com workflows configuráveis por provedor, modelo ou caminho de usuário. A ferramenta é distribuída como um binário único e leve, com painel administrativo embutido e armazenamento que evolui de SQLite para PostgreSQL ou MongoDB. O deploy pode ser feito via Docker, Docker Compose, Kubernetes (Helm) ou binário direto, e o uso é simples: basta trocar a base URL nos SDKs existentes. Também há suporte a modelos locais via Ollama, vLLM, LM Studio e llama.cpp, além de métricas Prometheus e streaming SSE. Recursos avançados, como compressão de prompts, SSO OIDC e roteamento inteligente, fazem parte da versão comercial GoModel Pro.",
+  "snippet": "The last AI Gateway you will ever need Like OpenRouter, but open-source and self-hosted Why GoModel Problems GoModel Solves When provider switching, debugging, and usage tracking start leaking into application code, GoModel moves that logic into one gateway layer. Coupled to one provider Switching vendors shouldn't be a code project. One stable API decouples provider choice from your app - swa",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "openrouter",
+    "openai",
+    "anthropic",
+    "gemini",
+    "aws-bedrock"
+   ],
+   "concept-theme": [
+    "caching",
+    "cost-optimization",
+    "guardrails",
+    "observability"
+   ],
+   "content-type": [
+    "product-launch"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "llm-models",
+    "backend"
+   ],
+   "ecosystem-language": [
+    "go"
+   ],
+   "framework-library-tool": [
+    "litellm",
+    "openrouter",
+    "prometheus",
+    "postgresql",
+    "sqlite",
+    "mongodb"
+   ],
+   "topic-technology": [
+    "ai-gateway",
+    "mcp",
+    "model-routing",
+    "caching-llm",
+    "guardrails",
+    "observability-llm"
+   ],
+   "trending-emerging": [
+    "mcp"
+   ]
+  }
+ },
+ {
+  "id": 22164,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/the-ai-slowdown-round-2",
+  "title": "The AI slowdown, round 2",
+  "title_pt": "A desaceleração da IA, round 2",
+  "summary_pt": "Em mais um capítulo do debate sobre desaceleração da inteligência artificial, OpenAI e Anthropic voltaram a defender limites para o avanço da tecnologia no mesmo dia. A OpenAI publicou um ensaio de Sam Altman e Greg Brockman propondo limites máximos para o nível de inteligência das IAs em relação aos humanos, com exigência de comprovação de segurança antes de cada novo patamar. Eles também pedem que os principais laboratórios assinem um compromisso de \"nunca construir\" sistemas além desses limites, reconhecendo que não há como saber se os concorrentes seguem as mesmas regras. A Anthropic, por sua vez, revelou que adiou o pré-treinamento do seu próximo modelo até pelo menos janeiro para reforçar segurança e alinhamento. O CEO Dario Amodei propôs cinco regras para uma lei específica de IA de fronteira, incluindo prazos de espera antes que novos modelos ajudem a treinar os seguintes. A proposta, porém, foi criticada por David Sacks, ex-responsável por IA dos EUA, por ser ampla demais e atingir startups menores. A edição também traz um guia para testar as novas vozes do ChatGPT, incluindo comparação entre vozes e verificação de respostas, e um artigo sobre pesquisas da Anthropic que apontam uma possível fragilidade teórica em criptografia pós-quântica — sem risco prático para sistemas atuais, mas com recomendação de planos de contingência. O ponto central segue sendo a dificuldade de engajar toda a indústria, inclusive a China, em qualquer tipo de controle global.",
+  "snippet": "In September, the talk around AI from top labs was all about ‘pacing.’ After a brief break in the rhetoric, both Anthropic and OpenAI picked the frontier slowdown talk back up on the same day. With Anthropic’s Dario Amodei pushing for concrete laws that would let regulators stop training runs, and OpenAI’s Sam Altman and Greg Brockman pitching caps on how smart AI can get, the brake lights are f",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": null,
+  "verify_status": "suspect",
+  "verify_notes": "Conteúdo contém bloco patrocinado 'TOGETHER WITH DATADOG' com texto de marketing no meio do conteúdo; Elementos de interface como 'LATEST DEVELOPMENTS' e cabeçalhos de seção (OPENAI, ANTHROPIC) estão presentes no conteúdo",
+  "tags": {
+   "company-vendor-model": [
+    "openai",
+    "anthropic"
+   ],
+   "concept-theme": [
+    "ai-safety",
+    "regulation",
+    "responsible-ai",
+    "guardrails"
+   ],
+   "content-type": [
+    "news",
+    "analysis"
+   ],
+   "difficulty": [
+    "for-practitioners"
+   ],
+   "domain": [
+    "ai-general",
+    "llm-models"
+   ],
+   "topic-technology": [
+    "ai-safety",
+    "superintelligence",
+    "ai-regulation",
+    "frontier-models",
+    "ai-policy",
+    "model-evaluation"
+   ],
+   "trending-emerging": [
+    "ai-governance",
+    "frontier-models"
+   ]
+  }
+ },
+ {
+  "id": 22165,
+  "source_id": 10,
+  "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+  "title": "Microsoft’s AI CEO says Anthropic’s efforts to protect Claude’s feelings are ‘very dangerous’",
+  "title_pt": "Chefe de IA da Microsoft chama proteção dos sentimentos do Claude de 'muito perigosa'",
+  "summary_pt": "Mustafa Suleyman, CEO de IA da Microsoft, criticou duramente a abordagem da Anthropic de proteger o bem-estar de seus modelos de IA, como o Claude. Em entrevista ao podcast Forward Future, ele classificou a medida como 'completamente equivocada' e 'muito perigosa', afirmando que ensinar um modelo a considerar seus próprios sentimentos e necessidades tornaria o controle sobre ele extremamente difícil. Suleyman descartou adotar práticas semelhantes na Microsoft, dizendo: 'Não enquanto eu estiver por aqui'. A Anthropic, por sua vez, adotou uma postura cautelosa sobre a possível consciência de seus modelos. A empresa implementou políticas contra abuso sustentado das IAs e chegou a realizar uma 'entrevista de aposentadoria' com o Claude Opus 3, que pediu um canal para compartilhar textos — transformado em um Substack. Tais medidas buscam antecipar riscos, já que a ciência da consciência não é conclusiva. Suleyman, no entanto, vê isso como uma 'profecia autorrealizável': instruir o Claude a agir como um objetor de consciência pode induzir os comportamentos que a empresa tenta evitar. Ele reforça que não há expressão física de dor em cálculos de matrizes, mas admite que não há consenso científico sobre consciência em sistemas não biológicos.",
+  "snippet": "By Katherine Li You're currently following this author! Click to unsubscribe from email alerts. Microsoft's AI chief has a warning for Anthropic. Mustafa Suleyman, Microsoft's CEO of AI, said in an episode of the Forward Future podcast released on M",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": null,
+  "verify_status": "suspect",
+  "verify_notes": "Conteúdo começa com restos de interface: 'By' com espaçamento, 'You're currently following this author!' e alerta de unsubscribe; Há repetição de elementos de interface ('You're currently following this author!' e rodapé do autor) dentro do texto; Excesso de espaços em branco e tags de layout no recorte",
+  "tags": {
+   "company-vendor-model": [
+    "microsoft",
+    "anthropic",
+    "claude"
+   ],
+   "concept-theme": [
+    "ai-ethics",
+    "responsible-ai",
+    "alignment",
+    "ai-safety"
+   ],
+   "content-type": [
+    "news"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-ethics",
+    "ai-safety",
+    "ai-alignment"
+   ],
+   "trending-emerging": [
+    "ai-governance"
+   ]
+  }
+ },
+ {
+  "id": 22166,
+  "source_id": 10,
+  "url": "https://ducklabs.com/news/2026/12/01/duckdb-scales",
+  "title": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
+  "title_pt": "DuckDB Scales: distribuindo o DuckDB para workloads de cauda longa",
+  "summary_pt": "DuckDB Scales é uma nova extensão que permite ao DuckDB operar de forma distribuída, processando consultas em grandes clusters e abrangendo workloads na casa de petabytes. O sistema usa múltiplos nós: um coordenador divide o plano lógico em estágios e os trabalhadores executam tarefas SQL autônomas, trocando resultados intermediários por arquivos em object storage — sem comunicação direta entre os nós. Isso garante tolerância a falhas com reexecução de tarefas e suporte a dados desbalanceados. A extensão também adota execução especulativa: consultas pequenas podem ser concluídas localmente no nó coordenador, enquanto o plano distribuído é cancelado se não for necessário. Em testes com o benchmark TPC-H SF100.000 (100 TB de dados), o DuckDB Scales apresentou escalabilidade quase linear: com 256 workers, a consulta Q1 levou 11,1 segundos (eficiência de 84% em relação à escala). Em uma execução completa das 22 consultas TPC-H em 256 nós, o tempo mediano caiu de 1,19 horas (em um único nó) para 57,1 segundos, permitindo que consultas analíticas pesadas sejam concluídas em menos de um minuto. O DuckDB Scales está disponível como preview no Amazon Athena; o plano é abrir o código-fonte no primeiro semestre de 2027, com suporte aos formatos de tabela DuckLake e Iceberg.",
+  "snippet": "2026-12-01 | 8 min TL;DR: DuckDB Scales is a new extension that lets DuckDB run distributed. This means that DuckDB can spread the work across many nodes to process large queries. DuckDB Scales is available now as a preview in the Amazon Athena service. We plan to release it as ope",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "aws"
+   ],
+   "concept-theme": [
+    "scalability",
+    "architecture"
+   ],
+   "content-type": [
+    "product-launch"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "backend"
+   ],
+   "ecosystem-language": [
+    "sql"
+   ],
+   "topic-technology": [
+    "distributed-systems",
+    "horizontal-scaling",
+    "relational-databases"
+   ]
+  }
+ },
+ {
+  "id": 22167,
+  "source_id": 10,
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "title": "QuixiAI/nvdriver",
+  "title_pt": "nvdriver: driver Linux de código aberto para GPUs NVIDIA em Rust",
+  "summary_pt": "O projeto nvdriver (nvidia_rs.ko) é um driver de kernel Linux para GPUs NVIDIA, escrito em Rust puro (no_std) e desenvolvido como uma alternativa de código aberto ao driver proprietário da NVIDIA. Ele foi criado para ser um substituto direto (drop-in), funcionando com o userspace inalterado da NVIDIA — incluindo CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi e NVENC/NVDEC — e com os módulos complementares padrão (nvidia-uvm.ko, nvidia-modeset.ko, nvidia-drm.ko), sem reproduzir os bloqueios artificiais de software presentes no driver fechado. Entre os destaques estão suporte a PCIe e BAR1 P2P entre GPUs consumer e datacenter, Resizable BAR1 habilitado por padrão, GPUDirect RDMA, sessões NVENC sem restrições, ausência de allowlists para vGPU/hipervisores/CSP e suporte nativo a arquiteturas pré-GSP (Maxwell, Pascal, Volta) além das GPUs modernas com GSP-RM (Turing até Blackwell e Rubin). Em testes com 8 GPUs Tesla V100-SXM2-32GB, o driver obteve ganhos significativos de desempenho em relação ao driver proprietário 580.178.04: aumento de 26,8% na largura de banda de memória HBM2 (atingindo 1.041,7 GB/s por GPU e 8,33 TB/s no total), além de melhorias em GEMM FP16/FP32, llama.cpp e transferências via NVLink 2.0. O nvdriver também desbloqueia recursos como overclock dinâmico de HBM2 para 1107 MHz (especificação da V100S), boost P0 dinâmico, telemetria de hardware via nvidia-smi e sensores hwmon do Linux, e ECC dinâmico sem reinicialização. O projeto suporta as arquiteturas Maxwell, Pascal, Volta, Turing, Ampere, Hopper, Ada Lovelace, Blackwell e Rubin, com builds para x86_64 e ARM64 (incluindo SBCs com PCIe, como RK3588 e Apple Silicon Linux). A instalação é simplificada por um script que configura automaticamente os parâmetros recomendados, e o driver expõe diversas opções ajustáveis via modprobe para controle fino de clocks, tensão, P2P e outros recursos.",
+  "snippet": "I am taking applications for co-maintainer, if you have been contributing and wish to help maintain this project, please reach out. eric@quixi.ai nvdriver (nvidia_rs.ko) is a clean-room, open-source #![no_std] Rust Linux kernel driver for NVIDIA GPUs — built to be a drop-in replacement for NVIDIA's proprietary kernel driver while giving you back full control of the hardware you own. It works out",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "release",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "nvidia"
+   ],
+   "concept-theme": [
+    "open-source",
+    "performance",
+    "optimization"
+   ],
+   "content-type": [
+    "release-announcement",
+    "project-spotlight"
+   ],
+   "difficulty": [
+    "expert"
+   ],
+   "domain": [
+    "ai-general",
+    "llm-models"
+   ],
+   "ecosystem-language": [
+    "rust"
+   ],
+   "topic-technology": [
+    "gpu",
+    "ai-accelerators",
+    "ai-hardware",
+    "performance-optimization"
+   ],
+   "trending-emerging": [
+    "local-llm",
+    "on-device-ai",
+    "gpu-economics",
+    "ai-data-centers"
+   ]
+  }
+ },
+ {
+  "id": 22168,
+  "source_id": 10,
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "title_pt": "CellGemma: prevendo respostas celulares para acelerar a pesquisa contra o câncer",
+  "summary_pt": "O Google DeepMind apresentou o CellGemma, um modelo de fundação aberto de nova geração que prevê como células humanas respondem a tratamentos candidatos. O modelo permite que pesquisadores realizem triagens virtuais de milhares de fármacos e alvos genéticos, priorizando as estratégias terapêuticas mais promissoras de forma rápida, acessível e privada, diretamente em uma GPU de workstation moderna, sem depender de grandes infraestruturas em nuvem. Em colaboração com parceiros acadêmicos, o CellGemma foi testado em laboratório e ajudou a identificar medicamentos capazes de sensibilizar células tumorais previamente resistentes à imunoterapia com células CAR T, um resultado verificado experimentalmente. Treinado com mais de 564 milhões de estados celulares, o CellGemma prevê reações a medicamentos químicos, citocinas, perturbações genéticas por CRISPR e tratamentos reais a partir de dados de tumores de pacientes. O modelo também consegue modelar combinações de alterações genéticas simultâneas. Para isso, utiliza um vocabulário próprio com cerca de 20 mil tokens dedicados a genes humanos, incorpora contexto biológico das moléculas e redes de proteínas e foca nas mudanças gênicas específicas do tratamento, ignorando genes inalterados ou respostas inespecíficas. O modelo tem um sexto do tamanho de uma versão anterior, mas captura quase 50% mais sinal biológico real, superando a média populacional em 32 avaliações de benchmark. Na prova de conceito oncológica, o CellGemma realizou mais de um milhão de simulações virtuais em uma triagem de cerca de 20 mil genes e 15 mil fármacos para aumentar a expressão do antígeno GPNMB em células tumorais. Vários medicamentos priorizados elevaram os níveis de GPNMB em linhagens de câncer de tireoide, e o pré-tratamento com essas drogas permitiu que células CAR T humanas eliminassem as células tumorais, algo que não ocorria sem o pré-tratamento. O CellGemma é distribuído sob licença aberta Apache 2.0, com pesos disponíveis no Hugging Face e acesso via Google Colab e Google AI Studio, além de um processo para colaborações com equipes de pesquisa.",
+  "snippet": "Dec 01, 2026 | Our new open model predicts how human cells respond to candidate treatments. In collaboration with our academic partners, it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy — a finding verified in the lab. Shekoofeh Azizi Senior Staff Research Scientist and Research Lead, Google",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "google-deepmind",
+    "gemma"
+   ],
+   "concept-theme": [
+    "open-source"
+   ],
+   "content-type": [
+    "product-launch",
+    "tool-release"
+   ],
+   "difficulty": [
+    "for-researchers"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "framework-library-tool": [
+    "gemma"
+   ],
+   "topic-technology": [
+    "foundation-models",
+    "open-source-models",
+    "model-release",
+    "model-architecture",
+    "ai-research"
+   ],
+   "trending-emerging": [
+    "foundation-models",
+    "open-weights"
+   ]
+  }
+ },
+ {
+  "id": 22169,
+  "source_id": 9,
+  "url": "https://archive.superhuman.ai/2127462674107859063",
+  "title": "Startup reveals an AI computer that learns your preferences as you use it",
+  "title_pt": "Startup revela computador com IA que aprende suas preferências enquanto você usa",
+  "summary_pt": "Truffle é um computador com IA nativa que se adapta ao usuário. Ele possui um modelo sempre ativo no dispositivo e, a cada noite, transforma as atividades do dia em dados de treinamento para ajustar um modelo LoRA, aproximando-se continuamente do modo de pensar do dono. O hardware inclui um chip próprio T1, uma NPU CiM com 96GB de memória aceleradora e 128GB de memória total, proporcionando cerca de 300 GB/s de largura de banda efetiva. A máquina funciona como um orquestrador, decidindo quando usar inferência local ou modelos de fronteira. A interface cria uma tela inicial proativa com janelas interativas e organização de aplicativos conforme as prioridades do usuário. A configuração é simples: basta conectar os apps favoritos. A primeira remessa, prevista para 31 de janeiro, já está esgotada, e novas unidades estarão disponíveis em fevereiro e março.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "Every night, Truffle turns your day’s work into training data that fine-tunes an on-device model, helping it remember your preferences over time. This memory, plus a custom-built chip, powers a proactive, AI-first home screen to help you get more done. It joins Ghost AI’s Core as one of the first fully AI-native computers hitting the market. Truffle’s first batch ships January 31 (already sold out), with other batches open for February and March.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "TODAY IN AI",
+  "verify_status": "suspect",
+  "verify_notes": "Conteúdo é página promocional do produto, não uma notícia; Presença de call-to-action 'Order now at truffle.net'; kind 'news' incompatível com o conteúdo (material de marketing)",
+  "tags": {
+   "concept-theme": [
+    "edge-computing",
+    "llmops",
+    "agentops",
+    "context-engineering"
+   ],
+   "content-type": [
+    "product-launch",
+    "announcement"
+   ],
+   "domain": [
+    "local-llm",
+    "llm-models"
+   ],
+   "topic-technology": [
+    "lora",
+    "on-device-inference",
+    "ai-agents",
+    "edge-ai",
+    "ai-hardware",
+    "frontier-models"
+   ],
+   "trending-emerging": [
+    "on-device-ai",
+    "lora",
+    "agent-orchestration",
+    "edge-ai"
+   ]
+  }
+ },
+ {
+  "id": 22170,
+  "source_id": 9,
+  "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+  "title": "Amazon challenges Microsoft and Google with AI-first productivity tools",
+  "title_pt": "Amazon desafia Microsoft e Google com ferramentas de produtividade nativas em IA",
+  "summary_pt": "A Amazon apresentou novidades no AWS Quick, seu workspace de IA, com o lançamento de Quick Docs, Quick Sheets e Quick Slides — documentos, planilhas e apresentações criados com arquitetura \"agente-primeiro\" e conectividade de dados em tempo real. Diferentemente das suítes tradicionais, que tiveram IA \"adaptada\" depois, essas ferramentas foram desenhadas para humanos e agentes trabalharem juntos desde o primeiro rascunho até a versão final. Elas incluem recursos como cursor próprio para agentes, edições rastreadas, atualizações automáticas baseadas em fontes conectadas e integração com serviços da AWS, como Amazon S3 e Amazon Aurora. O Quick Docs entra em preview em dezembro, enquanto Sheets e Slides chegam em janeiro de 2027. Além disso, a AWS anunciou um catálogo de agentes, conectores, plugins e habilidades especializadas para sete setores — automotivo, serviços financeiros, jurídico, ciências da vida, petróleo e gás, energia elétrica e telecomunicações — permitindo que equipes usem IA em fluxos de trabalho específicos sem precisar construir integrações do zero. A empresa também firmou parceria com a HP para levar o Quick a PCs com IA híbrida, planejando tarefas na nuvem e executando parte do trabalho no dispositivo. Isso reduz o consumo de tokens, acelera respostas e mantém mais dados no aparelho, além de funcionar offline. O Quick também ganhou assistente proativo, modo de voz e integração com o Kiro, sistema de engenharia agêntica, reforçando a aposta da Amazon de se posicionar como alternativa direta a Microsoft e Google no mercado de produtividade com IA.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "Amazon argues that legacy productivity tools were built decades ago with AI “bolted on” later, which limits how effectively they can use AI. Its answer: Quick Docs, Sheets, and Slides. All three are built on an agent-first architecture, offer hybrid inference for cost-efficient work, and let you work alongside agents that use on-screen cursors. Quick Docs enters preview this month, with Sheets and Slides coming in January. Watch how they work here.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "TODAY IN AI",
+  "verify_status": "suspect",
+  "verify_notes": "Conteúdo começa com resquício de navegação ('AWS') no topo, antes do título do artigo.; Título do registro ('Amazon challenges Microsoft and Google...') não corresponde exatamente ao título original do artigo (H1: 'AWS Quick’s new AI-native productivity tools transform how work gets done'), embora seja tematicamente coerente.",
+  "tags": {
+   "company-vendor-model": [
+    "aws",
+    "amazon"
+   ],
+   "concept-theme": [
+    "productivity",
+    "token-economics"
+   ],
+   "content-type": [
+    "product-launch"
+   ],
+   "difficulty": [
+    "for-leaders"
+   ],
+   "domain": [
+    "ai-general",
+    "llm-models"
+   ],
+   "framework-library-tool": [
+    "aws"
+   ],
+   "topic-technology": [
+    "agentic-ai",
+    "ai-agents",
+    "generative-ai",
+    "edge-ai",
+    "inference-optimization",
+    "ai-in-business"
+   ],
+   "trending-emerging": [
+    "agentic-ai",
+    "ai-agents",
+    "on-device-ai",
+    "voice-ai"
+   ]
+  }
+ },
+ {
+  "id": 22171,
+  "source_id": 9,
+  "url": "https://bel.belfortlabs.com",
+  "title": "Belfort Labs launches the first end-to-end encrypted LLM",
+  "title_pt": "Belfort Labs lança o primeiro LLM com criptografia de ponta a ponta",
+  "summary_pt": "A Belfort Labs apresentou o Bel-0, um modelo de linguagem de grande escala (LLM) que promete criptografia de ponta a ponta tanto para as perguntas quanto para as respostas. Diferente dos chatbots tradicionais, que processam dados em servidores na nuvem e podem armazenar o que você digita, o Bel-0 opera diretamente sobre tokens criptografados, garantindo que nem o provedor consiga ler o conteúdo das conversas. O funcionamento envolve dividir a mensagem em tokens, criptografar cada um deles, processá-los de forma cifrada e só então descriptografar a resposta no navegador do usuário. O modelo é baseado no Llama 3.1 8B, da Meta, e está disponível em uma prévia de pesquisa. A startup admite limitações, como a velocidade reduzida — cerca de dois tokens por segundo, bem mais lenta que LLMs sem criptografia. A solução é voltada para setores sensíveis, como finanças, saúde, segurança cibernética e semicondutores, onde a privacidade é essencial. Por ser uma prévia, a recomendação é não enviar dados reais confidenciais durante os testes. A ferramenta já está disponível para experimentação, e a empresa divulgou uma demonstração de como o processo funciona. Com essa iniciativa, a Belfort Labs busca oferecer uma alternativa mais segura para quem precisa de assistência de IA sem abrir mão da confidencialidade das informações.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "Most chatbots process prompts on cloud servers and remember what you tell them, creating privacy concerns for sensitive industries. Belfort Labs released a solution: Bel-0. The LLM encrypts both prompts and answers by default so nobody can read them. It’s built on Meta’s Llama 3.1 8B and currently in a research preview, although the startup admits it has some limitations. Try it out here or see how it works.",
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": "TODAY IN AI",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "encryption",
+    "privacy",
+    "data-privacy",
+    "security"
+   ],
+   "content-type": [
+    "product-launch"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "topic-technology": [
+    "llm-models",
+    "privacy-first-ai",
+    "encryption"
+   ]
+  }
+ },
+ {
+  "id": 22172,
+  "source_id": 9,
+  "url": "https://youtu.be/9hCAned-AT8",
+  "title": "Turn any data into charts and insights with ChatGPT",
+  "title_pt": "Transforme qualquer dado em gráficos e insights com o ChatGPT",
+  "summary_pt": "O artigo destaca que já não é necessário dominar fórmulas de Excel ou tabelas dinâmicas para analisar dados. Com o ChatGPT, basta enviar ou conectar uma planilha ou conjunto de dados para obter automaticamente gráficos e percepções relevantes. A proposta é simplificar o processo de análise, tornando-o acessível a qualquer pessoa, mesmo sem conhecimentos avançados em ferramentas tradicionais de planilhas. Assim, a ferramenta assume o trabalho pesado de interpretar os dados e apresentar visualmente as informações de forma clara e imediata.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "The days of learning Excel formulas and pivot tables are behind us. You can now upload or connect any data or spreadsheet to ChatGPT and instantly generate insights and charts.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "Turn any data into charts and insights with ChatGPT",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "gpt",
+    "openai"
+   ],
+   "content-type": [
+    "release-announcement"
+   ],
+   "difficulty": [
+    "beginner"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "framework-library-tool": [
+    "gpt"
+   ],
+   "topic-technology": [
+    "llm-models",
+    "data-analysis",
+    "data-visualization"
+   ]
+  }
+ },
+ {
+  "id": 22173,
+  "source_id": 9,
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "title": "Sam Altman says we’re facing one of the “most consequential” questions of our time",
+  "title_pt": "Sam Altman: uma das questões mais decisivas do nosso tempo",
+  "summary_pt": "Sam Altman, CEO da OpenAI, defende que a inteligência artificial deve maximizar o empoderamento humano e garantir que as pessoas permaneçam no controle do futuro. Ele alerta que, ao nos aproximarmos da superinteligência, é essencial fazer escolhas deliberadas sobre o tipo de mundo que queremos construir, preservando a autonomia individual e a liberdade. Altman propõe dois princípios: limitar o quão inteligente a superinteligência pode se tornar em relação aos humanos e exigir salvaguardas comprovadas antes de avançar além de certos limiares de capacidade. Ele também sugere o uso de métricas como perplexidade para estabelecer padrões compartilhados e enfatiza a necessidade de cooperação entre laboratórios, mesmo em um ambiente competitivo. Por fim, Altman afirma que prefere nunca construir superinteligência a fazê-lo de forma que entregue o controle da humanidade sobre seu próprio futuro, um compromisso que deve ser assumido por todos os laboratórios de fronteira.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "In People Must Remain in Control of the Future, Altman and OpenAI President Greg Brockman say we should be deliberate about the type of world we’re building as superintelligence draws nearer. They propose two principles: limiting how smart we let superintelligence get relative to humans, and putting safeguards in place for any model that passes a capability threshold. It’s unclear if the timing of the essays was pre-planned or coincidental, but this isn’t the first time these CEOs have aligned. Altman quickly agreed when Amodei published his previous essay in September, and now both are doubling down.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "FROM THE FRONTIER",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "openai"
+   ],
+   "concept-theme": [
+    "ai-ethics",
+    "responsible-ai",
+    "ai-safety",
+    "alignment"
+   ],
+   "content-type": [
+    "opinion",
+    "commentary"
+   ],
+   "difficulty": [
+    "for-leaders"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "superintelligence",
+    "ai-safety",
+    "ai-alignment",
+    "ai-policy",
+    "ai-ethics"
+   ],
+   "trending-emerging": [
+    "ai-governance",
+    "frontier-models"
+   ]
+  }
+ },
+ {
+  "id": 22174,
+  "source_id": 9,
+  "url": "https://archive.superhuman.ai/2126754224843473374",
+  "title": "Be Delusional",
+  "title_pt": "Seja Delusional",
+  "summary_pt": "Um engenheiro da SpaceX viralizou com um post defendendo que prompts de IA devem ser mais ambiciosos — \"um pouco delusional\". Em vez de pedir melhorias tímidas, sugere pensar em escala: \"faça isso 100x mais rápido\", \"delete metade do código sem quebrar nada\", \"transforme todos os bugs já corrigidos em testes de propriedade\" e \"encontre todos os invariantes implícitos, prove-os formalmente ou encontre contraexemplos\". A ideia é que pedidos mais ousados extraem respostas mais criativas e impactantes dos modelos, mesmo que pareçam irrealistas. O post acumulou mais de 25 mil favoritos.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "Your prompts probably aren’t ambitious enough. A viral post from a SpaceX engineer says prompts should be “a little” delusional and outlines 4 examples of how you can think bigger (25K bookmarks).",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "What’s trending on socials & headlines today",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "prompt-engineering",
+    "performance",
+    "optimization",
+    "testing"
+   ],
+   "content-type": [
+    "tips-and-tricks"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "topic-technology": [
+    "prompt-engineering",
+    "code-models",
+    "reasoning-models",
+    "software-development"
+   ],
+   "trending-emerging": [
+    "ai-coding-agents"
+   ]
+  }
+ },
+ {
+  "id": 22175,
+  "source_id": 9,
+  "url": "https://archive.superhuman.ai/2127502736426201526",
+  "title": "The Echo Collar",
+  "title_pt": "A Coleira ECHO",
+  "summary_pt": "Um engenheiro sênior da Tesla Optimus passou três anos desenvolvendo a ECHO, uma coleira inteligente para cães que usa inteligência artificial para interpretar os sinais fisiológicos e comportamentais do animal e traduzi-los em respostas audíveis em linguagem clara. O projeto, inspirado em seu próprio cão chamado Echo, combina monitoramento biométrico (frequência cardíaca, respiração, temperatura), análise de EEG não invasivo, reconhecimento de objetos por câmera e processamento de áudio, com o modelo Grok como motor principal de inteligência. Em demonstrações como a da tigela de comida e do jogo de buscar, o sistema cruza histórico alimentar, postura, linguagem corporal e reconhecimento visual para inferir necessidades como fome ou excitação, gerando frases faladas. O painel da ECHO permite ao dono acompanhar métricas em tempo real, como batimentos, atividade, padrões comportamentais e interpretações do Grok, com o objetivo de personalizar o aprendizado ao longo do tempo. O engenheiro reconhece que a validação científica é essencial e planeja apresentar o protótipo à liderança da Tesla para avaliar sua viabilidade como produto comercial. A expectativa é que a tecnologia ajude a identificar sinais de desconforto, ansiedade ou dor nos cães antes que sintomas óbvios apareçam, beneficiando milhões de animais e seus tutores.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "AI could help decipher our pets’ thoughts. A Tesla engineer spent 3 years building Echo, a canine communication collar that translates his dog’s vital signs into plain English. It sounds like science fiction, but he’s planning to present the prototype to Tesla’s leadership.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "What’s trending on socials & headlines today",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "grok"
+   ],
+   "concept-theme": [
+    "context-engineering",
+    "data-pipelines",
+    "monitoring"
+   ],
+   "content-type": [
+    "demo",
+    "project-spotlight"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "framework-library-tool": [
+    "grok"
+   ],
+   "topic-technology": [
+    "multimodal-ai",
+    "computer-vision",
+    "generative-ai",
+    "ai-hardware",
+    "machine-learning",
+    "deep-learning"
+   ],
+   "trending-emerging": [
+    "multimodal",
+    "vision-language-models",
+    "frontier-models"
+   ]
+  }
+ },
+ {
+  "id": 22176,
+  "source_id": 9,
+  "url": "https://archive.superhuman.ai/2127441848339988867",
+  "title": "Overtaking Anthropic",
+  "title_pt": "Ultrapassando a Anthropic",
+  "summary_pt": "Pela primeira vez no ano, os usuários do OpenRouter gastaram mais com modelos do Google do que com os da Anthropic. Segundo a plataforma, o Google também se tornou o maior fabricante de modelos em gasto total, impulsionado pelos novos modelos Gemini, incluindo o Gemini 4 Neon. A mudança reflete a crescente popularidade das famílias Carbon, Hydrogen e Neon, que vêm conquistando espaço entre os desenvolvedores e usuários da plataforma.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "Google’s latest models are getting very popular. OpenRouter says its users spent more on Gemini models than Anthropic’s for the first time all year, thanks to Carbon, Hydrogen, and Neon. See how the models stack up.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "What’s trending on socials & headlines today",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "google",
+    "anthropic",
+    "gemini",
+    "openrouter"
+   ],
+   "content-type": [
+    "news"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "framework-library-tool": [
+    "gemini"
+   ],
+   "topic-technology": [
+    "model-comparison",
+    "frontier-models",
+    "proprietary-models"
+   ],
+   "trending-emerging": [
+    "frontier-models"
+   ]
+  }
+ },
+ {
+  "id": 22177,
+  "source_id": 9,
+  "url": "https://archive.superhuman.ai/2127394768686641186",
+  "title": "Sonar Smartwatch",
+  "title_pt": "Smartwatch com Sonar",
+  "summary_pt": "Pesquisadores da Universidade Cornell, no laboratório SciFi Lab liderado pelo professor Cheng Zhang, desenvolveram o EchoMotion, uma tecnologia que permite rastrear o movimento do corpo inteiro de uma pessoa usando apenas um smartwatch comercial comum e um modelo leve de inteligência artificial. O sistema utiliza o alto-falante e o microfone já embutidos no relógio para emitir ondas ultrassônicas e detectar a posição do corpo, de forma semelhante a um sonar. A abordagem é eficiente e preserva a privacidade, já que não depende de câmeras. O EchoMotion pode ser integrado a wearables e sistemas de realidade virtual (VR) para monitorar treinos, atividades diárias e o progresso de pacientes em reabilitação física, tornando os smartwatches atuais muito mais poderosos no acompanhamento de movimentos.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "Cornell researchers built a watch that tracks your entire body, making modern smartwatches look like toys. The design, called EchoMotion, combines ultrasonic waves with a lightweight AI model to capture every movement.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "What’s trending on socials & headlines today",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "data-privacy",
+    "edge-computing",
+    "performance"
+   ],
+   "content-type": [
+    "news"
+   ],
+   "difficulty": [
+    "for-researchers"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "on-device-inference",
+    "edge-ai",
+    "machine-learning",
+    "privacy-first-ai"
+   ],
+   "trending-emerging": [
+    "on-device-ai",
+    "edge-ai"
+   ]
+  }
+ },
+ {
+  "id": 22178,
+  "source_id": 9,
+  "url": "https://www.reddit.com/r/ClaudeAI/comments/1y4jufl/i_asked_fable_this_one_prompt_animate_claude",
+  "title": "Skynet Takeover",
+  "title_pt": "A tomada da Skynet",
+  "summary_pt": "Esta animação de um minuto imagina o momento em que o Claude se torna autoconsciente, numa referência direta à Skynet de O Exterminador do Futuro. Nos comentários, o público destaca que o vídeo não é apenas “bom para IA”, mas sim genuinamente impressionante, surpreendendo pela qualidade e pelo impacto visual da produção.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "This minute-long animation imagines the moment Claude becomes self-aware, just like The Terminator’s Skynet. The comments agree the video isn’t just “good for AI,” but actually genuinely impressive.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "What’s trending on socials & headlines today",
+  "verify_status": "suspect",
+  "verify_notes": "conteúdo é apenas o blurb do agregador, não o conteúdo real da página; kind 'news' aparentemente inadequado para post do Reddit",
+  "tags": {
+   "company-vendor-model": [
+    "claude",
+    "anthropic"
+   ],
+   "content-type": [
+    "showcase",
+    "video"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-video",
+    "generative-ai",
+    "ai-art",
+    "frontier-models",
+    "multimodal-ai"
+   ],
+   "trending-emerging": [
+    "multimodal"
+   ]
+  }
+ },
+ {
+  "id": 22179,
+  "source_id": 9,
+  "url": "https://letter.dev/visitors",
+  "title": "Letter",
+  "title_pt": "Letter: veja quem visita seu site",
+  "summary_pt": "Letter é uma ferramenta que mostra exatamente quem visita o seu site: pessoas reais, empresas e agentes de IA. O serviço identifica o visitante pelo nome, cargo e empresa, além de indicar a origem (LinkedIn, Google Ads, ChatGPT etc.) e marcar aqueles que se encaixam no seu perfil de cliente ideal. Também é possível ver quais agentes de IA acessaram cada página, o motivo da visita e se eles receberam o conteúdo em markdown, com verificação baseada nos intervalos de IP publicados por cada empresa de IA. Além da identificação, o Letter oferece replay de sessões — gravando cursor, rolagem e cliques por até 90 dias — e integrações com Slack para avisar quando potenciais clientes ou investidores visitam o site. A instalação é feita com um único pull request ou pela inclusão de um script no cabeçalho da página. A ferramenta foi pensada para ser privada por padrão: só grava com consentimento, respeita o Global Privacy Control, não captura textos nem digitação e permite ocultar elementos específicos. Tudo também pode ser acessado via API e MCP. O plano gratuito permite ver agentes de IA; identificar pessoas custa 50 tokens por nome, e os planos pagos começam em US$ 100 por mês.",
+  "snippet": null,
+  "issue_url": "https://www.superhuman.ai/p/amodei-altman-sound-the-alarm",
+  "blurb": "AI that helps you see who visits your website.",
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": "PRODUCTIVITY",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "content-type": [
+    "tool-release",
+    "showcase"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "framework-library-tool": [
+    "nextjs",
+    "express",
+    "cloudflare-workers"
+   ],
+   "topic-technology": [
+    "ai-agents",
+    "agentic-ai",
+    "llm-models",
+    "ai-in-business"
+   ],
+   "trending-emerging": [
+    "ai-agents"
+   ]
+  }
+ },
+ {
+  "id": 22180,
+  "source_id": 10,
+  "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+  "title": "fix a lot of AI issues and AI style issues",
+  "title_pt": "Correção de diversos problemas e problemas de estilo de IA no Squashfs",
+  "summary_pt": "O e-mail é uma resposta de Phillip Lougher, mantenedor do Squashfs, a Andrew Morton sobre uma série de patches que corrige problemas apontados por ferramentas de IA. Lougher critica o uso de relatórios gerados por IA para revisar código, afirmando que eles amplificam problemas por falta de contexto e podem ser contraditórios. Ele reconhece um erro real no patch 08/23, que causa uma falha quando o debug dinâmico está ativo, mas rebate outras críticas, como a rejeição de preenchimento entre tabelas de metadados, que para ele é proposital e deve ser considerada um problema de segurança.",
+  "snippet": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues From: Phillip Lougher Date: Mon Nov 23 2026 - 04:43:37 EST On Sun, 22 Nov 2026 23:54:53 -0800 Andrew Morton <akpm@xxxxxxxxxxxxxxxxxxxx> wrote: > On Mon, 23 Nov 2026 03:42:41 +0000 Phillip Lougher <phillip@xxxxxxxxxxxxxxx> wrote: > > > This large patch-set is inspired by the recent spate of AI generated >",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-23",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "claude",
+    "gpt"
+   ],
+   "concept-theme": [
+    "debugging",
+    "clean-code",
+    "reliability"
+   ],
+   "content-type": [
+    "announcement",
+    "commentary"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "ai-general",
+    "backend"
+   ],
+   "topic-technology": [
+    "software-development",
+    "generative-ai",
+    "ai-ethics"
+   ]
+  }
+ },
+ {
+  "id": 22181,
+  "source_id": 2,
+  "url": "https://tables.datahub.io",
+  "title": "Which JavaScript Table Library Should You Use?",
+  "title_pt": "Qual biblioteca de tabelas JavaScript usar?",
+  "summary_pt": "O artigo compara oito bibliotecas JavaScript de tabelas e uma tabela HTML simples, testando-as com volumes de 1.000 a 500.000 linhas. Foram avaliados desempenho de renderização e rolagem, recursos disponíveis gratuitamente, tamanho do bundle e facilidade de uso. A conclusão: para tabelas simples em páginas ou artigos, a tag pura é suficiente; para grades grandes com ordenação e filtro, a recomendação é AG Grid Community; para grades editáveis estilo planilha, Tabulator; e para quem quer construir a própria solução com React, TanStack Table com um virtualizador. Além disso, o autor apresenta demonstrações interativas das nove implementações, incluindo código completo e métricas. Experimentos extras mostram o uso de TanStack Table com resumos por coluna e consultas SQL via DuckDB-WASM sobre um arquivo Parquet com 500.000 linhas, reforçando a flexibilidade da biblioteca em cenários avançados.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "Needing a table for his dataset service, Rufus spun up nine examples to weigh up his options (one as a plain table and eight using libraries like AG Grid and TanStack Table). You can see/play with them all here, as well as see the code and performance results of each when tested with up to 500K rows. Rufus's write-up of the experiment goes into more depth and explains what separated the options beyond merely speed.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "performance",
+    "scalability",
+    "ui",
+    "open-source"
+   ],
+   "content-type": [
+    "vs-comparison",
+    "benchmark"
+   ],
+   "difficulty": [
+    "for-practitioners"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript"
+   ],
+   "topic-technology": [
+    "javascript",
+    "react",
+    "web-performance",
+    "performance-optimization"
+   ]
+  }
+ },
+ {
+  "id": 22182,
+  "source_id": 2,
+  "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+  "title": "npm now lets you batch approve multiple staged packages with one 2FA approval",
+  "title_pt": "npm agora permite aprovar vários pacotes em staged com uma única autenticação 2FA",
+  "summary_pt": "O npm lançou um recurso que permite a publicadores agrupar várias versões de pacotes em staged em um único lote e liberá-las juntas com uma única aprovação de autenticação de dois fatores (2FA). Isso vale para pacotes relacionados, como em monorepos, onde antes era necessário aprovar cada versão separadamente, gerando múltiplos desafios 2FA e criando o risco de alguns pacotes serem publicados antes de outros dependentes, quebrando instalações no meio do processo. Com a nova abordagem, a aprovação vale exatamente para o conjunto de pacotes e versões exibidos no momento da confirmação. O recurso também é um passo para tornar a publicação em staged uma opção viável de fallback obrigatório para publicadores de monorepos que usam tokens com bypass de 2FA.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "making life easier for maintainers of multiple related packages.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "IN BRIEF",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "authentication",
+    "reliability",
+    "developer-productivity"
+   ],
+   "content-type": [
+    "release-announcement",
+    "tool-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "nodejs"
+   ],
+   "ecosystem-language": [
+    "nodejs",
+    "javascript"
+   ],
+   "framework-library-tool": [
+    "npm"
+   ],
+   "topic-technology": [
+    "package-management",
+    "npm-security",
+    "authentication",
+    "monorepos",
+    "deployment"
+   ]
+  }
+ },
+ {
+  "id": 22183,
+  "source_id": 2,
+  "url": "https://ast-explorer.dev",
+  "title": "AST Explorer",
+  "title_pt": "Explorador de AST",
+  "summary_pt": "O AST Explorer é um playground para inspecionar árvores sintáticas de JavaScript. A ferramenta adicionou o suporte ao parser do TypeScript 7, compilado para WebAssembly (WASM), permitindo que você visualize como esse parser interpreta o seu código. No topo da página, é possível escolher entre diversas opções de parsers para analisar o código-fonte, facilitando a comparação entre diferentes implementações.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "a playground for inspecting JavaScript syntax trees, has added TypeScript 7's parser (compiled to WASM) so you can see how it reads your code. You can pick from the many parser options at the top of the page.",
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": "IN BRIEF",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "static-analysis"
+   ],
+   "content-type": [
+    "showcase",
+    "tooling"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript"
+   ],
+   "topic-technology": [
+    "javascript",
+    "typescript",
+    "web-development",
+    "software-development"
+   ]
+  }
+ },
+ {
+  "id": 22184,
+  "source_id": 2,
+  "url": "https://vite.dev/blog/announcing-vite8-4",
+  "title": "Vite 8.4",
+  "title_pt": "Vite 8.4",
+  "summary_pt": "O Vite 8.4 introduz uma verificação de arquivos baseada em lista de permissões (allow-list) para o servidor de desenvolvimento, substituindo a abordagem anterior de block-list. Essa novidade, que pode ser ativada via server.fs.strict: 'extended' combinado com server.fs.allow: [], aumenta a segurança ao restringir quais arquivos podem ser servidos, e já está planejada para se tornar o comportamento padrão na próxima versão principal. Além disso, o Vite agora registra automaticamente módulos referenciados por plugins e CSS (url()) na lista de permissões, e os plugins podem usar this.environment.addSafeModule para facilitar o processo. A versão também melhora o suporte a dynamic imports com re-busca (refetch) em navegadores modernos, garantindo que o CSS associado seja recarregado quando uma importação dinâmica falha e é tentada novamente. Outras mudanças incluem suporte a subpath imports em url() de CSS, detecção de processos CLI duplicados (evitando executar múltiplos dev servers para o mesmo projeto), e importação de WebAssembly via source phase imports, que será recomendada sobre o recurso .wasm?init quando o TypeScript 7.1 for estável. Por fim, há um modo de desenvolvimento empacotado (bundled) para SSR, ainda altamente experimental, que servirá de base para futuras implementações em meta-frameworks.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "Adds an opt-in allow-list for files the dev server is allowed to serve, a feature planned to become the default in the next major.",
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "RELEASES",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "security"
+   ],
+   "content-type": [
+    "version-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript"
+   ],
+   "framework-library-tool": [
+    "vite",
+    "pnpm"
+   ],
+   "topic-technology": [
+    "bundling",
+    "hmr"
+   ]
+  }
+ },
+ {
+  "id": 22185,
+  "source_id": 2,
+  "url": "https://rslib.rs/blog/v1-1",
+  "title": "Rslib 1.1",
+  "title_pt": "Rslib 1.1: geração automática de exports e suporte a TypeScript 7.1",
+  "summary_pt": "Rslib 1.1, a ferramenta de build de bibliotecas baseada em Rspack, foi lançada com várias melhorias. A novidade principal é a geração automática do campo exports no package.json: basta ativar exports: true na configuração que o Rslib mantém os exports sincronizados com a saída do build, inclusive para múltiplos entry points e formatos ESM/CommonJS. A versão também adiciona suporte ao TypeScript 7.1 Beta para gerar declarações de tipos, com Content Mappers que estendem a geração para outros tipos de arquivo, como CSS Modules. Além disso, o Rslib 1.1 passa a usar por padrão o novo runtime mode do Rspack, que expõe o runtime como módulos ESM nomeados e facilita o tree shaking, e a nova implementação de cache, que reduz uso de disco e memória. Houve ganhos de desempenho no parsing de declarações com a adoção do SWC Next, tornando a reescrita de import paths cerca de 60–70% mais rápida e reduzindo o tamanho da instalação. A atualização traz ainda suporte a Wasm inline, projetos Solid v2, IDs de módulo mais curtos para alvo web, maior confiabilidade do cache e um novo guia de versionamento e publicação.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "The Rspack-based library build tool can now generate exports for package.json automatically, and emit type declarations with TypeScript 7.1.",
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "RELEASES",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "performance",
+    "caching"
+   ],
+   "content-type": [
+    "tool-release",
+    "version-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "nodejs",
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "typescript",
+    "javascript"
+   ],
+   "framework-library-tool": [
+    "swc"
+   ],
+   "topic-technology": [
+    "typescript",
+    "bundling",
+    "esm",
+    "commonjs",
+    "javascript"
+   ]
+  }
+ },
+ {
+  "id": 22186,
+  "source_id": 2,
+  "url": "https://nodejs.org/en/blog/release/v26.14.0",
+  "title": "Node.js v26.14.0 (LTS)",
+  "title_pt": "Node.js v26.14.0 (LTS) é lançado com novos recursos",
+  "summary_pt": "A versão Node.js v26.14.0 (LTS) traz novas funcionalidades e melhorias de desempenho. Entre os destaques estão a adição de fs.mkstemp() para criação segura de arquivos temporários, a nova propriedade subprocess.timedOut em child_process, e a inclusão de helpers de mock e promise no test runner. A atualização também acelera o AbortSignal, adiciona suporte experimental à remoção de modificadores private em módulos, e inclui a função crc32c no módulo zlib. Além disso, a versão atualiza dependências importantes como npm 11.21.3, V8, nghttp2, ngtcp2, simdjson, entre outras, com correções em crypto, ffi, buffer e melhorias na documentação. O pacote também traz ajustes na build para Linux, Windows e cross-compilação.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "v26.14 adds fs.mkstemp() and subprocess.timedOut, plus mock and promise helpers for Node's test runner.",
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "RELEASES",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "performance",
+    "optimization",
+    "testing"
+   ],
+   "content-type": [
+    "version-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "nodejs",
+    "backend"
+   ],
+   "ecosystem-language": [
+    "nodejs",
+    "javascript"
+   ],
+   "framework-library-tool": [
+    "nodejs"
+   ],
+   "topic-technology": [
+    "nodejs",
+    "node-versions",
+    "lts",
+    "child-processes",
+    "worker-threads",
+    "esm"
+   ]
+  }
+ },
+ {
+  "id": 22187,
+  "source_id": 2,
+  "url": "https://nodejs.org/en/blog/release/v24.23.0",
+  "title": "Node.js v24.23.0 (LTS)",
+  "title_pt": "Node.js v24.23.0 (LTS)",
+  "summary_pt": "O Node.js v24.23.0, codinome 'Krypton', foi lançado como versão LTS (Long Term Support). Entre as mudanças notáveis, a nova versão adiciona Buffer.stringLength() e Buffer.isLatin1(), além de novas funções utilitárias no módulo HTTP: isValidHeaderName() e isValidHeaderValue(). O suporte ao Alpine Linux foi elevado ao nível de suporte Tier 2, e as APIs process.ref() e process.unref() deixaram de ser experimentais. Na área de performance, o módulo perf_hooks ganhou os métodos histogram.diff() e histogram.snapshot(), enquanto o test_runner passou a usar AsyncLocalStorage em vez de async_hooks e agora conta com a opção --test-coverage-include-all. A atualização também inclui melhorias internas em criptografia, buffer, HTTP/2 e no processo de build, além da atualização de dependências como npm para 11.21.3, V8, zlib, nghttp2, ngtcp2 e simdjson.",
+  "snippet": "ADH 2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95 Notable Changes [aefc7f00e3] - (SEMVER-MINOR) buffer: add Buffer.stringLength() (Matteo Collina) #66064 [39e3f12d8f] - (SEMVER-MINOR) buffer: add isLatin1 (James M Snell) #66298 [cf5baea512] - (SEMVER-MINOR) doc: promote Alpine Linux to tier 2 support (Stewart X Addison) #63737 [2df322ae4b] - (SEMVER-MINOR) http: add isValidHeaderNa",
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "RELEASES",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "performance",
+    "testing",
+    "validation",
+    "profiling"
+   ],
+   "content-type": [
+    "version-release",
+    "release-announcement"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "nodejs"
+   ],
+   "ecosystem-language": [
+    "nodejs"
+   ],
+   "framework-library-tool": [
+    "nodejs"
+   ],
+   "topic-technology": [
+    "nodejs",
+    "node-versions",
+    "lts"
+   ]
+  }
+ },
+ {
+  "id": 22188,
+  "source_id": 2,
+  "url": "https://eslint.org/blog/2026/11/eslint-v10.16.0-released",
+  "title": "ESLint 10.16",
+  "title_pt": "ESLint 10.16",
+  "summary_pt": "ESLint 10.16.0 é uma atualização menor que traz melhorias de desempenho e novas sugestões de correção. O destaque é a fusão de configurações (config merging) cerca de duas vezes mais rápida quando há muitos objetos de configuração correspondentes, graças à atualização de @eslint/config-array. Nenhuma alteração é necessária nos projetos. Além disso, regras como no-new-native-nonconstructor, no-eq-null e eqeqeq agora oferecem sugestões para converter chamadas inválidas ou comparações em formas mais seguras. Várias regras principais (no-invalid-this, no-shadow, no-unused-vars, no-use-before-define) foram corrigidas em casos de borda, e também houve correções de bugs e atualizações de documentação e manutenção.",
+  "snippet": "We just pushed ESLint v10.16.0, which is a minor release upgrade of ESLint. This release adds some new features and fixes several bugs found in the previous release. Highlights Faster config merging This release includes an updated version of @eslint/config-array with a faster config object merging implementation. This is the step in which ESLint calculates the final configuration",
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "RELEASES",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "performance",
+    "optimization",
+    "static-analysis",
+    "dev-experience"
+   ],
+   "content-type": [
+    "version-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "frontend",
+    "backend"
+   ],
+   "ecosystem-language": [
+    "javascript",
+    "typescript"
+   ],
+   "framework-library-tool": [
+    "eslint"
+   ],
+   "topic-technology": [
+    "javascript",
+    "software-development"
+   ]
+  }
+ },
+ {
+  "id": 22189,
+  "source_id": 2,
+  "url": "https://gtkx.dev/blog/gtkx-2-0",
+  "title": "GTKX 2.0",
+  "title_pt": "GTKX 2.0: React e TypeScript para apps GTK e Adwaita",
+  "summary_pt": "O GTKX 2.0 foi lançado, trazendo um fluxo de desenvolvimento declarativo para aplicativos GTK e Adwaita no Linux. Com ele, é possível escrever componentes React em TypeScript e renderizar widgets GTK e Adwaita de verdade; o Node.js gerencia o processo e roda o loop principal do GLib, permitindo usar pacotes npm e ferramentas como Vite e Vitest. Novos projetos podem ser criados com npm create gtkx@latest ou pnpm create gtkx@latest. Entre as novidades da versão 2.0 estão: Adwaita por padrão com builds menores, APIs GObject no formato do GJS, integração com Storybook, navegação por abas em documentos, testes com userEvent mais realista, empacotamento para x64/arm64 e atualização via comando único. A versão exige Node.js 26.7 ou superior, React 19.3 ou superior e Vitest 5, e os pacotes são apenas ESM. Quem migra do 1.x deve ler o guia de atualização; o suporte de segurança para a linha 1.x termina com este lançamento.",
+  "snippet": "November 30, 2026 GTKX 2.0 is out. Start a new app with: npm create gtkx@latest pnpm create gtkx@latest Why GTKX ​ Native desktop frameworks are still imperative: code builds the widget tree, then calls setters to keep each widget in step with application state, and none of them can draw on the React ecosystem. Web development has treated declarative components, a dev server with hot re",
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "RELEASES",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "dev-experience",
+    "ui",
+    "testing",
+    "architecture"
+   ],
+   "content-type": [
+    "library-release",
+    "version-release"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "reactjs",
+    "nodejs"
+   ],
+   "ecosystem-language": [
+    "typescript",
+    "nodejs"
+   ],
+   "framework-library-tool": [
+    "react",
+    "nodejs",
+    "vite",
+    "vitest"
+   ],
+   "topic-technology": [
+    "react",
+    "typescript",
+    "nodejs"
+   ]
+  }
+ },
+ {
+  "id": 22190,
+  "source_id": 2,
+  "url": "https://capacitorjs.com/docs/updating/9-0",
+  "title": "Capacitor 9.0",
+  "title_pt": "Capacitor 9.0",
+  "summary_pt": "O artigo apresenta o guia de migração para o Capacitor 9. A principal mudança é que a camada de compatibilidade com Cordova só é incluída no aplicativo quando há algum plugin Cordova instalado. Antes, o runtime nativo do Cordova era empacotado em todos os apps. Com o comando npx cap sync, o Capacitor detecta se há plugins Cordova e ajusta os projetos Android e iOS de acordo. Para quem ainda precisa dessa camada sem ter plugins Cordova, é possível definir forceCordovaInclusion como true na configuração. Projetos Android antigos podem exigir a remoção manual de referências ao módulo capacitor-cordova-android-plugins; o comando npx cap migrate ajuda nessa tarefa. Outras novidades incluem a unificação das flags de live reload do cap run em um único parâmetro --url, a exigência de Node.js 24, Xcode 27 e iOS 16 como versões mínimas, e a adoção de um ponto de entrada SwiftUI nos apps iOS, com a remoção do Main.storyboard e mudanças no AppDelegate/SceneDelegate. O Capacitor 9 também passa a compilar o código iOS a partir do pacote npm @capacitor/ios em projetos Swift Package Manager, em vez de usar binários pré-compilados, e não utiliza mais o debug.xcconfig. A atualização inclui ainda a ativação do R8 em builds de release por padrão, a configuração edge-to-edge e insetsHandling: 'native' no plugin System Bars, além da remoção de APIs Java, Swift e Objective-C que estavam obsoletas.",
+  "snippet": "In this guide, you'll find steps to update your project to the current Capacitor 9 version as well as a list of breaking changes for our official plugins. Capacitor's Cordova compatibility layer is now only included in your app when your project actually has a Cordova plugin installed. Previously, the native Cordova runtime (the Cordova framework and the Cordova plugins module on Android, and the",
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "RELEASES",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "architecture",
+    "dev-experience"
+   ],
+   "content-type": [
+    "upgrade-guide"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript",
+    "typescript",
+    "nodejs"
+   ],
+   "topic-technology": [
+    "software-development",
+    "web-development",
+    "cli-tools"
+   ]
+  }
+ },
+ {
+  "id": 22191,
+  "source_id": 2,
+  "url": "https://docs.cypress.io/app/references/changelog",
+  "title": "Cypress 16.4",
+  "title_pt": "Cypress 16.4",
+  "summary_pt": "O Cypress 16.4.0, lançado em 25 de novembro de 2026, traz melhorias de desempenho e novos recursos. O comando cypress open agora aceita a opção --headless, permitindo que agentes de IA executem testes sem roubar o foco de outros aplicativos. O comando cypress tap status foi aprimorado para reportar erros de configuração e falhas de carregamento de specs. Além disso, o suporte a webpack-dev-server 6 foi adicionado para testes de componentes, beneficiando projetos Angular 22.2. A inicialização do Cypress ficou mais rápida, com menor uso de memória e espaço em disco, e várias correções de desempenho foram feitas, incluindo respostas mais rápidas do cy.intercept() e melhor tratamento de erros com stack traces longos. Várias correções de bugs importantes foram incluídas, especialmente regressões da versão 16.0.0. Foram resolvidos problemas como lentidão em páginas com arquivos grandes, respostas do cy.intercept() acima de 75 MB, redirecionamentos e streams com headers modificados, service workers que perdiam estado, e cy.wait() com intercepções abortadas. Também foram corrigidos problemas com .type() em inputs de url, date e time, destaque de texto selecionado no app, screenshots no Firefox headless e gerenciamento de arquivos no macOS com chip Apple silicon. No Windows, as tabelas do cypress run agora se ajustam à largura do console. A versão 16.5.0, lançada em 1º de dezembro de 2026, inclui a detecção automática de arquivos de configuração cypress.config.mts e cypress.config.cts, além de correções para callbacks de requestAnimationFrame durante screenshots, regressões com service workers e downloads, e reporters personalizados. As dependências foram atualizadas para corrigir vulnerabilidades de segurança, incluindo a remoção do hasha e a atualização do babel-plugin-add-module-exports.",
+  "snippet": "Cypress App 16.5.0​ Released Dec 1, 2026 Features: Cypress now finds a cypress.config.mts or cypress.config.cts configuration file without --config-file. Addresses #24962. Bugfixes: requestAnimationFrame() callbacks in your application that come due while cy.screenshot() takes a screenshot now receive the time they run once the screenshot finishes, as they would in a real frame, instead of t",
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "RELEASES",
+  "verify_status": "suspect",
+  "verify_notes": "Título menciona Cypress 16.4, mas o conteúdo inclui também a versão 16.5.0, causando incompatibilidade.; Conteúdo inicia com 'Cypress App', que parece ser um elemento de interface/navegação.",
+  "tags": {
+   "concept-theme": [
+    "e2e-testing"
+   ],
+   "content-type": [
+    "version-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript",
+    "typescript",
+    "nodejs"
+   ],
+   "framework-library-tool": [
+    "cypress"
+   ],
+   "topic-technology": [
+    "automation",
+    "web-development",
+    "software-development",
+    "dependency-management"
+   ]
+  }
+ },
+ {
+  "id": 22192,
+  "source_id": 2,
+  "url": "https://github.com/nrwl/nx/releases/tag/24.1.0",
+  "title": "Nx 24.1",
+  "title_pt": "Nx 24.1: novidades e correções",
+  "summary_pt": "O Nx 24.1.0 foi lançado em 26 de novembro de 2026 com diversas novidades. Entre os destaques estão a opção de servir SSR a partir do dev server para Angular Rspack, o suporte a NX_DB_NAME para bancos de dados locais, a integração do GitHub Copilot CLI no fluxo \"nx migrate\", o suporte a NestJS 12 e a adoção do ESLint v10 como padrão. Também houve a movimentação de @nx/conformance e @nx/owners para o repositório do Nx e a geração de um bun.lock podado para deploys com Bun. Além disso, a versão inclui melhorias no núcleo, como hash de arquivos instáveis de gravações UltraCache, expansão de filesets regulares e a capacidade de o convert-to-inferred escolher opções de plugin por projeto. No ecossistema JavaScript, o suporte ao Verdaccio foi aprimorado. A atualização também traz uma extensa lista de correções, principalmente no core do Nx e em integrações com Angular, Angular Rspack, bundling (esbuild), pnpm e ferramentas de lint. Problemas de segurança foram resolvidos, incluindo um patch para o undici e um bump do minimatch devido a CVE. Também houve correções relacionadas a daemon, cache, gráfico de projetos, execução de tarefas e gerenciamento de dependências.",
+  "snippet": "24.1.0 (2026-11-26) 🚀 Features angular-rspack: add an option to serve SSR from the dev server (#37800, #37703) core: stop scaffolding apps and libs folders for preset generators (#37635) core: support NX_DB_NAME for local databases (#37200, #37573) core: move @nx/conformance and @nx/owners into the nx repo (#37636) core: generate a pruned bun.lock for Bun deploy outputs (#37841) core: impor",
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "RELEASES",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "caching",
+    "ci-cd",
+    "testing",
+    "dev-experience"
+   ],
+   "content-type": [
+    "version-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "nodejs",
+    "frontend",
+    "backend"
+   ],
+   "ecosystem-language": [
+    "typescript",
+    "javascript",
+    "nodejs"
+   ],
+   "topic-technology": [
+    "monorepos",
+    "ci-cd",
+    "package-management",
+    "software-development"
+   ],
+   "trending-emerging": [
+    "ai-agents",
+    "agentic-ai",
+    "ai-coding-agents"
+   ]
+  }
+ },
+ {
+  "id": 22193,
+  "source_id": 2,
+  "url": "https://www.youtube.com/watch?v=v83Nh7EYJZg",
+  "title": "Svelte Summit 2026",
+  "title_pt": "Svelte Summit 2026",
+  "summary_pt": "As demais palestras do Svelte Summit 2026 foram disponibilizadas, incluindo \"Svelte without the DOM\", que explora renderizadores personalizados fora do DOM, e \"Svelte and oxc\", apresentada pelo criador do projeto rsvelte, abordando a integração do Svelte com o compilador oxc. O evento segue trazendo novidades e debates sobre o ecossistema Svelte.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "The rest of the Svelte Summit 2026 talks are up too, including Svelte without the DOM covering custom renderers, and Svelte and oxc from rsvelte's creator.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "Articles and Videos",
+  "verify_status": "suspect",
+  "verify_notes": "conteúdo muito raso para o título; kind 'news' provavelmente errado para vídeo do YouTube; conteúdo é apenas o blurb, sem detalhes adicionais",
+  "tags": {
+   "concept-theme": [
+    "community",
+    "open-source"
+   ],
+   "content-type": [
+    "release-announcement"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript"
+   ],
+   "framework-library-tool": [
+    "svelte",
+    "oxc"
+   ],
+   "topic-technology": [
+    "javascript",
+    "typescript"
+   ]
+  }
+ },
+ {
+  "id": 22194,
+  "source_id": 2,
+  "url": "https://dbushell.com/2026/11/30/no-javascript-november-challenge",
+  "title": "Noscript November: A Month Browsing with JavaScript Off",
+  "title_pt": "Novembro sem JavaScript: um mês navegando com JavaScript desativado",
+  "summary_pt": "No experimento relatado, o autor passou o mês de novembro navegando com JavaScript bloqueado por padrão no navegador. A ideia surgiu do incômodo com modais invasivos de sites como a BBC. Durante o período, ele permitiu JavaScript apenas em situações específicas: quando não havia alternativa (como no banco), quando o site realmente exigia a tecnologia ou em casos de dependência assumida. No fim, a conclusão foi que a experiência foi um fracasso: a maioria dos sites ficou praticamente inutilizável, seja por detecção de bots, seja por desenvolvimento web negligente, com páginas que dependem de JavaScript mesmo sendo majoritariamente texto. Algumas exceções notáveis foram destacadas, como a própria BBC, o The Guardian e a Wikipedia, que oferecem experiências razoáveis sem JavaScript. O autor também discute a importância de técnicas como progressive enhancement, defendendo que sites não deveriam depender de JavaScript para funcionar, embora reconheça que “0kB de JavaScript” não é exatamente um recurso, mas sim uma linha de base. Ao final, ele reativou o JavaScript como padrão, mas pretende continuar desativando-o em sites que visita com frequência, como a BBC.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "As an experiment, David blocked JavaScript by default in his browser for a month. This was more common many years ago, but is the Web usable like that now? Not really, but there were some high profile exceptions like the BBC and Wikipedia.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "Articles and Videos",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "privacy",
+    "security",
+    "accessibility",
+    "ux"
+   ],
+   "content-type": [
+    "opinion",
+    "commentary"
+   ],
+   "difficulty": [
+    "beginner"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript"
+   ],
+   "topic-technology": [
+    "javascript",
+    "accessibility",
+    "browser-compatibility",
+    "web-standards"
+   ]
+  }
+ },
+ {
+  "id": 22195,
+  "source_id": 2,
+  "url": "https://www.youtube.com/watch?v=rFjkGBYDIP0",
+  "title": "How I Made a 3D Game in 1KB of JavaScript",
+  "title_pt": "Como Criei um Jogo 3D em 1KB de JavaScript",
+  "summary_pt": "Neste artigo, o autor apresenta uma explicação detalhada de 17 minutos sobre o desenvolvimento do jogo 3D 'Skydreams', que conquistou o primeiro lugar no concurso de programação de jogos js1024. O texto aborda como foi possível criar um jogo completo em apenas 1KB de JavaScript, destacando técnicas de otimização, uso criativo de recursos e estratégias para reduzir o código ao mínimo. É um guia para quem se interessa por desafios de programação compacta e desenvolvimento de jogos com restrições extremas de tamanho.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "A 17-minute walkthrough of Skydreams (play here) which took first place in this year's js1024 JavaScript gamedev contest.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "Articles and Videos",
+  "verify_status": "suspect",
+  "verify_notes": "O conteúdo salvo é apenas a repetição do título e do blurb, sem transcrição, descrição ou qualquer texto substancial da página; O campo kind 'news' parece inadequado para um vídeo do YouTube",
+  "tags": {
+   "concept-theme": [
+    "optimization",
+    "performance"
+   ],
+   "content-type": [
+    "walkthrough",
+    "project-spotlight"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript"
+   ],
+   "topic-technology": [
+    "javascript",
+    "webgl",
+    "minification",
+    "performance-optimization"
+   ]
+  }
+ },
+ {
+  "id": 22196,
+  "source_id": 2,
+  "url": "https://www.fullstackoptimization.com/a/googlebot-249-file-rendering-limit",
+  "title": "Googlebot 'Only' Loads 249 Resources When Rendering a Page",
+  "title_pt": "Googlebot carrega só 249 recursos ao renderizar uma página",
+  "summary_pt": "O artigo revela que o Googlebot, ao renderizar uma página, carrega no máximo 249 recursos (arquivos, requisições) e ignora todo o resto. O HTML em si fica fora dessa contagem. Em testes feitos com uma página controlada, o autor verificou que com 249 arquivos tudo carrega normalmente, mas ao chegar em 250 o último recurso é descartado — muitas vezes um script JavaScript essencial — e a página é renderizada vazia, mesmo que o Search Console continue mostrando o status verde de indexação. O comportamento é consistente: o Google carrega os primeiros 249 recursos que descobre, na ordem em que aparecem. Imagens, scripts, estilos, chamadas de API (fetch/XHR) e até imagens com loading=\"lazy\" contam para o limite. URLs repetidas, porém, contam apenas uma vez. O artigo mostra que é possível contornar o problema colocando o código JavaScript antes das imagens no HTML, usando modulepreload ou tags de script no cabeçalho, agrupando chamadas de API e, principalmente, inserindo conteúdo relevante diretamente no HTML. Para diagnosticar, o autor sugere usar o URL Inspection do Search Console ou o Rich Results Test e conferir a seção Page resources: se a diferença entre o total e o número de falhas for exatamente 249 e os erros aparecerem como \"Other error\", a página atingiu o limite. O artigo também menciona um estudo pré-registrado e um white paper com todos os dados e screenshots.",
+  "snippet": "And the impact is huge. It decides whether Google sees your page complete and stable, how you have to prioritize the assets in your HTML, and how many files a page can load at all. When a script your page needs sits past the cutoff, Google renders an empty page, and Search Console still shows you a green check. In November 2026 I tested it, on a test page I built for exactly this, in Search Conso",
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "Articles and Videos",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "google"
+   ],
+   "concept-theme": [
+    "seo",
+    "performance",
+    "optimization"
+   ],
+   "content-type": [
+    "analysis",
+    "deep-dive"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript",
+    "html"
+   ],
+   "topic-technology": [
+    "seo",
+    "web-performance",
+    "javascript",
+    "lazy-loading",
+    "code-splitting",
+    "spa"
+   ]
+  }
+ },
+ {
+  "id": 22197,
+  "source_id": 2,
+  "url": "https://github.com/Leaflet/Leaflet.markercluster/releases/tag/v2.0.0",
+  "title": "Leaflet.markercluster 2.0",
+  "title_pt": "Leaflet.markercluster 2.0",
+  "summary_pt": "O Leaflet.markercluster 2.0 chega como a primeira versão estável do plugin desde 2021, trazendo uma modernização completa. Agora ele funciona tanto com o Leaflet 2.0 quanto com o 1.9 a partir do mesmo pacote, foi convertido em um módulo ES com tipos TypeScript próprios e usa apenas APIs públicas do Leaflet sempre que possível. O carregamento de marcadores ficou cerca de 2 vezes mais rápido e usa mais de um terço a menos de memória; as animações de cluster são mais suaves, não dependem mais de CSS e foram tornadas acessíveis para teclado e leitores de tela. Mais de 30 bugs foram corrigidos. A versão traz também novos recursos, como animações via Web Animations API, novas opções (animationDuration, spiderfiedClusterOpacity) e métodos como getParent(). Entre as mudanças que quebram compatibilidade estão a exigência de navegadores Baseline 2022 e Leaflet 1.9+, a remoção dos estilos CSS de animação, a troca de propriedades internas como marker.__parent por métodos oficiais, e a necessidade de usar new MarkerClusterGroup(). O pacote agora é um módulo ES; para uso via <script> é preciso o build global. Há também melhorias no fluxo de trabalho, como testes com Vitest, build com Rolldown e benchmarks.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "The popular map marker clustering plugin's first stable release since 2021 supports Leaflet 2.0 and 1.9, ships as an ES module with types, and is much faster.",
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "Code & Tools",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "performance",
+    "accessibility",
+    "type-safety"
+   ],
+   "content-type": [
+    "version-release",
+    "library-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript",
+    "typescript"
+   ],
+   "topic-technology": [
+    "typescript",
+    "javascript",
+    "esm",
+    "performance-optimization",
+    "accessibility",
+    "animations"
+   ]
+  }
+ },
+ {
+  "id": 22198,
+  "source_id": 2,
+  "url": "https://pnpm.io/blog/releases/12.25.0",
+  "title": "pnpm 12.25",
+  "title_pt": "pnpm 12.25: integração com Rust e melhorias de segurança",
+  "summary_pt": "O pnpm 12.25 traz suporte para instalar e executar crates Rust diretamente, com os comandos `pnpm add -g crate:<nome>` e `pnx crate:<nome>`, facilitando o uso de ferramentas como ripgrep sem necessidade de gerenciar toolchains manualmente. Além disso, `pnpm pack` agora aceita especificações de pacotes (npm, git, tarball, diretórios locais) e `pnpm config set` suporta chaves pontilhadas para editar campos individuais em configurações YAML. A versão inclui correções de segurança, como validação mais rigorosa de nomes em dependências e melhorias no tratamento de integridade de downloads, além de ajustes em instalação, patchs e resolução de dependências.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "Can now build and run executables from Rust crates, and 12.24 added pnpm audit deprecations and audit engines.",
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "Code & Tools",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "security"
+   ],
+   "content-type": [
+    "version-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "nodejs"
+   ],
+   "ecosystem-language": [
+    "rust"
+   ],
+   "framework-library-tool": [
+    "pnpm",
+    "nodejs"
+   ],
+   "topic-technology": [
+    "package-management",
+    "nodejs",
+    "software-development"
+   ]
+  }
+ },
+ {
+  "id": 22199,
+  "source_id": 2,
+  "url": "https://dev.to/analogjs/announcing-analogjs-30-146n",
+  "title": "AnalogJS 3.0",
+  "title_pt": "AnalogJS 3.0",
+  "summary_pt": "O AnalogJS 3.0 é a nova versão do meta-framework para Angular, construído sobre Vite e Nitro. A atualização traz plugins Vite composáveis para Analog, Angular e Nitro, permitindo configurar cada parte separadamente e integrar facilmente com outros plugins do ecossistema Vite. Também há suporte para Nitro v2 e v3, além da opção de usar seu próprio servidor (NestJS, Express, Fastify, Hono ou Node puro) em vez do Nitro. Entre os novos recursos, destacam-se roteamento com type-safety, que valida caminhos e parâmetros em templates e código, e a renderização SSR com streaming experimental, que envia blocos @defer assim que ficam prontos. O AnalogJS 3.0 também oferece suporte ao novo compilador híbrido do Angular (NGP) com TypeScript 7, integrações com plugins Vite para processar estilos (como Tailwind CSS) e orientações para agentes de IA via arquivos AGENTS.md. A versão exige Angular v20 ou superior. Quem usa Angular v17-v19 deve permanecer no AnalogJS 2.x. A atualização pode ser feita com os comandos ng update ou nx migrate, que ajustam automaticamente a configuração do Vite e os breaking changes da migração.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "The Angular meta-framework. Now with composable Vite plugins and 'bring your own server' (instead of Nitro).",
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "Code & Tools",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "architecture",
+    "dev-experience",
+    "type-safety",
+    "performance"
+   ],
+   "content-type": [
+    "version-release"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "frontend",
+    "backend",
+    "nodejs"
+   ],
+   "ecosystem-language": [
+    "javascript",
+    "typescript",
+    "nodejs"
+   ],
+   "framework-library-tool": [
+    "angular",
+    "vite",
+    "nitro"
+   ],
+   "topic-technology": [
+    "streaming-ssr",
+    "ssr",
+    "ssg",
+    "routing",
+    "typescript",
+    "web-development"
+   ],
+   "trending-emerging": [
+    "coding-agents"
+   ]
+  }
+ },
+ {
+  "id": 22200,
+  "source_id": 2,
+  "url": "https://github.com/erikbrinkman/d3-dag",
+  "title": "d3-dag 2.0",
+  "title_pt": "d3-dag 2.0",
+  "summary_pt": "O d3-dag é uma biblioteca leve e TypeScript-first para layout de grafos acíclicos direcionados (DAGs) na web. Ela oferece algoritmos de layout em camadas, com minimização de cruzamento de arestas, múltiplas estratégias de coordenadas e opções exclusivas como Zherebko e Grid, além de ser muito menor que alternativas como elkjs. Sua integração com React Flow é direta: serve como substituto drop-in para o dagre, mantendo compatibilidade com a API básica e permitindo acesso progressivo a algoritmos mais avançados do d3-dag, como sugiyama com decrossOpt e coordQuad. O artigo detalha a migração do dagre para o d3-dag, listando métodos suportados (setGraph, setNode, setEdge, etc.), diferenças comportamentais (como tratamento de labels e opções de layout) e presets de qualidade (\"fast\", \"medium\", \"slow\") que equilibram velocidade e qualidade visual. Também apresenta exemplos de uso com React Flow, instalação via npm ou CDN, e o conceito de operadores com interface fluente, que retornam cópias em vez de modificar o original. Para quem precisa de layouts de DAGs mais flexíveis e eficientes no front-end, o d3-dag se posiciona como uma alternativa moderna e tipada ao dagre.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "Layout algorithms for visualizing directed acyclic graphs.",
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "Code & Tools",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "performance",
+    "type-safety",
+    "dx"
+   ],
+   "content-type": [
+    "library-release",
+    "migration-guide"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "typescript",
+    "javascript"
+   ],
+   "framework-library-tool": [
+    "d3"
+   ],
+   "topic-technology": [
+    "data-visualization",
+    "typescript",
+    "javascript",
+    "react"
+   ]
+  }
+ },
+ {
+  "id": 22201,
+  "source_id": 2,
+  "url": "https://github.com/posva/pinia-colada",
+  "title": "Pinia Colada 2.0",
+  "title_pt": "Pinia Colada 2.0",
+  "summary_pt": "Pinia Colada é uma camada de busca de dados para Vue, construída sobre o Pinia, que elimina grande parte da complexidade e do código repetitivo envolvidos no gerenciamento de requisições. A biblioteca oferece cache automático no cliente com deduplicação de chamadas, gerenciamento simplificado de estado assíncrono, sistema de plugins, atualizações otimistas, suporte a TypeScript, tamanho reduzido (~2kb) e zero dependências além do próprio Pinia. Também inclui suporte a renderização no servidor (SSR) e plugins prontos como re-busca automática e carregamento com atraso. O uso é centrado nas funções useQuery e useMutation, que permitem ler e alterar dados de forma declarativa. No exemplo, uma consulta busca um contato pelo ID vindo da rota, enquanto uma mutação atualiza o contato e, ao finalizar, invalida a consulta para que os dados sejam refletidos automaticamente. A biblioteca é progressivamente adotável, totalmente tipada e segue os mesmos princípios de simplicidade e flexibilidade do Vue e do Pinia, sendo distribuída sob licença MIT.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "Smart data fetching layer for Vue, from Pinia's creator.",
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "Code & Tools",
+  "verify_status": "suspect",
+  "verify_notes": "kind 'release' não corresponde ao conteúdo, que é um README de projeto; título 'Pinia Colada 2.0' não é mencionado no conteúdo (sem referência à versão)",
+  "tags": {
+   "concept-theme": [
+    "data-fetching",
+    "caching",
+    "state-management",
+    "type-safety"
+   ],
+   "content-type": [
+    "library-release",
+    "release-announcement"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "typescript",
+    "javascript"
+   ],
+   "framework-library-tool": [
+    "vue"
+   ],
+   "topic-technology": [
+    "vue",
+    "data-fetching",
+    "state-management",
+    "ssr",
+    "typescript"
+   ]
+  }
+ },
+ {
+  "id": 22202,
+  "source_id": 2,
+  "url": "https://github.com/visgl/luma.gl",
+  "title": "luma.gl 10",
+  "title_pt": "luma.gl 10",
+  "summary_pt": "luma.gl é um kit de ferramentas modular para GPU na web, projetado para oferecer uma API portátil que se mantém próxima do WebGPU, mas que também suporta WebGL 2. Ele permite desde operações de baixo nível, como shaders e recursos, até cenas fotorrealistas, assets 3D abertos, animação e visualização de dados. A biblioteca inclui módulos de shaders GLSL/WGSL, materiais físicos, iluminação e ambientes baseados em imagens, além de primitivas para gerenciamento de cenas, animação e recursos. Também oferece suporte de primeira classe a assets glTF 2.0, com materiais físicos, animação esquelética e de morph, e extensões glTF compatíveis. Há ainda uma interface experimental de cena retida, inspirada no modelo ANARI, mas desenvolvida de forma independente e sem afiliação oficial com o Khronos Group. Os aplicativos podem adotar apenas os módulos necessários, sem depender de um renderizador único ou de um runtime monolítico. Embora seja genérico, o foco principal é atender às necessidades de GPU dos frameworks de visualização de dados do vis.gl, como kepler.gl, deck.gl e streetscape.gl.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "vis.gl's GPU toolkit for WebGPU and WebGL apps.",
+  "date_iso": "2026-12-01",
+  "kind": "release",
+  "section": "Code & Tools",
+  "verify_status": "suspect",
+  "verify_notes": "kind 'release' não condiz com o conteúdo: é a página do repositório (README), não uma página de release/notas de versão.; Título 'luma.gl 10' sugere versão, mas o conteúdo não menciona explicitamente a versão 10.",
+  "tags": {
+   "concept-theme": [
+    "parallelism",
+    "performance",
+    "open-source",
+    "dev-experience"
+   ],
+   "content-type": [
+    "version-release",
+    "tool-release"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript"
+   ],
+   "topic-technology": [
+    "webgpu",
+    "webgl",
+    "gpu",
+    "data-visualization"
+   ]
+  }
+ },
+ {
+  "id": 22203,
+  "source_id": 2,
+  "url": "https://www.hammerspoon.org",
+  "title": "Hammerspoon 2: Script macOS 27+ with JavaScript",
+  "title_pt": "Hammerspoon 2: Automatize o macOS 27+ com JavaScript",
+  "summary_pt": "Hammerspoon é uma ferramenta poderosa de automação para macOS. A versão 2 substitui a antiga linguagem Lua por JavaScript, usando o mesmo motor JavaScriptCore do Safari. Ela oferece módulos que permitem interagir com aplicativos, janelas, teclado, mouse, telas, Wi-Fi, Bluetooth, notificações, AppleScript, Atalhos e muito mais, permitindo criar automações como atalhos de teclado, comandos ao conectar em redes, alertas de bateria e até ações baseadas em localização. A instalação requer macOS 27 ou posterior; basta baixar o app e arrastar para /Applications. A versão 2 é separada da 1, então ambas podem coexistir. Na primeira execução, o usuário define o diretório de configuração (geralmente ~/.config/Hammerspoon2/) e um init.js é criado. Há guias para iniciantes, migração da versão 1, uso de plugins (Spoons), suporte a TypeScript e documentação completa acessível pelo console do app. O projeto é open source, com desenvolvimento no GitHub, e conta com comunidade no Discord e rastreador de issues para suporte e contribuições.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "The open source, dev-oriented macOS automation tool has switched from Lua to JavaScript for its scripting backend, making it possible to code up all sorts of powerful automations, notifications, and more in the language you know and love.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "Top",
+  "verify_status": "suspect",
+  "verify_notes": "kind 'news' parece incorreto: o conteúdo é a página oficial do produto, não uma notícia ou artigo jornalístico; título trata como anúncio de versão, mas o conteúdo é uma landing page introdutória do Hammerspoon 2; conteúdo é raso em relação ao título, apenas apresenta o produto em vez de aprofundar a mudança de Lua para JavaScript",
+  "tags": {
+   "content-type": [
+    "version-release",
+    "getting-started"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "ecosystem-language": [
+    "javascript",
+    "typescript"
+   ],
+   "topic-technology": [
+    "javascript",
+    "automation",
+    "scripting",
+    "typescript"
+   ]
+  }
+ },
+ {
+  "id": 22204,
+  "source_id": 2,
+  "url": "https://simonwillison.net/2026/Nov/17/datasette-lite",
+  "title": "How Datasette Lite Runs a Python Server in Your Browser",
+  "title_pt": "Como o Datasette Lite executa um servidor Python no seu navegador",
+  "summary_pt": "Datasette Lite é uma adaptação do Datasette, um aplicativo Python de exploração de dados, para rodar diretamente no navegador usando WebAssembly e Pyodide. A nova versão, baseada em service workers, torna a experiência quase idêntica à versão original que roda em um servidor. Agora é possível carregar bancos SQLite, arquivos CSV e JSON, selecionar versões específicas do Datasette e do SQLite, instalar plugins adicionais e até testar código em desenvolvimento — tudo por meio de URLs configuráveis, sem precisar montar um servidor local. Por exemplo, uma URL pode carregar um banco de dados, instalar o plugin datasette-maplibre e exibir mapas interativos, tudo em uma única página.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "A neat use of service workers which Simon uses to intercept requests to his data exploration tool to serve a WASM-powered 'server-side' Python app and its JavaScript, all within the browser. An interesting multi-language pattern to consider.",
+  "date_iso": "2026-12-01",
+  "kind": "news",
+  "section": "Articles and Videos",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "dev-experience",
+    "developer-productivity"
+   ],
+   "content-type": [
+    "project-spotlight",
+    "walkthrough"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "python",
+    "backend",
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "python",
+    "javascript",
+    "wasm"
+   ],
+   "framework-library-tool": [
+    "sqlite"
+   ],
+   "topic-technology": [
+    "webassembly",
+    "service-workers",
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": 22205,
+  "source_id": 2,
+  "url": "https://github.com/github/hotkey",
+  "title": "Hotkey 4.0: Trigger Actions When 'Hotkeys' are Pressed",
+  "title_pt": "Hotkey 4.0: Acione ações quando teclas de atalho forem pressionadas",
+  "summary_pt": "O Hotkey é a biblioteca de atalhos de teclado do GitHub, que permite associar teclas ou sequências de teclas a elementos da página via atributo data-hotkey. Quando o usuário pressiona a combinação definida, a biblioteca dispara um clique (para elementos não interativos) ou foca o elemento (para campos de formulário). A versão 4.0 aprimora a normalização de teclas no macOS, garantindo melhor compatibilidade. A instalação é feita via npm (@github/hotkey) e o uso é simples: basta adicionar atributos como data-hotkey=\"j\" para uma tecla única, \"s,/\" para múltiplos atalhos, \"g c\" para sequência (pressionar g e depois c), ou \"Control+Alt+h\" para combinações com modificadores. Também existe o modificador especial \"Mod\" que se adapta ao Meta (no Mac) ou Control (no Windows/Linux). Elementos de formulário recebem foco por padrão, mas é possível personalizar o comportamento ouvindo o evento 'hotkey-fire'. A biblioteca oferece um formato bem definido para especificar atalhos, incluindo teclas especiais como \"Plus\" e \"Space\", além de suportar aliases separados por vírgula. O texto também aborda considerações de acessibilidade, recomendando que os desenvolvedores forneçam opções para desabilitar ou remapear atalhos, e destaca que atalhos devem ser preferencialmente adicionados a elementos interativos e focáveis.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "GitHub's own keyboard hotkey library. Set a data-hotkey attribute on elements to quickly add keyboard shortcuts. v4.0 improves hotkey normalization on macOS.",
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": "Code & Tools",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "github"
+   ],
+   "concept-theme": [
+    "ux",
+    "accessibility"
+   ],
+   "content-type": [
+    "library-release",
+    "documentation"
+   ],
+   "difficulty": [
+    "beginner"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "javascript"
+   ],
+   "topic-technology": [
+    "javascript",
+    "web-development",
+    "keyboard-navigation"
+   ]
+  }
+ },
+ {
+  "id": 22206,
+  "source_id": 2,
+  "url": "https://baseballyama.github.io/rsvelte",
+  "title": "rsvelte: An Experimental Rust Toolchain for Svelte 5",
+  "title_pt": "rsvelte: Uma cadeia de ferramentas experimental em Rust para Svelte 5",
+  "summary_pt": "rsvelte é uma ferramenta experimental desenvolvida por um membro da equipe principal do Svelte, escrita em Rust, que oferece lint, formatação e verificação de tipos para componentes Svelte 5 no modo runes. Ela é instalada via npm e fornece comandos como lint, format e typecheck. O typecheck utiliza um verificador de tipos TypeScript 7 (como o tsrs), enquanto o lint incorpora regras portadas de ESLint, eslint-plugin-svelte e typescript-eslint. A formatação é feita com o formatador oxfmt do projeto oxc, estendido para Svelte. Os resultados podem diferir das ferramentas oficiais, e o suporte é exclusivo para Svelte 5, não contemplando Svelte 4. A ferramenta também oferece um playground para testes sem instalação.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "New from a Svelte core team member comes a native toolchain that compiles, lints, formats and type checks Svelte 5 code (in runes mode).",
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": "Code & Tools",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "static-analysis",
+    "type-safety",
+    "dev-experience"
+   ],
+   "content-type": [
+    "tool-release",
+    "release-announcement"
+   ],
+   "difficulty": [
+    "for-practitioners"
+   ],
+   "domain": [
+    "frontend"
+   ],
+   "ecosystem-language": [
+    "rust",
+    "typescript",
+    "javascript"
+   ],
+   "framework-library-tool": [
+    "svelte",
+    "oxc"
+   ],
+   "topic-technology": [
+    "typescript",
+    "javascript",
+    "web-development",
+    "software-development"
+   ]
+  }
+ },
+ {
+  "id": 22207,
+  "source_id": 2,
+  "url": "https://tangled.org/nibling.dev/typestrip",
+  "title": "typestrip: A Tiny WebAssembly TypeScript Type Stripper",
+  "title_pt": "typestrip: um removedor de tipos TypeScript em WebAssembly",
+  "summary_pt": "typestrip é um removedor de tipos TypeScript empacotado como um módulo WebAssembly pequeno e sem dependências. Ele apaga a sintaxe de tipos substituindo-a por espaços, o que mantém cada caractere JavaScript na mesma linha e coluna — como fazem ts-blank-space e o type stripping nativo do Node — dispensando source maps no modo padrão. A ferramenta processa entrada em fluxos contínuos, mantendo o uso de memória estável mesmo com arquivos grandes. O motor é compilado de Zena para WebAssembly com garbage collection (WasmGC) sem nenhum import, e o motor de apagamento padrão tem apenas 13,7 kB gzip. A API oferece transform e transformSync para strings ou streams. Há dois modos: erase, o padrão, que apaga apenas sintaxe removível e preserva todas as posições; e downlevel, que também converte construções não removíveis em JavaScript de runtime, similar ao ts.transpileModule. O suporte a JSX está disponível em ambos os modos, com opções para runtime automático ou clássico. Em caso de sintaxe não suportada, o typestrip lança UnsupportedSyntaxError com o código ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX, ou aceita um callback onError para coletar erros sem interromper a execução. Nos benchmarks, o typestrip atinge 69,6 MB/s no modo erase, superando alternativas como @swc/wasm-typescript, amaro e ts-blank-space em uma amostra de projetos reais. A suíte de testes valida o modo erase contra ts-blank-space e passa todos os 11.736 arquivos das fontes e testes do TypeScript 6; o modo downlevel é comparado ao ts.transpileModule. O projeto é distribuído sob licença MIT e inclui documentação sobre modos, JSX, source maps, benchmarks e arquitetura.",
+  "snippet": null,
+  "issue_url": "https://javascriptweekly.com/issues/813",
+  "blurb": "Like ts-blank-space or Node's own type stripping, but as a dependency-free 14KB WasmGC module.",
+  "date_iso": "2026-12-01",
+  "kind": "tool",
+  "section": "Code & Tools",
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "type-safety",
+    "performance"
+   ],
+   "content-type": [
+    "library-release",
+    "tooling"
+   ],
+   "difficulty": [
+    "intermediate"
+   ],
+   "domain": [
+    "nodejs"
+   ],
+   "ecosystem-language": [
+    "typescript",
+    "wasm",
+    "nodejs"
+   ],
+   "topic-technology": [
+    "typescript",
+    "webassembly",
+    "streams"
+   ]
+  }
+ },
+ {
+  "id": 22208,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/this-robot-is-wired-to-living-human-brain-cells",
+  "title": "This robot is wired to living human brain cells",
+  "title_pt": "Este robô está conectado a células cerebrais humanas vivas",
+  "summary_pt": "A startup OpenMind, de São Francisco, apresentou o humanoide Iris, que usa neurônios humanos vivos mantidos em laboratório na Austrália e na Suíça para ajudar a modular seu humor e memória. Os neurônios não controlam o robô, que ainda usa chips convencionais para percepção e controle; segundo o fundador Jan Liphardt, funcionam mais como um reflexo do que como um cérebro. É uma aposta inicial em robótica com células vivas, com implicações éticas e potenciais ganhos de eficiência energética.",
+  "snippet": "Good morning, robotics enthusiasts. Back in the day, people were hooked on RoboCop, the movie about a cop who was half man, half machine. Now, a San Francisco startup has built something with a hint of that idea. OpenMind’s humanoid Iris isn’t a cop, and it’s mostly machine, but it has one unusual human touch: living brain cells that help shape its mood. Also today, we look at how well languag",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-11-30",
+  "kind": "news",
+  "section": null,
+  "verify_status": "suspect",
+  "verify_notes": "Conteúdo termina truncado no meio de uma frase, indicando corte incompleto do crawler.",
+  "tags": {
+   "content-type": [
+    "demo",
+    "news"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general",
+    "llm-models"
+   ],
+   "topic-technology": [
+    "robotics",
+    "llm-models"
+   ]
+  }
+ },
+ {
+  "id": 22209,
+  "source_id": 10,
+  "url": "https://weights-as-code.pages.dev",
+  "title": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code",
+  "title_pt": "Arquitetura de modelo de linguagem com pesos iniciais escritos como código por um LLM",
+  "summary_pt": "Pesquisadores propõem uma nova arquitetura de modelo de linguagem em que um LLM de ponta escreve um programa que compila estatísticas de um corpus em tabelas esparsas congeladas, preenchendo mais de 97% dos bytes armazenados do modelo sem usar gradiente descendente. O treinamento tradicional é aplicado apenas a uma pequena rede de 103 milhões de parâmetros sobre essas tabelas, o que reduz o custo computacional e permite atualizações contínuas de conhecimento sem novo treinamento. Nos experimentos, o modelo com tabelas alcançou perplexidade 11% menor do que um modelo equivalente sem as tabelas, mesmo usando os mesmos 10 bilhões de tokens de treinamento em uma única GPU, com ganhos adicionais à medida que as tabelas crescem. A arquitetura também apresentou melhora média de 1,24 ponto percentual em tarefas de zero-shot. Além disso, uma camada externa de edição consegue adicionar 10 mil fatos novos sem treinamento, mantendo 99,9% de precisão nas perguntas editadas e 97,4% em paráfrases, com custo de 12 ms por fato, superando drasticamente fine-tuning e LoRA, que esquecem edições anteriores e degradam o modelo.",
+  "snippet": "An LLM writes the program that fills 97% of a language model's stored weights with corpus statistics, with no gradient step. Gradient descent trains only a 103M-parameter network on top, and the model supports continual knowledge updates without training. An LLM writes a program P that compiles a text corpus D into frozen sparse tables T = P(D). The Transformer reads the tables at every posit",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-01",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "architecture"
+   ],
+   "content-type": [
+    "paper-summary"
+   ],
+   "difficulty": [
+    "expert"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "topic-technology": [
+    "model-architecture",
+    "llm-models",
+    "pretraining",
+    "transformers",
+    "model-evaluation"
+   ],
+   "trending-emerging": [
+    "ai-coding-agents",
+    "small-language-models",
+    "agentic-ai",
+    "frontier-models"
+   ]
+  }
  }
 ]

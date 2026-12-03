@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T08:08:15.312Z",
+ "generatedAt": "2026-12-03T08:11:13.178Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 21867,
-  "summaries": 21866,
-  "classified": 21867,
+  "articles": 21931,
+  "summaries": 21930,
+  "classified": 21931,
   "byKind": {
-   "news": 13095,
-   "tool": 4969,
-   "release": 3144,
+   "news": 13141,
+   "tool": 4981,
+   "release": 3150,
    "unknown": 659
   }
  },
  "dates": {
   "min": "2022-10-06",
-  "max": "2026-12-01"
+  "max": "2026-12-02"
  },
  "sources": [
   {
@@ -27,12 +27,12 @@
   {
    "id": 9,
    "name": "Superhuman",
-   "count": 5122
+   "count": 5130
   },
   {
    "id": 8,
    "name": "This Week in Rust",
-   "count": 3890
+   "count": 3905
   },
   {
    "id": 2,
@@ -47,12 +47,12 @@
   {
    "id": 3,
    "name": "Frontend Focus",
-   "count": 1039
+   "count": 1059
   },
   {
    "id": 5,
    "name": "Postgres Weekly",
-   "count": 942
+   "count": 961
   },
   {
    "id": 4,
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 425
+   "count": 427
   },
   {
    "id": 11,
@@ -81,23 +81,23 @@
    "tags": [
     {
      "tag": "backend",
-     "count": 7912
+     "count": 7942
     },
     {
      "tag": "ai-general",
-     "count": 6366
+     "count": 6371
     },
     {
      "tag": "frontend",
-     "count": 3555
+     "count": 3577
     },
     {
      "tag": "llm-models",
-     "count": 2512
+     "count": 2518
     },
     {
      "tag": "nodejs",
-     "count": 1442
+     "count": 1444
     },
     {
      "tag": "reactjs",
@@ -105,11 +105,11 @@
     },
     {
      "tag": "local-llm",
-     "count": 314
+     "count": 317
     },
     {
      "tag": "python",
-     "count": 279
+     "count": 281
     }
    ]
   },
@@ -118,67 +118,67 @@
    "tags": [
     {
      "tag": "tutorial",
-     "count": 2598
+     "count": 2604
     },
     {
      "tag": "news",
-     "count": 2597
+     "count": 2602
     },
     {
      "tag": "release-announcement",
-     "count": 2183
+     "count": 2187
     },
     {
      "tag": "deep-dive",
-     "count": 2138
+     "count": 2154
     },
     {
      "tag": "product-launch",
-     "count": 2068
+     "count": 2074
     },
     {
      "tag": "announcement",
-     "count": 2047
+     "count": 2050
     },
     {
      "tag": "analysis",
-     "count": 1726
+     "count": 1730
     },
     {
      "tag": "version-release",
-     "count": 1721
+     "count": 1726
     },
     {
      "tag": "how-to",
-     "count": 1229
+     "count": 1230
     },
     {
      "tag": "tool-release",
-     "count": 1182
+     "count": 1187
     },
     {
      "tag": "guide",
-     "count": 1165
+     "count": 1166
     },
     {
      "tag": "tooling",
-     "count": 1159
+     "count": 1161
     },
     {
      "tag": "opinion",
-     "count": 1076
-    },
-    {
-     "tag": "library-release",
-     "count": 823
+     "count": 1079
     },
     {
      "tag": "explainer",
-     "count": 821
+     "count": 829
+    },
+    {
+     "tag": "library-release",
+     "count": 826
     },
     {
      "tag": "showcase",
-     "count": 746
+     "count": 748
     },
     {
      "tag": "project-spotlight",
@@ -186,19 +186,19 @@
     },
     {
      "tag": "case-study",
-     "count": 388
+     "count": 393
     },
     {
      "tag": "getting-started",
-     "count": 325
+     "count": 326
     },
     {
      "tag": "best-practices",
-     "count": 316
+     "count": 319
     },
     {
      "tag": "commentary",
-     "count": 302
+     "count": 303
     },
     {
      "tag": "reference",
@@ -206,19 +206,19 @@
     },
     {
      "tag": "demo",
-     "count": 298
+     "count": 299
     },
     {
      "tag": "newsletter-roundup",
-     "count": 293
+     "count": 294
     },
     {
      "tag": "benchmark",
-     "count": 280
+     "count": 282
     },
     {
      "tag": "tips-and-tricks",
-     "count": 261
+     "count": 262
     },
     {
      "tag": "documentation",
@@ -230,7 +230,7 @@
     },
     {
      "tag": "funding-news",
-     "count": 186
+     "count": 187
     },
     {
      "tag": "security-advisory",
@@ -242,19 +242,19 @@
     },
     {
      "tag": "video",
-     "count": 169
+     "count": 171
     },
     {
      "tag": "performance-report",
-     "count": 165
+     "count": 166
     },
     {
      "tag": "comparison",
-     "count": 160
+     "count": 161
     },
     {
      "tag": "show-and-tell",
-     "count": 151
+     "count": 153
     },
     {
      "tag": "vs-comparison",
@@ -266,15 +266,15 @@
     },
     {
      "tag": "retrospective",
-     "count": 126
+     "count": 127
+    },
+    {
+     "tag": "curated-list",
+     "count": 111
     },
     {
      "tag": "incident-report",
      "count": 111
-    },
-    {
-     "tag": "curated-list",
-     "count": 110
     },
     {
      "tag": "conference-talk",
@@ -282,15 +282,15 @@
     },
     {
      "tag": "hot-take",
-     "count": 94
+     "count": 96
+    },
+    {
+     "tag": "migration-guide",
+     "count": 85
     },
     {
      "tag": "research-paper",
      "count": 85
-    },
-    {
-     "tag": "migration-guide",
-     "count": 83
     },
     {
      "tag": "success-story",
@@ -411,15 +411,15 @@
    "tags": [
     {
      "tag": "software-development",
-     "count": 8299
+     "count": 8312
     },
     {
      "tag": "generative-ai",
-     "count": 1975
+     "count": 1980
     },
     {
      "tag": "ai-agents",
-     "count": 1959
+     "count": 1961
     },
     {
      "tag": "javascript",
@@ -427,11 +427,11 @@
     },
     {
      "tag": "system-design",
-     "count": 1388
+     "count": 1390
     },
     {
      "tag": "web-development",
-     "count": 1258
+     "count": 1266
     },
     {
      "tag": "agentic-ai",
@@ -439,19 +439,19 @@
     },
     {
      "tag": "llm-models",
-     "count": 1195
+     "count": 1198
     },
     {
      "tag": "ai-in-business",
      "count": 1136
     },
     {
-     "tag": "nodejs",
-     "count": 1088
+     "tag": "performance-optimization",
+     "count": 1097
     },
     {
-     "tag": "performance-optimization",
-     "count": 1088
+     "tag": "nodejs",
+     "count": 1090
     },
     {
      "tag": "react",
@@ -459,19 +459,19 @@
     },
     {
      "tag": "ai-adoption",
-     "count": 851
-    },
-    {
-     "tag": "robotics",
-     "count": 826
+     "count": 853
     },
     {
      "tag": "relational-databases",
-     "count": 813
+     "count": 831
+    },
+    {
+     "tag": "robotics",
+     "count": 827
     },
     {
      "tag": "sql",
-     "count": 801
+     "count": 813
     },
     {
      "tag": "typescript",
@@ -479,11 +479,11 @@
     },
     {
      "tag": "css",
-     "count": 646
+     "count": 655
     },
     {
      "tag": "databases",
-     "count": 637
+     "count": 643
     },
     {
      "tag": "tool-calling",
@@ -495,7 +495,7 @@
     },
     {
      "tag": "frontier-models",
-     "count": 562
+     "count": 564
     },
     {
      "tag": "computer-vision",
@@ -503,15 +503,15 @@
     },
     {
      "tag": "multimodal-ai",
-     "count": 512
+     "count": 513
+    },
+    {
+     "tag": "ai-ethics",
+     "count": 480
     },
     {
      "tag": "performance-tuning",
      "count": 480
-    },
-    {
-     "tag": "ai-ethics",
-     "count": 479
     },
     {
      "tag": "ai-research",
@@ -519,11 +519,11 @@
     },
     {
      "tag": "automation",
-     "count": 423
+     "count": 425
     },
     {
      "tag": "ai-infrastructure",
-     "count": 421
+     "count": 422
     },
     {
      "tag": "image-generation",
@@ -535,7 +535,7 @@
     },
     {
      "tag": "distributed-systems",
-     "count": 407
+     "count": 408
     },
     {
      "tag": "package-management",
@@ -551,47 +551,47 @@
     },
     {
      "tag": "html",
-     "count": 368
+     "count": 372
     },
     {
      "tag": "mcp",
-     "count": 347
+     "count": 348
+    },
+    {
+     "tag": "concurrency",
+     "count": 341
     },
     {
      "tag": "ai-policy",
      "count": 340
     },
     {
-     "tag": "concurrency",
-     "count": 339
+     "tag": "web-standards",
+     "count": 338
     },
     {
      "tag": "ai-hardware",
-     "count": 335
+     "count": 337
     },
     {
      "tag": "ai-regulation",
-     "count": 334
-    },
-    {
-     "tag": "web-standards",
-     "count": 332
+     "count": 335
     },
     {
      "tag": "accessibility",
-     "count": 326
+     "count": 331
     },
     {
      "tag": "model-release",
-     "count": 310
-    },
-    {
-     "tag": "ai-video",
-     "count": 305
+     "count": 312
     },
     {
      "tag": "web-performance",
-     "count": 305
+     "count": 308
+    },
+    {
+     "tag": "ai-video",
+     "count": 306
     },
     {
      "tag": "nlp",
@@ -603,10 +603,14 @@
     },
     {
      "tag": "component-libraries",
-     "count": 274
+     "count": 275
     },
     {
      "tag": "edge-ai",
+     "count": 275
+    },
+    {
+     "tag": "api-design",
      "count": 274
     },
     {
@@ -614,20 +618,16 @@
      "count": 273
     },
     {
-     "tag": "api-design",
+     "tag": "autonomous-vehicles",
      "count": 273
     },
     {
-     "tag": "autonomous-vehicles",
-     "count": 272
+     "tag": "ai-startups",
+     "count": 268
     },
     {
      "tag": "ci-cd",
      "count": 268
-    },
-    {
-     "tag": "ai-startups",
-     "count": 267
     },
     {
      "tag": "multi-agent-systems",
@@ -647,15 +647,15 @@
     },
     {
      "tag": "model-comparison",
-     "count": 235
+     "count": 236
     },
     {
      "tag": "model-capabilities",
-     "count": 234
+     "count": 235
     },
     {
      "tag": "database-access",
-     "count": 231
+     "count": 232
     },
     {
      "tag": "supply-chain-security",
@@ -663,43 +663,43 @@
     },
     {
      "tag": "code-models",
-     "count": 227
+     "count": 228
     },
     {
      "tag": "ai-benchmarks",
-     "count": 224
+     "count": 225
     },
     {
      "tag": "error-handling",
+     "count": 223
+    },
+    {
+     "tag": "browser-compatibility",
      "count": 222
     },
     {
      "tag": "model-training",
-     "count": 221
-    },
-    {
-     "tag": "browser-compatibility",
-     "count": 220
+     "count": 222
     },
     {
      "tag": "model-evaluation",
-     "count": 217
+     "count": 218
     },
     {
      "tag": "natural-language-processing",
-     "count": 192
+     "count": 193
     },
     {
      "tag": "authentication",
-     "count": 190
+     "count": 192
     },
     {
      "tag": "observability",
-     "count": 188
+     "count": 189
     },
     {
      "tag": "data-analysis",
-     "count": 187
+     "count": 188
     },
     {
      "tag": "serialization",
@@ -714,16 +714,16 @@
      "count": 168
     },
     {
+     "tag": "open-weights",
+     "count": 168
+    },
+    {
      "tag": "webassembly",
      "count": 167
     },
     {
-     "tag": "open-weights",
-     "count": 166
-    },
-    {
      "tag": "query-optimization",
-     "count": 162
+     "count": 166
     },
     {
      "tag": "deep-learning",
@@ -735,7 +735,7 @@
     },
     {
      "tag": "serverless",
-     "count": 151
+     "count": 152
     },
     {
      "tag": "data-visualization",
@@ -746,12 +746,12 @@
      "count": 147
     },
     {
-     "tag": "text-to-speech",
+     "tag": "on-device-inference",
      "count": 145
     },
     {
-     "tag": "on-device-inference",
-     "count": 144
+     "tag": "text-to-speech",
+     "count": 145
     },
     {
      "tag": "rag",
@@ -767,7 +767,11 @@
     },
     {
      "tag": "ai-chips",
-     "count": 138
+     "count": 139
+    },
+    {
+     "tag": "speech-to-text",
+     "count": 139
     },
     {
      "tag": "caching",
@@ -782,7 +786,7 @@
      "count": 138
     },
     {
-     "tag": "speech-to-text",
+     "tag": "profiling",
      "count": 138
     },
     {
@@ -794,24 +798,20 @@
      "count": 137
     },
     {
-     "tag": "profiling",
-     "count": 137
-    },
-    {
      "tag": "design-systems",
-     "count": 135
+     "count": 136
     },
     {
      "tag": "data-pipelines",
-     "count": 133
+     "count": 134
     },
     {
      "tag": "animations",
-     "count": 130
+     "count": 133
     },
     {
      "tag": "kubernetes",
-     "count": 129
+     "count": 131
     },
     {
      "tag": "unit-testing",
@@ -831,6 +831,10 @@
     },
     {
      "tag": "async-await",
+     "count": 123
+    },
+    {
+     "tag": "speech-recognition",
      "count": 122
     },
     {
@@ -842,10 +846,6 @@
      "count": 121
     },
     {
-     "tag": "speech-recognition",
-     "count": 120
-    },
-    {
      "tag": "ai-art",
      "count": 119
     },
@@ -855,10 +855,14 @@
     },
     {
      "tag": "state-management",
-     "count": 116
+     "count": 117
     },
     {
      "tag": "esm",
+     "count": 114
+    },
+    {
+     "tag": "responsive-design",
      "count": 114
     },
     {
@@ -866,12 +870,12 @@
      "count": 113
     },
     {
-     "tag": "responsive-design",
+     "tag": "server-components",
      "count": 113
     },
     {
-     "tag": "server-components",
-     "count": 113
+     "tag": "database-migrations",
+     "count": 112
     },
     {
      "tag": "model-safety",
@@ -880,10 +884,6 @@
     {
      "tag": "deployment",
      "count": 111
-    },
-    {
-     "tag": "database-migrations",
-     "count": 110
     },
     {
      "tag": "proprietary-models",
@@ -902,12 +902,12 @@
      "count": 104
     },
     {
-     "tag": "indexing",
+     "tag": "high-availability",
      "count": 104
     },
     {
-     "tag": "high-availability",
-     "count": 103
+     "tag": "indexing",
+     "count": 104
     },
     {
      "tag": "message-queues",
@@ -934,32 +934,36 @@
      "count": 94
     },
     {
+     "tag": "authorization",
+     "count": 93
+    },
+    {
      "tag": "encryption",
      "count": 93
     },
     {
-     "tag": "authorization",
-     "count": 92
+     "tag": "replication",
+     "count": 93
     },
     {
-     "tag": "replication",
-     "count": 91
+     "tag": "open-source-models",
+     "count": 88
     },
     {
      "tag": "react-hooks",
      "count": 88
     },
     {
-     "tag": "open-source-models",
-     "count": 87
-    },
-    {
      "tag": "scalability",
-     "count": 87
+     "count": 88
     },
     {
      "tag": "inference-cost",
-     "count": 86
+     "count": 87
+    },
+    {
+     "tag": "fault-tolerance",
+     "count": 84
     },
     {
      "tag": "guardrails",
@@ -970,12 +974,8 @@
      "count": 83
     },
     {
-     "tag": "fault-tolerance",
-     "count": 82
-    },
-    {
      "tag": "transactions",
-     "count": 81
+     "count": 83
     },
     {
      "tag": "model-routing",
@@ -983,7 +983,7 @@
     },
     {
      "tag": "self-hosting",
-     "count": 77
+     "count": 78
     },
     {
      "tag": "transformers",
@@ -1058,11 +1058,15 @@
      "count": 63
     },
     {
+     "tag": "fine-tuning",
+     "count": 63
+    },
+    {
      "tag": "vision-language-models",
      "count": 63
     },
     {
-     "tag": "fine-tuning",
+     "tag": "internationalization",
      "count": 62
     },
     {
@@ -1086,7 +1090,7 @@
      "count": 61
     },
     {
-     "tag": "internationalization",
+     "tag": "image-optimization",
      "count": 61
     },
     {
@@ -1110,19 +1114,15 @@
      "count": 59
     },
     {
+     "tag": "web-components",
+     "count": 59
+    },
+    {
      "tag": "websockets",
      "count": 59
     },
     {
-     "tag": "image-optimization",
-     "count": 58
-    },
-    {
      "tag": "semantic-search",
-     "count": 58
-    },
-    {
-     "tag": "web-components",
      "count": 58
     },
     {
@@ -1146,11 +1146,11 @@
      "count": 56
     },
     {
-     "tag": "evals",
-     "count": 55
+     "tag": "vector-search",
+     "count": 56
     },
     {
-     "tag": "vector-search",
+     "tag": "evals",
      "count": 55
     },
     {
@@ -1179,14 +1179,14 @@
     },
     {
      "tag": "etl",
-     "count": 50
-    },
-    {
-     "tag": "react-19",
-     "count": 50
+     "count": 51
     },
     {
      "tag": "vector-database",
+     "count": 51
+    },
+    {
+     "tag": "react-19",
      "count": 50
     },
     {
@@ -1207,15 +1207,19 @@
     },
     {
      "tag": "spa",
+     "count": 47
+    },
+    {
+     "tag": "metrics",
+     "count": 46
+    },
+    {
+     "tag": "theming",
      "count": 46
     },
     {
      "tag": "webhooks",
      "count": 46
-    },
-    {
-     "tag": "metrics",
-     "count": 45
     },
     {
      "tag": "transitions",
@@ -1234,11 +1238,11 @@
      "count": 44
     },
     {
-     "tag": "orm",
+     "tag": "nosql",
      "count": 44
     },
     {
-     "tag": "theming",
+     "tag": "orm",
      "count": 44
     },
     {
@@ -1254,11 +1258,15 @@
      "count": 43
     },
     {
-     "tag": "nosql",
+     "tag": "semantic-html",
      "count": 43
     },
     {
-     "tag": "semantic-html",
+     "tag": "css-variables",
+     "count": 42
+    },
+    {
+     "tag": "keyboard-navigation",
      "count": 42
     },
     {
@@ -1266,7 +1274,7 @@
      "count": 41
     },
     {
-     "tag": "keyboard-navigation",
+     "tag": "key-value-stores",
      "count": 41
     },
     {
@@ -1278,20 +1286,16 @@
      "count": 40
     },
     {
-     "tag": "css-variables",
-     "count": 40
-    },
-    {
      "tag": "jsx",
-     "count": 40
-    },
-    {
-     "tag": "key-value-stores",
      "count": 40
     },
     {
      "tag": "npm-scripts",
      "count": 40
+    },
+    {
+     "tag": "background-jobs",
+     "count": 39
     },
     {
      "tag": "commonjs",
@@ -1306,12 +1310,12 @@
      "count": 39
     },
     {
-     "tag": "webgpu",
+     "tag": "utility-first-css",
      "count": 39
     },
     {
-     "tag": "background-jobs",
-     "count": 38
+     "tag": "webgpu",
+     "count": 39
     },
     {
      "tag": "long-context",
@@ -1326,8 +1330,8 @@
      "count": 38
     },
     {
-     "tag": "utility-first-css",
-     "count": 38
+     "tag": "custom-elements",
+     "count": 37
     },
     {
      "tag": "design-tokens",
@@ -1347,10 +1351,6 @@
     },
     {
      "tag": "component-composition",
-     "count": 36
-    },
-    {
-     "tag": "custom-elements",
      "count": 36
     },
     {
@@ -1394,6 +1394,10 @@
      "count": 34
     },
     {
+     "tag": "model-leaderboards",
+     "count": 34
+    },
+    {
      "tag": "pretraining",
      "count": 34
     },
@@ -1406,15 +1410,15 @@
      "count": 33
     },
     {
-     "tag": "model-leaderboards",
-     "count": 33
-    },
-    {
      "tag": "pub-sub",
      "count": 33
     },
     {
      "tag": "fetch-api",
+     "count": 32
+    },
+    {
+     "tag": "lazy-loading",
      "count": 32
     },
     {
@@ -1427,10 +1431,6 @@
     },
     {
      "tag": "core-web-vitals",
-     "count": 31
-    },
-    {
-     "tag": "lazy-loading",
      "count": 31
     },
     {
@@ -1514,6 +1514,10 @@
      "count": 26
     },
     {
+     "tag": "retries",
+     "count": 26
+    },
+    {
      "tag": "tree-shaking",
      "count": 26
     },
@@ -1526,11 +1530,11 @@
      "count": 25
     },
     {
-     "tag": "hmr",
+     "tag": "dark-mode",
      "count": 25
     },
     {
-     "tag": "retries",
+     "tag": "hmr",
      "count": 25
     },
     {
@@ -1538,11 +1542,19 @@
      "count": 24
     },
     {
-     "tag": "dark-mode",
-     "count": 23
+     "tag": "mixture-of-experts",
+     "count": 24
+    },
+    {
+     "tag": "screen-readers",
+     "count": 24
     },
     {
      "tag": "hydration",
+     "count": 23
+    },
+    {
+     "tag": "islands-architecture",
      "count": 23
     },
     {
@@ -1551,10 +1563,6 @@
     },
     {
      "tag": "lts",
-     "count": 23
-    },
-    {
-     "tag": "mixture-of-experts",
      "count": 23
     },
     {
@@ -1570,10 +1578,6 @@
      "count": 23
     },
     {
-     "tag": "screen-readers",
-     "count": 23
-    },
-    {
      "tag": "code-splitting",
      "count": 22
     },
@@ -1586,11 +1590,11 @@
      "count": 22
     },
     {
-     "tag": "islands-architecture",
-     "count": 22
+     "tag": "coroutines",
+     "count": 21
     },
     {
-     "tag": "coroutines",
+     "tag": "cron-jobs",
      "count": 21
     },
     {
@@ -1616,10 +1620,6 @@
     {
      "tag": "synthetic-data",
      "count": 21
-    },
-    {
-     "tag": "cron-jobs",
-     "count": 20
     },
     {
      "tag": "lcp",
@@ -1842,6 +1842,10 @@
      "count": 11
     },
     {
+     "tag": "mpa",
+     "count": 11
+    },
+    {
      "tag": "performance-python",
      "count": 11
     },
@@ -1870,11 +1874,11 @@
      "count": 10
     },
     {
-     "tag": "mpa",
+     "tag": "retrieval-augmented-generation",
      "count": 10
     },
     {
-     "tag": "retrieval-augmented-generation",
+     "tag": "sessions",
      "count": 10
     },
     {
@@ -1894,15 +1898,15 @@
      "count": 9
     },
     {
+     "tag": "lora",
+     "count": 9
+    },
+    {
      "tag": "mocking",
      "count": 9
     },
     {
      "tag": "oidc",
-     "count": 9
-    },
-    {
-     "tag": "sessions",
      "count": 9
     },
     {
@@ -1931,10 +1935,6 @@
     },
     {
      "tag": "in-context-learning",
-     "count": 8
-    },
-    {
-     "tag": "lora",
      "count": 8
     },
     {
@@ -2392,27 +2392,27 @@
    "tags": [
     {
      "tag": "intermediate",
-     "count": 7662
+     "count": 7680
     },
     {
      "tag": "advanced",
-     "count": 3252
+     "count": 3270
     },
     {
      "tag": "all-levels",
-     "count": 2990
+     "count": 3000
     },
     {
      "tag": "beginner",
-     "count": 2606
+     "count": 2611
     },
     {
      "tag": "for-practitioners",
-     "count": 1229
+     "count": 1238
     },
     {
      "tag": "expert",
-     "count": 1118
+     "count": 1120
     },
     {
      "tag": "for-beginners",
@@ -2445,35 +2445,35 @@
     },
     {
      "tag": "rust",
-     "count": 3630
+     "count": 3645
     },
     {
      "tag": "javascript",
-     "count": 3118
+     "count": 3123
     },
     {
      "tag": "nodejs",
-     "count": 1165
+     "count": 1167
     },
     {
      "tag": "typescript",
-     "count": 1086
+     "count": 1087
     },
     {
      "tag": "sql",
-     "count": 944
+     "count": 957
     },
     {
      "tag": "css",
-     "count": 585
+     "count": 595
     },
     {
      "tag": "html",
-     "count": 451
+     "count": 457
     },
     {
      "tag": "python",
-     "count": 449
+     "count": 450
     },
     {
      "tag": "wasm",
@@ -2485,7 +2485,7 @@
     },
     {
      "tag": "c",
-     "count": 195
+     "count": 196
     },
     {
      "tag": "cpp",
@@ -2525,7 +2525,7 @@
     },
     {
      "tag": "php",
-     "count": 39
+     "count": 40
     },
     {
      "tag": "csharp",
@@ -2602,7 +2602,7 @@
    "tags": [
     {
      "tag": "anthropic",
-     "count": 1216
+     "count": 1218
     },
     {
      "tag": "openai",
@@ -2610,11 +2610,11 @@
     },
     {
      "tag": "claude",
-     "count": 874
+     "count": 878
     },
     {
      "tag": "google",
-     "count": 845
+     "count": 846
     },
     {
      "tag": "gpt",
@@ -2622,11 +2622,11 @@
     },
     {
      "tag": "gemini",
-     "count": 332
+     "count": 333
     },
     {
      "tag": "microsoft",
-     "count": 304
+     "count": 305
     },
     {
      "tag": "nvidia",
@@ -2650,15 +2650,15 @@
     },
     {
      "tag": "aws",
-     "count": 181
+     "count": 183
     },
     {
      "tag": "claude-opus",
-     "count": 165
+     "count": 166
     },
     {
      "tag": "amazon",
-     "count": 159
+     "count": 162
     },
     {
      "tag": "xai",
@@ -2681,11 +2681,11 @@
      "count": 105
     },
     {
-     "tag": "grok",
-     "count": 103
+     "tag": "hugging-face",
+     "count": 104
     },
     {
-     "tag": "hugging-face",
+     "tag": "grok",
      "count": 103
     },
     {
@@ -2766,7 +2766,7 @@
     },
     {
      "tag": "aws-bedrock",
-     "count": 13
+     "count": 14
     },
     {
      "tag": "claude-haiku",
@@ -2899,7 +2899,7 @@
    "tags": [
     {
      "tag": "postgresql",
-     "count": 774
+     "count": 791
     },
     {
      "tag": "react",
@@ -2907,7 +2907,7 @@
     },
     {
      "tag": "nodejs",
-     "count": 755
+     "count": 757
     },
     {
      "tag": "claude",
@@ -2923,11 +2923,11 @@
     },
     {
      "tag": "gemini",
-     "count": 198
+     "count": 199
     },
     {
      "tag": "docker",
-     "count": 171
+     "count": 172
     },
     {
      "tag": "nextjs",
@@ -2935,11 +2935,11 @@
     },
     {
      "tag": "vite",
-     "count": 165
+     "count": 166
     },
     {
      "tag": "aws",
-     "count": 120
+     "count": 121
     },
     {
      "tag": "vue",
@@ -2947,15 +2947,15 @@
     },
     {
      "tag": "kubernetes",
-     "count": 111
+     "count": 112
     },
     {
      "tag": "sqlite",
-     "count": 104
+     "count": 106
     },
     {
      "tag": "bun",
-     "count": 102
+     "count": 103
     },
     {
      "tag": "claude-opus",
@@ -2967,7 +2967,7 @@
     },
     {
      "tag": "tailwind",
-     "count": 81
+     "count": 82
     },
     {
      "tag": "github-actions",
@@ -3003,7 +3003,7 @@
     },
     {
      "tag": "astro",
-     "count": 50
+     "count": 51
     },
     {
      "tag": "pnpm",
@@ -3070,6 +3070,10 @@
      "count": 35
     },
     {
+     "tag": "hugging-face-transformers",
+     "count": 33
+    },
+    {
      "tag": "prometheus",
      "count": 33
     },
@@ -3083,10 +3087,6 @@
     },
     {
      "tag": "gemma",
-     "count": 32
-    },
-    {
-     "tag": "hugging-face-transformers",
      "count": 32
     },
     {
@@ -3146,16 +3146,20 @@
      "count": 23
     },
     {
+     "tag": "huggingface-hub",
+     "count": 23
+    },
+    {
      "tag": "solidjs",
      "count": 23
     },
     {
-     "tag": "huggingface-hub",
+     "tag": "sveltekit",
      "count": 22
     },
     {
-     "tag": "sveltekit",
-     "count": 22
+     "tag": "axum",
+     "count": 21
     },
     {
      "tag": "litellm",
@@ -3164,10 +3168,6 @@
     {
      "tag": "tensorflow",
      "count": 21
-    },
-    {
-     "tag": "axum",
-     "count": 20
     },
     {
      "tag": "mistral",
@@ -3602,6 +3602,10 @@
      "count": 4
     },
     {
+     "tag": "laravel",
+     "count": 4
+    },
+    {
      "tag": "mantine",
      "count": 4
     },
@@ -3671,10 +3675,6 @@
     },
     {
      "tag": "kysely",
-     "count": 3
-    },
-    {
-     "tag": "laravel",
      "count": 3
     },
     {
@@ -3974,6 +3974,10 @@
      "count": 1
     },
     {
+     "tag": "sagemaker",
+     "count": 1
+    },
+    {
      "tag": "semantic-kernel",
      "count": 1
     },
@@ -4008,31 +4012,31 @@
    "tags": [
     {
      "tag": "performance",
-     "count": 4681
+     "count": 4703
     },
     {
      "tag": "dev-experience",
-     "count": 2366
+     "count": 2371
     },
     {
      "tag": "optimization",
-     "count": 2212
+     "count": 2221
     },
     {
      "tag": "security",
-     "count": 2081
+     "count": 2084
     },
     {
      "tag": "open-source",
-     "count": 1859
+     "count": 1863
     },
     {
      "tag": "architecture",
-     "count": 1785
+     "count": 1789
     },
     {
      "tag": "reliability",
-     "count": 1571
+     "count": 1578
     },
     {
      "tag": "developer-productivity",
@@ -4040,23 +4044,23 @@
     },
     {
      "tag": "api-design",
-     "count": 1128
+     "count": 1130
     },
     {
      "tag": "testing",
-     "count": 980
+     "count": 984
     },
     {
      "tag": "ui",
-     "count": 905
+     "count": 912
     },
     {
      "tag": "type-safety",
-     "count": 898
+     "count": 901
     },
     {
      "tag": "ux",
-     "count": 870
+     "count": 879
     },
     {
      "tag": "static-analysis",
@@ -4064,27 +4068,27 @@
     },
     {
      "tag": "community",
-     "count": 782
+     "count": 785
     },
     {
      "tag": "concurrency",
-     "count": 695
+     "count": 697
     },
     {
      "tag": "error-handling",
-     "count": 677
+     "count": 680
     },
     {
      "tag": "scalability",
-     "count": 676
+     "count": 677
     },
     {
      "tag": "productivity",
-     "count": 589
+     "count": 590
     },
     {
      "tag": "governance",
-     "count": 524
+     "count": 525
     },
     {
      "tag": "design-patterns",
@@ -4092,7 +4096,7 @@
     },
     {
      "tag": "debugging",
-     "count": 518
+     "count": 520
     },
     {
      "tag": "ai-safety",
@@ -4108,11 +4112,11 @@
     },
     {
      "tag": "cost-optimization",
-     "count": 430
+     "count": 432
     },
     {
      "tag": "accessibility",
-     "count": 426
+     "count": 431
     },
     {
      "tag": "data-privacy",
@@ -4120,7 +4124,7 @@
     },
     {
      "tag": "observability",
-     "count": 417
+     "count": 418
     },
     {
      "tag": "prompt-engineering",
@@ -4128,7 +4132,7 @@
     },
     {
      "tag": "async",
-     "count": 349
+     "count": 351
     },
     {
      "tag": "ci-cd",
@@ -4136,15 +4140,15 @@
     },
     {
      "tag": "data-engineering",
-     "count": 332
+     "count": 335
     },
     {
      "tag": "cloud",
-     "count": 331
+     "count": 332
     },
     {
      "tag": "dx",
-     "count": 330
+     "count": 332
     },
     {
      "tag": "evaluation",
@@ -4160,7 +4164,7 @@
     },
     {
      "tag": "privacy",
-     "count": 309
+     "count": 310
     },
     {
      "tag": "latency",
@@ -4180,54 +4184,54 @@
     },
     {
      "tag": "authentication",
-     "count": 264
+     "count": 266
     },
     {
      "tag": "guardrails",
-     "count": 256
+     "count": 257
     },
     {
      "tag": "validation",
-     "count": 249
+     "count": 250
     },
     {
      "tag": "availability",
-     "count": 238
+     "count": 240
     },
     {
      "tag": "context-engineering",
      "count": 230
     },
     {
+     "tag": "profiling",
+     "count": 228
+    },
+    {
      "tag": "devops",
      "count": 227
     },
     {
-     "tag": "profiling",
+     "tag": "state-management",
      "count": 227
     },
     {
-     "tag": "state-management",
+     "tag": "cost",
      "count": 226
     },
     {
-     "tag": "cost",
-     "count": 225
-    },
-    {
      "tag": "monitoring",
-     "count": 221
+     "count": 222
     },
     {
      "tag": "parallelism",
+     "count": 214
+    },
+    {
+     "tag": "design-systems",
      "count": 213
     },
     {
      "tag": "compliance",
-     "count": 212
-    },
-    {
-     "tag": "design-systems",
      "count": 212
     },
     {
@@ -4236,7 +4240,7 @@
     },
     {
      "tag": "authorization",
-     "count": 182
+     "count": 183
     },
     {
      "tag": "edge-computing",
@@ -4260,14 +4264,14 @@
     },
     {
      "tag": "data-pipelines",
-     "count": 158
-    },
-    {
-     "tag": "regulation",
-     "count": 151
+     "count": 159
     },
     {
      "tag": "serverless",
+     "count": 152
+    },
+    {
+     "tag": "regulation",
      "count": 151
     },
     {
@@ -4275,12 +4279,12 @@
      "count": 143
     },
     {
-     "tag": "evals",
-     "count": 138
+     "tag": "orchestration",
+     "count": 140
     },
     {
-     "tag": "orchestration",
-     "count": 138
+     "tag": "evals",
+     "count": 139
     },
     {
      "tag": "unit-testing",
@@ -4296,7 +4300,7 @@
     },
     {
      "tag": "internationalization",
-     "count": 121
+     "count": 122
     },
     {
      "tag": "careers",
@@ -4304,11 +4308,11 @@
     },
     {
      "tag": "leadership",
-     "count": 114
+     "count": 115
     },
     {
      "tag": "throughput",
-     "count": 113
+     "count": 115
     },
     {
      "tag": "sustainability",
@@ -4323,11 +4327,11 @@
      "count": 91
     },
     {
-     "tag": "licensing",
-     "count": 89
+     "tag": "platform-engineering",
+     "count": 90
     },
     {
-     "tag": "platform-engineering",
+     "tag": "licensing",
      "count": 89
     },
     {
@@ -4336,7 +4340,7 @@
     },
     {
      "tag": "localization",
-     "count": 83
+     "count": 84
     },
     {
      "tag": "energy-efficiency",
@@ -4445,7 +4449,7 @@
    "tags": [
     {
      "tag": "ai-agents",
-     "count": 2127
+     "count": 2130
     },
     {
      "tag": "agentic-ai",
@@ -4453,11 +4457,11 @@
     },
     {
      "tag": "ai-coding-agents",
-     "count": 914
+     "count": 917
     },
     {
      "tag": "frontier-models",
-     "count": 690
+     "count": 693
     },
     {
      "tag": "ai-governance",
@@ -4465,11 +4469,11 @@
     },
     {
      "tag": "multimodal",
-     "count": 655
+     "count": 656
     },
     {
      "tag": "on-device-ai",
-     "count": 486
+     "count": 487
     },
     {
      "tag": "tool-calling",
@@ -4485,7 +4489,7 @@
     },
     {
      "tag": "mcp",
-     "count": 364
+     "count": 365
     },
     {
      "tag": "multi-agent",
@@ -4493,7 +4497,7 @@
     },
     {
      "tag": "voice-ai",
-     "count": 289
+     "count": 291
     },
     {
      "tag": "coding-agents",
@@ -4505,7 +4509,7 @@
     },
     {
      "tag": "open-weights",
-     "count": 263
+     "count": 265
     },
     {
      "tag": "local-llm",
@@ -4517,15 +4521,15 @@
     },
     {
      "tag": "edge-ai",
-     "count": 245
+     "count": 246
     },
     {
      "tag": "computer-use",
-     "count": 241
+     "count": 242
     },
     {
      "tag": "gpu-economics",
-     "count": 224
+     "count": 225
     },
     {
      "tag": "vision-language-models",
@@ -4533,7 +4537,7 @@
     },
     {
      "tag": "vibe-coding",
-     "count": 190
+     "count": 191
     },
     {
      "tag": "copilots",
@@ -4549,7 +4553,7 @@
     },
     {
      "tag": "generative-ui",
-     "count": 130
+     "count": 131
     },
     {
      "tag": "world-models",
@@ -4557,7 +4561,7 @@
     },
     {
      "tag": "small-language-models",
-     "count": 123
+     "count": 124
     },
     {
      "tag": "rag",
@@ -4565,7 +4569,7 @@
     },
     {
      "tag": "voice-agents",
-     "count": 117
+     "count": 118
     },
     {
      "tag": "long-context",
@@ -4588,11 +4592,11 @@
      "count": 66
     },
     {
-     "tag": "chain-of-thought",
-     "count": 59
+     "tag": "vector-search",
+     "count": 60
     },
     {
-     "tag": "vector-search",
+     "tag": "chain-of-thought",
      "count": 59
     },
     {
@@ -4600,11 +4604,11 @@
      "count": 56
     },
     {
-     "tag": "model-context-protocol",
-     "count": 51
+     "tag": "moe",
+     "count": 52
     },
     {
-     "tag": "moe",
+     "tag": "model-context-protocol",
      "count": 51
     },
     {
@@ -4649,7 +4653,7 @@
     },
     {
      "tag": "lora",
-     "count": 7
+     "count": 8
     },
     {
      "tag": "rlhf",
@@ -878440,6 +878444,2651 @@
      "small-language-models",
      "agentic-ai",
      "frontier-models"
+    ]
+   }
+  },
+  {
+   "id": 22210,
+   "url": "https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Amazon, the open-weight AI lab",
+   "titlePt": "Amazon: o novo laboratório de IA de pesos abertos",
+   "summaryPt": "A Amazon lançou o Ergo, um modelo de IA de pesos abertos — gratuito para baixar e executar — que se destaca por ser mais rápido e barato que modelos de ponta, superando concorrentes americanos e rivalizando com líderes chineses. O modelo gera mais de 400 tokens por segundo, custa cerca de US$ 1,41 por tarefa em média e roda nos chips Trainium da própria empresa, com uma versão turbo atingindo 2.200 tokens por segundo. A Amazon também está investindo forte em semicondutores, com o Trainium4 planejado para 2027, reforçando sua estratégia de ter silício, nuvem e um modelo próprio de alto desempenho. Além do Ergo, o boletim traz outras novidades: a Meta começou a vender o Charm, um assistente de bolso que funciona sem celular; um guia para usar IA na revisão de e-mails difíceis; e o Google DeepMind lançou o CellGemma, um modelo que simula os efeitos de medicamentos em células humanas, ajudando a encontrar tratamentos contra o câncer. O texto também menciona avanços em ferramentas de IA, como o Switch Buddy da Switch AI e os servidores espaciais Kyber Galaxy da Nvidia.",
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 5,839 new readers. Amazon has the AI chips, the cloud, and certainly the customers. What it hasn’t had is its own strong model. After a year of silence and an overhaul of its old Nova line, the tech giant looks ready to change that. Its new Ergo model just came out of nowhere to top the U.S. open-weight rankings, with a speed, price, and intellige",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": "release",
+   "section": null,
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "amazon",
+     "aws"
+    ],
+    "concept-theme": [
+     "open-source",
+     "performance",
+     "cost-optimization"
+    ],
+    "content-type": [
+     "release-announcement",
+     "product-launch"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "llm-models"
+    ],
+    "topic-technology": [
+     "open-weights",
+     "model-release",
+     "model-leaderboards",
+     "model-comparison",
+     "ai-chips",
+     "inference-cost"
+    ],
+    "trending-emerging": [
+     "open-weights",
+     "frontier-models",
+     "gpu-economics"
+    ]
+   }
+  },
+  {
+   "id": 22211,
+   "url": "https://archive.superhuman.ai/2127828099622695164",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Amazon unexpectedly releases a frontier-level open model",
+   "titlePt": "Amazon surpreende ao lançar modelo aberto de nível avançado",
+   "summaryPt": "A Amazon revelou de forma inesperada o Ergo, um novo modelo de código aberto que coloca a empresa em posição de destaque na corrida de IA. Com 1,1 trilhão de parâmetros em arquitetura de mistura de especialistas (MoE) e 55 bilhões de parâmetros ativos por token, o Ergo pode ser ajustado, modificado e usado em produtos comerciais, tanto em infraestrutura própria quanto via Bedrock. Nos benchmarks, ele figura entre os melhores modelos abertos do mundo, ocupando o primeiro ou segundo lugar em diversas avaliações. O modelo foi desenvolvido para rodar no chip Trainium3, da própria Amazon, que também apresentou uma nova variante chamada Trainium3SR, baseada em SRAM, capaz de decodificar com velocidade impressionante: 2.200 tokens por segundo. Além disso, a empresa já anunciou o Trainium4, prometendo 10 vezes mais capacidade de computação, 5 vezes mais largura de banda de memória e o dobro de capacidade em comparação ao Trainium3. Com essa movimentação, a Amazon deixa claro que sua divisão de chips é um trunfo que muitos ainda não levaram a sério — e que pode surpreender o mercado nos próximos anos.",
+   "snippet": "Amazon has played a secondary role in the AI race so far. After its previous model, Nova, struggled to meaningfully compete, Amazon seemed content to power others via AWS and its Trainium chips. Until now. At its annual conference, Amazon surprised everyone with Ergo: an open weight model that’s been in development for 11 months. CEO Andy Jassy called Ergo “meaningfully” faster and cheaper than th",
+   "issueUrl": "https://www.superhuman.ai/p/amazon-surprises-with-a-top-model",
+   "blurb": "Amazon has played a secondary role in the AI race so far. After its previous model, Nova, struggled to meaningfully compete, Amazon seemed content to power others via AWS and its Trainium chips. Until now. At its annual conference, Amazon surprised everyone with Ergo: an open weight model that’s been in development for 11 months. CEO Andy Jassy called Ergo “meaningfully” faster and cheaper than the competition.",
+   "kind": "news",
+   "section": "TODAY IN AI",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "amazon",
+     "aws-bedrock",
+     "aws"
+    ],
+    "concept-theme": [
+     "open-source",
+     "performance"
+    ],
+    "content-type": [
+     "release-announcement"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "llm-models",
+     "local-llm"
+    ],
+    "framework-library-tool": [
+     "hugging-face-transformers",
+     "aws",
+     "sagemaker",
+     "huggingface-hub"
+    ],
+    "topic-technology": [
+     "frontier-models",
+     "open-weights",
+     "mixture-of-experts",
+     "model-release",
+     "ai-benchmarks",
+     "ai-hardware"
+    ],
+    "trending-emerging": [
+     "open-weights",
+     "moe",
+     "frontier-models"
+    ]
+   }
+  },
+  {
+   "id": 22212,
+   "url": "https://archive.superhuman.ai/2127779433050501417",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Another startup debuts a device that captures silent speech",
+   "titlePt": "Mais uma startup lança fones que captam fala silenciosa",
+   "summaryPt": "A startup Tacit apresentou um novo dispositivo que permite digitar ou dar comandos de voz a assistentes de IA sem emitir nenhum som. Trata-se de fones de ouvido equipados com sensores de rádio que leem os movimentos dos lábios, da língua e da mandíbula do usuário, convertendo a chamada \"fala silenciosa\" em texto, comandos para IA ou até mesmo em voz sintetizada. A empresa já arrecadou US$ 93,5 milhões em investimentos de fundos como Khosla Ventures, General Catalyst, Greylock e Samsung Next, além do Alexa Fund, da Amazon. O produto chega poucas semanas após o Subvocal, que apresentou óculos com proposta parecida, mostrando que a captura de fala silenciosa está se tornando uma tendência no setor de interfaces humano-máquina.",
+   "snippet": "Roughly a month ago, Subvocal racked up millions of views with its glasses that let you dictate words without talking. Tacit just revealed a similar product in a different form. Tacit’s headphones track your face’s movements with radio sensors, so you can voice prompt AI by just mouthing words.",
+   "issueUrl": "https://www.superhuman.ai/p/amazon-surprises-with-a-top-model",
+   "blurb": "Roughly a month ago, Subvocal racked up millions of views with its glasses that let you dictate words without talking. Tacit just revealed a similar product in a different form. Tacit’s headphones track your face’s movements with radio sensors, so you can voice prompt AI by just mouthing words.",
+   "kind": "news",
+   "section": "TODAY IN AI",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "company-vendor-model": [
+     "amazon"
+    ],
+    "concept-theme": [
+     "privacy"
+    ],
+    "content-type": [
+     "product-launch",
+     "funding-news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "speech-to-text",
+     "speech-recognition",
+     "edge-ai",
+     "ai-hardware",
+     "ai-startups"
+    ],
+    "trending-emerging": [
+     "voice-ai",
+     "on-device-ai",
+     "edge-ai"
+    ]
+   }
+  },
+  {
+   "id": 22213,
+   "url": "https://archive.superhuman.ai/2127735564656840924",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Gemini 4 Neon is taking over the timeline, even replacing Opus 5.5 for some users. Here’s why people love it.",
+   "titlePt": "Gemini 4 Neon domina o feed e até substitui o Opus 5.5 para alguns usuários. Veja por que todos amam",
+   "summaryPt": "Lançado há duas semanas em meio à enxurrada de modelos do Google — Argon, Carbon e Hydrogen —, o Gemini 4 Neon acabou ficando em segundo plano no início. Mas, agora que os usuários tiveram tempo de testar, ele se tornou o queridinho da comunidade. Nas redes sociais, o modelo se destaca por três grandes qualidades: dar vida a imagens estáticas, atuar como orquestrador de outros modelos e até provocar outros modelos de IA de forma bem-humorada. Um exemplo prático que viralizou: em vez de apenas rolar fotos de produtos, clientes podem assistir a modelos desfilando na passarela e comprar as roupas diretamente. Esse recurso, criado com o Gemini 4 Neon, mostra como a ferramenta consegue animar imagens paradas, abrindo inúmeras possibilidades de uso — do varejo à criação de conteúdo. Para muitos, o Neon já supera até modelos consagrados como o Opus 5.5 em tarefas específicas, consolidando-se como o novo favorito da vez.",
+   "snippet": "Gemini 4 Neon is growing in popularity since its release two weeks ago. See how it can bring stationary images to life, which has widespread use cases. Rapid-fire releases: Gemini 4 Neon’s debut got slightly buried by Google’s model blitz of Argon, Carbon, and Hydrogen. Now that people have had time to experiment, Neon is turning out to be a fan favorite. Based on viral posts, Neon has three other",
+   "issueUrl": "https://www.superhuman.ai/p/amazon-surprises-with-a-top-model",
+   "blurb": "Gemini 4 Neon is growing in popularity since its release two weeks ago. See how it can bring stationary images to life, which has widespread use cases. Rapid-fire releases: Gemini 4 Neon’s debut got slightly buried by Google’s model blitz of Argon, Carbon, and Hydrogen. Now that people have had time to experiment, Neon is turning out to be a fan favorite. Based on viral posts, Neon has three other strong selling points: Bringing stationary images to life, acting as an orchestrator for other models, and roasting other models.",
+   "kind": "news",
+   "section": "FROM THE FRONTIER",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "company-vendor-model": [
+     "gemini",
+     "google",
+     "claude-opus",
+     "anthropic"
+    ],
+    "concept-theme": [
+     "ux"
+    ],
+    "content-type": [
+     "version-release",
+     "showcase"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "llm-models"
+    ],
+    "framework-library-tool": [
+     "gemini"
+    ],
+    "topic-technology": [
+     "ai-video",
+     "multimodal-ai",
+     "generative-ai",
+     "model-capabilities",
+     "frontier-models"
+    ],
+    "trending-emerging": [
+     "multimodal",
+     "frontier-models"
+    ]
+   }
+  },
+  {
+   "id": 22214,
+   "url": "https://archive.superhuman.ai/2127243601809928271",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Every Tool You Need:",
+   "titlePt": "Todas as Ferramentas que Você Precisa",
+   "summaryPt": "Uma nova coleção reúne mais de 500 ferramentas online gratuitas, organizadas em categorias como PDF, imagens, vídeo, design, código, dados e muito mais. O diferencial é que não é necessário criar conta nem fazer upload de arquivos: tudo funciona diretamente no navegador. A curadoria foi feita a partir de mais de 155 mil marcadores, e a proposta é oferecer alternativas gratuitas que podem substituir vários serviços pagos que você já usa no dia a dia.",
+   "snippet": "A new website collected an astounding 155,000+ bookmarks. It features over 500 digital tools, or basically anything you’d ever need, all for free. There’s a good chance it can replace a SaaS tool you currently pay for.",
+   "issueUrl": "https://www.superhuman.ai/p/amazon-surprises-with-a-top-model",
+   "blurb": "A new website collected an astounding 155,000+ bookmarks. It features over 500 digital tools, or basically anything you’d ever need, all for free. There’s a good chance it can replace a SaaS tool you currently pay for.",
+   "kind": "tool",
+   "section": "What’s trending on socials & headlines today",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "productivity"
+    ],
+    "content-type": [
+     "curated-list"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "topic-technology": [
+     "web-development",
+     "software-development",
+     "data-analysis",
+     "image-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22215,
+   "url": "https://archive.superhuman.ai/2127629172134514795",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Avoid the Trailing Comma:",
+   "titlePt": "Evite a vírgula final",
+   "summaryPt": "O artigo critica o uso de frases adjetivas pós-positivas, como “o trabalho, pronto antes de você pedir”, associando-as a textos gerados por IA. O autor menciona que o Claude o fez notar esse padrão e que o CEO da Multiplier, Ian McInnis, apontou essa construção como um sinal claro de “AI slop”. Depois que você percebe, vê esse tipo de frase em todo lugar — a recomendação é evitá-la.",
+   "snippet": "Don’t use postpositive adjectival phrases. Multiplier CEO Ian McInnis has called them out as a clear sign of AI slop in writing. Once you know about it, you’ll see the phrase everywhere.",
+   "issueUrl": "https://www.superhuman.ai/p/amazon-surprises-with-a-top-model",
+   "blurb": "Don’t use postpositive adjectival phrases. Multiplier CEO Ian McInnis has called them out as a clear sign of AI slop in writing. Once you know about it, you’ll see the phrase everywhere.",
+   "kind": "news",
+   "section": "What’s trending on socials & headlines today",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "claude"
+    ],
+    "content-type": [
+     "hot-take"
+    ],
+    "domain": [
+     "llm-models"
+    ],
+    "topic-technology": [
+     "llm-models",
+     "generative-ai"
+    ]
+   }
+  },
+  {
+   "id": 22216,
+   "url": "https://archive.superhuman.ai/2127549228465435079",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "The Everhalls:",
+   "titlePt": "The Everhalls: a série de vídeos de IA que está viralizando",
+   "summaryPt": "Uma série de vídeos gerados por inteligência artificial chamada The Everhalls está bombando no Threads, atraindo até quem costuma criticar esse tipo de conteúdo. A obra é descrita como um sonho futurista e psicodélico, com um visual hipnótico que conquistou mais de 4,8 milhões de visualizações. A recepção, porém, é dividida: alguns acham que é apenas um espetáculo visual bonito, mas sem grande significado. Outros defendem que as imagens transmitem mais humanidade do que os grandes filmes de CGI atuais, o que explica a repercussão intensa nas redes.",
+   "snippet": "A viral AI video series is weirdly captivating. It feels like watching a psychedelic futuristic dream, and the internet is divided. Some say it’s visually cool but lacks true meaning, while others think it’s actually more human than today’s big-budget CGI films (4.8M views).",
+   "issueUrl": "https://www.superhuman.ai/p/amazon-surprises-with-a-top-model",
+   "blurb": "A viral AI video series is weirdly captivating. It feels like watching a psychedelic futuristic dream, and the internet is divided. Some say it’s visually cool but lacks true meaning, while others think it’s actually more human than today’s big-budget CGI films (4.8M views).",
+   "kind": "news",
+   "section": "What’s trending on socials & headlines today",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "community"
+    ],
+    "content-type": [
+     "hot-take",
+     "commentary"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "ai-adoption"
+    ]
+   }
+  },
+  {
+   "id": 22217,
+   "url": "https://archive.superhuman.ai/2127470258923712881",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Cracking Virality",
+   "titlePt": "Desvendando a Viralidade",
+   "summaryPt": "O autor, Jacob Posel, desenvolveu um modelo de linguagem personalizado para escrever posts em redes sociais que soam humanos, em vez do típico 'AI slop'. Ele treinou um LoRA de 3,4B (Inkling-2-Mini) usando 619 tweets reais de 64 contas, com custo zero na plataforma Tinker, e avaliou o resultado com um detector de IA local de código aberto (AUC de 92,6%) mais uma lógica de validação. O modelo superou o Opus 5.5 em 10/10 na métrica de 'soar humano', evitando frases clichês como 'não é X, é Y'. O exemplo gerado pelo modelo, os dados de treinamento e a metodologia estão disponíveis no Hugging Face. O autor compartilhou essa solução em um tweet que obteve mais de 7 mil bookmarks, convidando os leitores a julgar a qualidade do texto produzido.",
+   "snippet": "Jacob Posel hated seeing AI slop on his timeline, so he trained a custom model to write non-AI slop social posts. He claims it’s better than Opus 5.5 at sounding human, but you can judge its work yourself here (7K bookmarks).",
+   "issueUrl": "https://www.superhuman.ai/p/amazon-surprises-with-a-top-model",
+   "blurb": "Jacob Posel hated seeing AI slop on his timeline, so he trained a custom model to write non-AI slop social posts. He claims it’s better than Opus 5.5 at sounding human, but you can judge its work yourself here (7K bookmarks).",
+   "kind": "tool",
+   "section": "What’s trending on socials & headlines today",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "claude",
+     "hugging-face"
+    ],
+    "concept-theme": [
+     "evals",
+     "open-source",
+     "cost"
+    ],
+    "content-type": [
+     "case-study",
+     "show-and-tell"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "local-llm",
+     "llm-models"
+    ],
+    "topic-technology": [
+     "fine-tuning",
+     "lora",
+     "llm-models",
+     "model-training",
+     "open-source-models",
+     "model-evaluation"
+    ],
+    "trending-emerging": [
+     "lora",
+     "small-language-models"
+    ]
+   }
+  },
+  {
+   "id": 22218,
+   "url": "https://trymirai.com",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Mirai’s Assistant:",
+   "titlePt": "O Assistente da Mirai",
+   "summaryPt": "A Mirai Labs alcançou 600 mil visualizações com seu primeiro produto: um assistente de IA que vive no Mac. Com ele, basta falar o que você precisa para que o computador execute tarefas, como encontrar fotos, organizar recibos em pastas, enviar arquivos por e-mail ou responder mensagens. O diferencial é que o assistente funciona até mesmo offline, o que ajuda bastante em situações como usar o metrô ou ficar sem Wi-Fi. A proposta é simples: dizer o comando e o Mac resolve.",
+   "snippet": "Mirai Labs just racked up 600K views on its first product: an AI Assistant that lives on your Mac. It lets you speak commands to get projects done and even works offline, which can be a major help if you’re on the subway or off WiFi.",
+   "issueUrl": "https://www.superhuman.ai/p/amazon-surprises-with-a-top-model",
+   "blurb": "Mirai Labs just racked up 600K views on its first product: an AI Assistant that lives on your Mac. It lets you speak commands to get projects done and even works offline, which can be a major help if you’re on the subway or off WiFi.",
+   "kind": "tool",
+   "section": "What’s trending on socials & headlines today",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "product-launch",
+     "showcase"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "ai-general",
+     "local-llm"
+    ],
+    "topic-technology": [
+     "ai-agents",
+     "natural-language-processing",
+     "speech-recognition",
+     "on-device-inference",
+     "automation"
+    ],
+    "trending-emerging": [
+     "voice-ai",
+     "voice-agents",
+     "computer-use",
+     "ai-agents"
+    ]
+   }
+  },
+  {
+   "id": 22219,
+   "url": "https://www.therundown.ai/articles/spacex-and-tesla-near-4t-merger",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "SpaceX and Tesla near $4T merger",
+   "titlePt": "SpaceX e Tesla perto de fusão de US$ 4 trilhões",
+   "summaryPt": "De acordo com o The Wall Street Journal, Elon Musk está perto de combinar Tesla e SpaceX em uma megafusão avaliada em quase US$ 4 trilhões. O negócio, que pode ser fechado em ações até o fim do ano ou logo depois, daria aos acionistas da Tesla um prêmio estimado entre 20% e 25% — algo em torno de US$ 327 bilhões a US$ 409 bilhões. Comitês independentes negociam sem a participação direta de Musk, mas ele controla cerca de 82% do poder de voto da SpaceX, o que deve consolidar ainda mais seu domínio sobre ambas as empresas. Enquanto isso, o noticiário de tecnologia também destaca o retorno da linha (RED) da Apple após três anos, com novos produtos em edição especial para apoiar a luta contra o HIV/AIDS, e a convocação do CEO da Nvidia, Jensen Huang, para depor no Congresso dos EUA em meio a novas regras de exportação de chips de IA.",
+   "snippet": "Good morning, tech enthusiasts. Elon Musk’s empire could be gearing up for another major expansion, and Wall Street might be in for a wild ride. Tesla and SpaceX are reportedly circling a nearly $4T mega-merger that could deliver a massive payday for shareholders while handing Musk something even more valuable than money: unprecedented control over his sprawling tech kingdom. In today’s tech ru",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": "news",
+   "section": null,
+   "date": "2026-12-01",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "governance",
+     "leadership"
+    ],
+    "content-type": [
+     "newsletter-roundup"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "topic-technology": [
+     "ai-regulation",
+     "ai-infrastructure"
+    ]
+   }
+  },
+  {
+   "id": 22220,
+   "url": "https://www.joshwcomeau.com/css/bevel-corners",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Creating Bevelled Corners with corner-shape",
+   "titlePt": "Criando cantos chanfrados com corner-shape",
+   "summaryPt": "O artigo apresenta a propriedade CSS corner-shape, com foco no valor bevel, que transforma os cantos arredondados do border-radius em cortes diagonais chanfrados. Diferente de clip-path, essa propriedade altera a caixa de borda real do elemento, fazendo com que outline e box-shadow respeitem o formato chanfrado. O autor demonstra o comportamento com vários exemplos e playgrounds interativos. Para criar interfaces com efeito retrô, como botões sonoros, o texto mostra truques para contornar limitações atuais do suporte nos navegadores: usar pseudo-elementos para aplicar cores diferentes nas bordas superiores e inferiores, usar outline-offset para adicionar bordas laterais sem sobreposição, e aninhar elementos para produzir efeitos de relevo ou reentrância. Também explica como usar a sintaxe border-radius: horizontal / vertical para criar chanfros angulares. A propriedade já tem suporte em navegadores Chromium e está disponível em versões beta de Firefox e Safari.",
+   "snippet": "An informative look at the corner-shape property, already supported in Chromium browsers (and in Firefox 162 Nightly and Safari 27.3 beta), which can unlock some novel UI treatments. An excellent explainer, as always from Josh, complete with demos and snippets.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "An informative look at the corner-shape property, already supported in Chromium browsers (and in Firefox 162 Nightly and Safari 27.3 beta), which can unlock some novel UI treatments. An excellent explainer, as always from Josh, complete with demos and snippets.",
+   "kind": "news",
+   "section": null,
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "ui"
+    ],
+    "content-type": [
+     "tutorial",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "css"
+    ],
+    "topic-technology": [
+     "css",
+     "web-development"
+    ]
+   }
+  },
+  {
+   "id": 22221,
+   "url": "https://ishadeed.com/article/web-personality",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "The Web is Losing Its Personality",
+   "titlePt": "A Web está perdendo sua personalidade",
+   "summaryPt": "O artigo critica a crescente uniformidade no design de sites, especialmente com o uso de IA para gerar interfaces prontas. O autor mostra que designs criados por IA costumam ser cópias de milhares de outros, sem identidade própria, e lista padrões comuns desse tipo de geração: textos com emojis de foguete, títulos com gradiente, manchas coloridas, animações de desfoque, excesso de negativas, sombras cortadas e menus mal posicionados. Ele compara esse cenário com a história do design web, desde as páginas simples dos anos 1990, passando pela era do Bootstrap e dos templates, até a chegada do Tailwind e, agora, da IA generativa. O autor defende que o design deve refletir a marca e os valores de quem o usa, não o modelo de linguagem que o produziu. Para recuperar a personalidade, ele sugere começar pelo conteúdo — com wireframes e textos escritos por você mesmo — e só depois pensar na parte criativa e de branding. Assim, em vez de aceitar o primeiro resultado da IA, o designer consegue criar algo único e humano, que realmente se destaque na web atual.",
+   "snippet": "A look at the history of how sites started to look the same and how AI is reinforcing some of that uniformity, but also how we can bring some lost personality back.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "A look at the history of how sites started to look the same and how AI is reinforcing some of that uniformity, but also how we can bring some lost personality back.",
+   "kind": "news",
+   "section": null,
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "ui",
+     "ux"
+    ],
+    "content-type": [
+     "opinion"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "llm-models",
+     "ai-general",
+     "frontend"
+    ],
+    "topic-technology": [
+     "generative-ai",
+     "llm-models",
+     "ai-adoption",
+     "ai-ethics"
+    ],
+    "trending-emerging": [
+     "generative-ui",
+     "ai-agents"
+    ]
+   }
+  },
+  {
+   "id": 22222,
+   "url": "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "The Beauty of CSS Mixins",
+   "titlePt": "A Beleza dos CSS Mixins",
+   "summaryPt": "O artigo celebra a chegada dos CSS Mixins, um novo recurso nativo do CSS que permite definir blocos reutilizáveis de declarações — e até regras aninhadas — e aplicá-los onde for necessário. Enquanto custom properties guardam um único valor e funções CSS só podem ser usadas como parte de um valor, um mixin pode devolver várias declarações de uma vez, como background, cor e border-radius. A sintaxe usa @mixin para definir e @apply para aplicar, com nomes começando em dois traços, e o autor mostra que o recurso já está sendo implementado no Chromium, podendo ser testado atrás de uma flag experimental. O texto explica recursos avançados: mixins podem receber parâmetros tipados com valores padrão, podem conter regras condicionais como @media e @container, e podem aceitar blocos de CSS do chamador via @contents — o que permite criar efeitos como breakpoints nomeados e estilos que só valem no modo escuro. Também é possível declarar variáveis privadas dentro do mixin. Por fim, o autor explora uma aplicação inspirada no CSS Zen Garden: usar mixins como pontos de personalização para temas de sites white-label, deixando clientes definirem a aparência sem expor o HTML interno, embora ressalte que o recurso ainda é experimental e tenha limitações.",
+   "snippet": "Patrick's team at Microsoft is implementing CSS mixins in Chromium, so he's well placed to show what @mixin and @apply bring: reusable blocks of declarations and nested rules, with (optionally) typed parameters. You can try them now behind an experimental features flag.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "Patrick's team at Microsoft is implementing CSS mixins in Chromium, so he's well placed to show what @mixin and @apply bring: reusable blocks of declarations and nested rules, with (optionally) typed parameters. You can try them now behind an experimental features flag.",
+   "kind": "news",
+   "section": null,
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "tutorial"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "css"
+    ],
+    "topic-technology": [
+     "css"
+    ]
+   }
+  },
+  {
+   "id": 22223,
+   "url": "https://www.htmhell.dev/adventcalendar",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "HTMHell Advent Calendar is back for 2026",
+   "titlePt": "O Calendário do Advento do HTMHell está de volta para 2026",
+   "summaryPt": "O HTMHell Advent Calendar está de volta para 2026. O projeto, lançado em 2022, reúne anualmente dezenas de autores de todo o mundo que publicam artigos sobre segurança, acessibilidade, UX e performance. Nesta edição, serão 24 novos posts, um por dia, até o Natal. O editor agradece a Marco Hengstenberg pela revisão de todos os textos e lembra que os calendários dos anos anteriores também podem ser consultados, incluindo o primeiro, que era não oficial e apenas listava artigos externos.",
+   "snippet": "Sharing a web development article a day as we approach Christmas.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "Sharing a web development article a day as we approach Christmas.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "security",
+     "accessibility",
+     "ux",
+     "performance"
+    ],
+    "content-type": [
+     "announcement",
+     "news"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "topic-technology": [
+     "html",
+     "accessibility",
+     "web-performance"
+    ]
+   }
+  },
+  {
+   "id": 22224,
+   "url": "https://github.com/WICG/persistent-iframes",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Persistent Widgets (<persistentwidget>) that survive same-origin page navigations",
+   "titlePt": "Persistent Widgets: elementos que sobrevivem à navegação entre páginas",
+   "summaryPt": "O artigo propõe um novo elemento HTML, o <persistentwidget>, que permite que componentes incorporados (como chats de IA, players de mídia contínua e conexões WebSocket) permaneçam ativos ao navegar entre páginas do mesmo domínio em aplicações multipágina (MPAs). Hoje, a navegação destrói o documento e seus iframes, forçando a recriação de estados e causando perda de dados em memória, interrupção de streams e atrasos perceptíveis. O mecanismo mantém o contexto de navegação do widget vivo, reanexando-o à nova página quando o elemento correspondente (mesmo id e src) é encontrado, sem recarregar ou reiniciar a execução. A comunicação entre a página e o widget é assíncrona via postMessage, já que não há acesso direto a objetos como contentWindow ou parent. O widget recebe o evento openerchange quando a página embutidora navega, permitindo ressincronização. Regras rígidas garantem segurança: a navegação precisa ser same-origin, com políticas de permissão, COEP/COOP, sandbox e CSP compatíveis, e o elemento deve ser anexado antes do primeiro render (com suporte a view transitions e BFCache). O design opta por um contexto de navegação isolado, em vez de modificar o <iframe>, para evitar referências pendentes e vazamentos de segurança.",
+   "snippet": "There's an interesting proposal for Persistent Widgets (<persistentwidget>) that survive same-origin page navigations and can keep media playing or chat running.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "There's an interesting proposal for Persistent Widgets (<persistentwidget>) that survive same-origin page navigations and can keep media playing or chat running.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "state-management",
+     "ux",
+     "architecture",
+     "performance"
+    ],
+    "content-type": [
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "html",
+     "javascript"
+    ],
+    "topic-technology": [
+     "custom-elements",
+     "mpa",
+     "state-management",
+     "web-components",
+     "spa",
+     "web-standards"
+    ]
+   }
+  },
+  {
+   "id": 22225,
+   "url": "https://olliewilliams.xyz/blog/style-in-body-now-valid",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "<style> in <body> is now 'technically valid' HTML",
+   "titlePt": "Uso de <style> dentro de <body> agora é 'tecnicamente válido' em HTML",
+   "summaryPt": "O validador de HTML foi atualizado e agora aceita o elemento <style> dentro de <body>, algo que os navegadores já suportavam há tempos, mas que não era considerado tecnicamente válido. A mudança, porém, vem com regras específicas: o <style> deve ser o primeiro filho de seu elemento pai e todas as regras CSS dentro dele precisam estar envolvidas em um bloco @scope. Fora dessas condições, o uso continua inválido.",
+   "snippet": "If it's the first child of its parent and rules are wrapped in @scope.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "If it's the first child of its parent and rules are wrapped in @scope.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "html",
+     "css"
+    ],
+    "topic-technology": [
+     "html",
+     "web-standards",
+     "css"
+    ]
+   }
+  },
+  {
+   "id": 22226,
+   "url": "https://zeldman.com/2026/11/30/happy-20th-blue-beanie-day",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Blue Beanie Day has been with us for 20 years",
+   "titlePt": "Blue Beanie Day completa 20 anos",
+   "summaryPt": "Blue Beanie Day é uma celebração internacional anual dos padrões web, criada em 2007 por Douglas Vos e popularizada por Jeffrey Zeldman, autor de Designing with Web Standards. A data é marcada por desenvolvedores que compartilham fotos usando toucas azuis, com o objetivo de conscientizar sobre recursos como progressive enhancement e markup semântico acessível, além de combater a 'apatia aos padrões web'. Os participantes usam a hashtag #BlueBeanieDay, trocam seus avatares para fotos com o gorro azul e divulgam conteúdos sobre a web aberta e acessibilidade. O nome da data vem da imagem de Zeldman na capa de seu livro, usando um gorro de lã azul. Com o tempo, o Blue Beanie Day também se tornou um dia de ação pela acessibilidade web, para a qual o uso correto dos padrões é requisito básico.",
+   "snippet": "Blue Beanie Day is the day to show your support for web standards and accessibility.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "Blue Beanie Day is the day to show your support for web standards and accessibility.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "accessibility",
+     "community"
+    ],
+    "content-type": [
+     "retrospective",
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "html",
+     "css"
+    ],
+    "topic-technology": [
+     "web-standards",
+     "accessibility",
+     "semantic-html"
+    ]
+   }
+  },
+  {
+   "id": 22227,
+   "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+   "titlePt": "CSS timeline-scope: um scroll, vários carrosséis",
+   "summaryPt": "O artigo explora a propriedade CSS `timeline-scope`, que permite compartilhar uma timeline de animação (como uma scroll timeline) entre elementos que não são descendentes diretos do elemento que define a timeline. Na prática, ao escopar uma timeline a um ancestral comum, qualquer elemento dentro desse escopo pode usar essa timeline para acionar animações, desde que haja um relacionamento de ancestralidade. Como exemplo prático, a autora mostra dois carrosséis: um principal com rolagem horizontal e um secundário sem rolagem. Através de `scroll-timeline` no carrossel principal, ela define uma timeline de rolagem que é associada ao carrossel secundário via `animation-timeline`. Com `timeline-scope` aplicado ao contêiner pai (ou ao `body`), a timeline fica acessível a ambos, permitindo que o scroll no carrossel principal acione uma animação de translação no secundário, sincronizando os dois visualmente. A autora também menciona o uso da função `sibling-count()` para calcular o deslocamento da animação, destacando que essa função ainda não é totalmente suportada (próxima do Baseline), e recomenda usar `timeline-scope` para efeitos decorativos, não para funcionalidades essenciais. O resultado é uma técnica 100% CSS, sem JavaScript, para criar interfaces com múltiplos carrosséis sincronizados.",
+   "snippet": "Preethi shares another informative look at a CSS property, this time timeline-scope and how it can be used to share a single scroll timeline across multiple carousels, so scrolling one drives an animation on the other, all with vanilla CSS.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "Preethi shares another informative look at a CSS property, this time timeline-scope and how it can be used to share a single scroll timeline across multiple carousels, so scrolling one drives an animation on the other, all with vanilla CSS.",
+   "kind": "news",
+   "section": "Articles, Opinions & Tutorials",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "tutorial"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "css"
+    ],
+    "topic-technology": [
+     "css",
+     "animations",
+     "web-development"
+    ]
+   }
+  },
+  {
+   "id": 22228,
+   "url": "https://shannadige.com/blog/performance-is-design",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Fast is a Design Decision",
+   "titlePt": "Rápido é uma Decisão de Design",
+   "summaryPt": "O artigo discute como a performance de sites e aplicações é frequentemente uma consequência de decisões de design, e não apenas de engenharia. Por meio de uma narrativa sobre três designers em uma empresa burocrática, o autor ilustra como a busca por perfeição visual e detalhes técnicos pode prejudicar a experiência do usuário, que sofre com carregamentos lentos. O autor então argumenta que, com o advento de agentes de IA e construtores de sites automáticos, muitas pessoas geram páginas sem considerar o impacto no desempenho, resultando em sites pesados e lentos, especialmente em dispositivos móveis e conexões lentas. O texto apresenta seis perguntas essenciais para quem está construindo com agentes: de onde vem o HTML, onde é servido, o que está em cache, qual é o maior elemento da primeira tela, quanto JavaScript é enviado e como a página se comporta em um telefone lento. O autor compartilha exemplos concretos de otimizações feitas em seu próprio site, como evitar lazy-loading em imagens críticas, reduzir o peso total e melhorar o tempo de resposta. Ele também fornece uma tabela com orçamentos de performance (como LCP, INP, CLS) e compara com os valores reais medidos, mostrando que a maioria está dentro das metas. Conclui que decisões de design, como usar vídeos em autoplay, fontes personalizadas ou carrosséis, têm custos de performance que devem ser considerados. Recomenda estabelecer um orçamento de desempenho e mantê-lo visível para o agente ou para a equipe, garantindo que a velocidade seja uma prioridade desde o início do projeto.",
+   "snippet": "Building a site might be easy with agents but performance costs aren't always taken into account, and many of those costs are design choices. Shan poses six questions to ask agents, illustrated with real fixes from their own site.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "Building a site might be easy with agents but performance costs aren't always taken into account, and many of those costs are design choices. Shan poses six questions to ask agents, illustrated with real fixes from their own site.",
+   "kind": "news",
+   "section": "Articles, Opinions & Tutorials",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "ux"
+    ],
+    "content-type": [
+     "opinion"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "topic-technology": [
+     "web-performance",
+     "performance-optimization",
+     "lazy-loading",
+     "image-optimization",
+     "generative-ai"
+    ],
+    "trending-emerging": [
+     "vibe-coding"
+    ]
+   }
+  },
+  {
+   "id": 22229,
+   "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Using light-dark() Without Getting Caught Out",
+   "titlePt": "Usando light-dark() sem ser pego de surpresa",
+   "summaryPt": "O artigo discute o uso da função CSS light-dark() para alternar cores entre modos claro e escuro, destacando a importância de definir fallbacks para navegadores que ainda não suportam o recurso. Sem essas alternativas, o navegador aplica cores padrão que podem não ser as desejadas, então é essencial testar bem e incluir declarações clássicas de fallback, como color: black; antes de color: light-dark(black, white). O autor também compartilha sua experiência de adotar light-dark() em vez de prefers-color-scheme, achando mais prático, e mostra como abstraiu variáveis CSS para evitar repetição. Ele criou tokens como --light-dark e --dark-light para representar as duas direções de contraste, simplificando o código, embora admita que a semântica nem sempre fica perfeita. Por fim, compara o tamanho dos arquivos entre usar light-dark() e media queries, notando uma leve economia de bytes, o que ajuda a justificar a preferência pela melhor experiência de desenvolvimento.",
+   "snippet": "Before leaning on light-dark(), a reminder to add fallback declarations for your chosen colors, otherwise browsers that don't support it may use their own defaults.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "Before leaning on light-dark(), a reminder to add fallback declarations for your chosen colors, otherwise browsers that don't support it may use their own defaults.",
+   "kind": "news",
+   "section": "Articles, Opinions & Tutorials",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "dx",
+     "ui"
+    ],
+    "content-type": [
+     "tips-and-tricks"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "css"
+    ],
+    "topic-technology": [
+     "dark-mode",
+     "theming",
+     "css-variables",
+     "css",
+     "web-development"
+    ]
+   }
+  },
+  {
+   "id": 22230,
+   "url": "https://michidk.github.io/sidebyside",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Side by Side: Compare Pages in Multiple Browsers at Once",
+   "titlePt": "Lado a Lado: Compare Páginas em Vários Navegadores ao Mesmo Tempo",
+   "summaryPt": "Esta ferramenta permite visualizar a mesma página da web em diferentes navegadores simultaneamente. Ao inserir uma URL e clicar em 'Abrir', o serviço carrega a página em cada navegador rodando em máquinas Linux virtuais baseadas em WebAssembly. Por padrão, são utilizados Firefox, Chromium e Epiphany (WebKit), mas, como o projeto é open source, é possível configurar outros navegadores ou até mesmo executar uma instância própria, sem depender de servidores de retransmissão externos. Apesar de ser experimental e demorar um pouco para iniciar, a ideia é bastante útil para testes de compatibilidade e comparação visual.",
+   "snippet": "A page that uses WebAssembly-powered Linux VMs each with a different browser (Firefox, Chromium, and Epiphany/WebKit by default) so you can see the same page in multiple browsers at once. Experimental and it takes a while to get going, but a really neat idea. One problem with hosted browser environments like the above is the need to use relay servers, but it is open source so you can spin up your",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "A page that uses WebAssembly-powered Linux VMs each with a different browser (Firefox, Chromium, and Epiphany/WebKit by default) so you can see the same page in multiple browsers at once. Experimental and it takes a while to get going, but a really neat idea. One problem with hosted browser environments like the above is the need to use relay servers, but it is open source so you can spin up your own instance and relay.",
+   "kind": "tool",
+   "section": "Tools, Code & Resources",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "testing"
+    ],
+    "content-type": [
+     "tool-release"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "topic-technology": [
+     "browser-compatibility"
+    ]
+   }
+  },
+  {
+   "id": 22231,
+   "url": "https://blog.master.dev/is-declaring-types-for-css-custom-properties-with-property-a-best-practice",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Is Declaring Types for CSS Custom Properties with @property a Best Practice?",
+   "titlePt": "Declarar tipos para propriedades customizadas CSS com @property é uma boa prática?",
+   "summaryPt": "O artigo discute se devemos declarar tipos para toda propriedade customizada CSS usando a regra @property. A conclusão é que não, não é preciso fazer isso dogmaticamente, mas devemos usar @property com mais frequência do que costumamos. O texto explica quando a declaração é realmente necessária — principalmente para animar ou fazer transição da própria propriedade customizada — e mostra que, em muitos casos, o navegador só consegue interpolar valores como ângulos, comprimentos ou cores quando o tipo está registrado.",
+   "snippet": "Chris weighs up whether reaching for the @property at-rule to define every custom property is the right approach, landing on probably not, but more often than you think.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "Chris weighs up whether reaching for the @property at-rule to define every custom property is the right approach, landing on probably not, but more often than you think.",
+   "kind": "news",
+   "section": "Articles, Opinions & Tutorials",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "type-safety",
+     "validation",
+     "dev-experience"
+    ],
+    "content-type": [
+     "opinion",
+     "analysis"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "css"
+    ],
+    "topic-technology": [
+     "css-variables",
+     "css",
+     "animations",
+     "web-standards"
+    ]
+   }
+  },
+  {
+   "id": 22232,
+   "url": "https://www.kirupa.com/html5/css_units.htm",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "CSS Units Explained: px, em, rem, %, vw, and clamp()",
+   "titlePt": "Unidades CSS explicadas: px, em, rem, %, vw e clamp()",
+   "summaryPt": "O artigo explica os principais tipos de unidades CSS e como escolhê-las. Pixels são unidades fixas, mas ignoram as configurações de tamanho de fonte do navegador. Em é relativo ao tamanho da fonte do elemento pai e pode acumular em listas aninhadas; rem é relativo à fonte raiz e é recomendado para textos, pois respeita as preferências do usuário. Percentuais dependem da propriedade e do elemento pai: width, height, font-size, padding e margin têm regras específicas. Unidades de viewport (vw, vh, svh, lvh, dvh) são baseadas na área visível da janela, com variações para lidar com barras de ferramentas em celulares. Por fim, as funções min(), max() e clamp() permitem combinar unidades para criar tamanhos flexíveis, como títulos que crescem com a tela, mas respeitam limites mínimos e máximos. A recomendação prática é usar rem para tamanhos de texto e unidades relativas para layouts adaptáveis.",
+   "snippet": "A superb explainer, with handy visuals and demos.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "A superb explainer, with handy visuals and demos.",
+   "kind": "news",
+   "section": "Articles, Opinions & Tutorials",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "tutorial",
+     "explainer"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "css"
+    ],
+    "topic-technology": [
+     "css",
+     "responsive-design",
+     "accessibility"
+    ]
+   }
+  },
+  {
+   "id": 22233,
+   "url": "https://www.htmhell.dev/adventcalendar/2026/1",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "HTML Esoterica: en-GB vs en_GB",
+   "titlePt": "Esoterismo HTML: en-GB vs en_GB",
+   "summaryPt": "O artigo explora uma peculiaridade histórica do HTML: por que o atributo `lang` usa hífen (ex.: `en-GB`) enquanto o Open Graph usa sublinhado em `og:locale` (ex.: `en_GB`). O autor explica que `lang` segue a especificação BCP 47, que permite apenas hífens, enquanto `og:locale` segue o padrão POSIX/ISO para identificadores de locale, que incluem não só o idioma, mas também território e convenções culturais, como formato de datas e números. O texto também destaca que a diferença reflete a distinção entre idioma e localidade: um locale carrega mais informações do que apenas a língua. O autor critica a falta de manutenção do Open Graph Protocol e sugere que, idealmente, `og:locale` deveria ser depreciado em favor do uso do atributo `lang` em elementos específicos, já que a maioria dos tipos de dados do OGP não se beneficia de um locale completo. A discussão termina com uma reflexão sobre a utilidade real desse campo, especialmente para números e moedas, e o contraste entre padrões vivos e recomendações de empresas como o Facebook.",
+   "snippet": "Ok, hands up, I'd never noticed this subtle difference before.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "Ok, hands up, I'd never noticed this subtle difference before.",
+   "kind": "news",
+   "section": "Articles, Opinions & Tutorials",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "internationalization",
+     "localization"
+    ],
+    "content-type": [
+     "deep-dive",
+     "explainer"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "html"
+    ],
+    "topic-technology": [
+     "html",
+     "web-standards",
+     "internationalization"
+    ]
+   }
+  },
+  {
+   "id": 22234,
+   "url": "https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Building a Personal Cross-Browser Testing Checklist from Hard-Won Mistakes",
+   "titlePt": "Construindo um checklist pessoal de testes entre navegadores com base em erros reais",
+   "summaryPt": "O artigo mostra como criar um checklist de testes cross-browser que realmente encontra bugs antes de atingir os usuários. Em vez de itens genéricos como \"validar HTML\" ou \"revisar responsividade\", a lista deve conter condições observáveis e específicas, como \"o botão de checkout permanece visível no iPhone com a barra do Safari expandida\". O autor defende que os melhores itens vêm de falhas reais que já aconteceram em produção, tornando o checklist mais eficaz do que qualquer modelo pronto. A partir de testes executados em Chrome, Edge, Firefox, Safari e dispositivos móveis reais, o artigo revela diferenças concretas entre navegadores: a função new Date(\"10-03-2024\") retorna 3 de outubro no Chrome e Firefox, mas é inválida no Safari; 100vh não corresponde à altura visível no celular quando a barra de ferramentas está expandida, escondendo botões fixos; 100vw causa rolagem horizontal no Windows devido à largura da barra de rolagem; o modo de dispositivo do Chrome não substitui testes em iPhones reais; e a detecção de navegador por user-agent não é confiável, pois esses valores estão congelados. O texto também aborda cookies de terceiros bloqueados no Safari e Firefox, APIs que não existem em alguns navegadores (como requestIdleCallback e scheduler no Safari) e métricas de performance como CLS e INP que não estão disponíveis em todas as engines. Ao final, apresenta uma tabela-resumo com áreas, condições de teste, onde as falhas ocorrem e como automatizar cada verificação, reforçando a ideia de que cada bug cross-browser que chega à produção deve virar um novo item permanente no checklist. A automação deve ser feita em navegadores reais, com CI executando em múltiplas engines e dispositivos físicos para cobrir as diferenças que o desktop não revela.",
+   "snippet": "Testing, AI, Tools A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release. Pass the string \"10-03-2024\" to new Date(), and the answer is browser-dependent. Chrome, Edge, and Firefox all return 3rd October 2024 with no warning. Safari returns Invalid Date. A user in Berlin who entered the 10th o",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": null,
+   "kind": "news",
+   "section": "Articles, Opinions & Tutorials",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "testing",
+     "reliability"
+    ],
+    "content-type": [
+     "guide",
+     "best-practices"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "javascript",
+     "html"
+    ],
+    "topic-technology": [
+     "browser-compatibility",
+     "automation",
+     "web-development"
+    ]
+   }
+  },
+  {
+   "id": 22235,
+   "url": "https://www.htmhell.dev/adventcalendar/2026/2",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Accessible Fallback HTML for Canvas Elements",
+   "titlePt": "HTML de Fallback Acessível para Elementos Canvas",
+   "summaryPt": "O artigo aborda como tornar acessíveis elementos HTML Canvas, que normalmente são invisíveis para leitores de tela e navegação por teclado. A autora, Rhiana Heppenstall, descreve a experiência da equipe ao adaptar atividades educacionais do programa Reading Eggs — originalmente em Flash e depois migradas para Canvas — para que alunos com deficiência visual ou que usam apenas teclado pudessem interagir com o conteúdo. A solução encontrada foi usar o HTML de fallback que o elemento Canvas já suporta: inserir marcações semânticas, como headings, botões e listas, dentro do próprio canvas, e conectá-las aos elementos visuais por meio de JavaScript. Dessa forma, leitores de tela conseguem ler instruções, botões ganham foco visível e os alunos podem responder atividades sem depender do mouse. O texto detalha decisões práticas de implementação, como o uso de para contexto, cabeçalho com barra superior acessível, botões para replay de instruções, contadores de vidas com aria-live e listas de letras marcadas como botões. Também são discutidos desafios como a ordem de foco em grades, a escolha entre usar <form> ou botões simples, e o equilíbrio entre informações úteis e excesso de texto para leitores de tela. A autora conclui que, embora a abordagem não siga estritamente todas as recomendações do WCAG, ela atende ao espírito das diretrizes ao priorizar a experiência do usuário. O próximo passo é realizar testes com usuários reais, especialmente crianças que utilizam leitores de tela nativos, para refinar a solução e garantir uma educação mais inclusiva.",
+   "snippet": "by Rhiana Heppenstall published on Dec 02, 2026 Canvas, the Good, the Bad and the Inaccessible If you’re a parent (or primary school teacher) you’re probably familiar with Readingeggs. A colourful, engaging, learning to read program with ants that sing and dance. Activities range from tapping the correct letter, matching words with their pictures, reading books and answering quiz questions. Back",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": null,
+   "kind": "news",
+   "section": "Articles, Opinions & Tutorials",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "accessibility"
+    ],
+    "content-type": [
+     "tutorial"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "html",
+     "javascript"
+    ],
+    "topic-technology": [
+     "accessibility",
+     "html",
+     "screen-readers",
+     "keyboard-navigation",
+     "web-standards"
+    ]
+   }
+  },
+  {
+   "id": 22236,
+   "url": "https://amicons.design",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Amicons: 300 Hand-Crafted Friendly Icons in 1,200 Variants",
+   "titlePt": "Amicons: 300 ícones artesanais e amigáveis em 1.200 variações",
+   "summaryPt": "O Amicons é um pacote de ícones artesanais com visual amigável, criado para dar um toque humano a interfaces profissionais. A versão gratuita inclui 300 ícones em 1.200 variações, enquanto a versão Pro amplia o conjunto para 760 ícones e 3.040 variações, todas desenhadas em grade de 24px, com traço de 2px e fornecidas em Figma e SVG otimizado. O pacote oferece dois estilos principais: The Heavyweight, com traços mais grossos e marcantes, ideal para estados ativos e interfaces escuras; e The Professional, mais nítido e preciso, perfeito para dashboards e interfaces densas em dados. A licença Pro inclui atualizações vitalícias gratuitas, uso comercial ilimitado e acesso imediato ao download por e-mail ou pela plataforma Creem. Por ser um produto digital, não há reembolso, mas a versão gratuita permite testar o conjunto antes de comprar. Avaliações de usuários destacam a organização, a qualidade do acabamento e a adequação a interfaces B2B e protótipos. A equipe também aceita pedidos de novos ícones para o roteiro de desenvolvimento.",
+   "snippet": "A fun icon set here. Note: There's a pro version that includes another 400+ icons and almost three times as many variations.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "A fun icon set here. Note: There's a pro version that includes another 400+ icons and almost three times as many variations.",
+   "kind": "tool",
+   "section": "Tools, Code & Resources",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "ui",
+     "design-systems",
+     "ux",
+     "dev-experience"
+    ],
+    "content-type": [
+     "product-launch"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "topic-technology": [
+     "design-systems",
+     "component-libraries",
+     "image-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22237,
+   "url": "https://github.com/petekp/tw-fade",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "tw-fade: Elegant, CSS-Driven Scroll-Edge Fade Masking for Tailwind",
+   "titlePt": "tw-fade: máscara de fade nas bordas de rolagem para Tailwind",
+   "summaryPt": "tw-fade é uma biblioteca para Tailwind CSS v4 que cria efeitos de fade (desvanecimento) e desfoque nas bordas de contêineres de rolagem. Ela funciona de forma puramente visual, sem alterar o layout nem a ordem de foco, e oferece classes utilitárias para aplicar fade de opacidade, blur ou ambos, em todas as bordas ou em bordas específicas (topo, base, início/fim horizontal, com suporte a RTL). A instalação pode ser feita via importação do caminho-fonte do Tailwind (gerando variantes responsivas e valores arbitrários) ou via CSS pré-compilado, adequado para HTML simples, CDN ou bundlers. Além do fade de opacidade, que usa uma única classe no elemento rolável, há suporte a desfoque com um wrapper dedicado, preparado por meio de plugin Vite ou geração de HTML/blur por instância (renderFadeBlur). O efeito é acionado automaticamente conforme o usuário rola o conteúdo, com controle sobre o tamanho da faixa de fade, a distância de ativação e zonas de segurança. A biblioteca também inclui opções para ocultar barras de rolagem e funciona em navegadores modernos, com fallback estático quando animações de rolagem não estão disponíveis. O projeto é distribuído como pacote npm e exige Node.js 20.19 ou superior.",
+   "snippet": "For the purpose of fading (i.e. dissolving, tapering, ghosting, etc.) the edges of a scroll container. Try the demo page here which also has a little playground to fiddle with the values.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "For the purpose of fading (i.e. dissolving, tapering, ghosting, etc.) the edges of a scroll container. Try the demo page here which also has a little playground to fiddle with the values.",
+   "kind": "tool",
+   "section": "Tools, Code & Resources",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "ui",
+     "ux"
+    ],
+    "content-type": [
+     "tooling",
+     "show-and-tell"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "css"
+    ],
+    "framework-library-tool": [
+     "tailwind",
+     "vite"
+    ],
+    "topic-technology": [
+     "css",
+     "utility-first-css"
+    ]
+   }
+  },
+  {
+   "id": 22238,
+   "url": "https://astro-reveal.nicopicotto.dev",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "astro-reveal: Scroll Reveal Animations for Astro",
+   "titlePt": "astro-reveal: Animações de Revelação ao Rolar para Astro",
+   "summaryPt": "O astro-reveal é uma biblioteca de animações de revelação ao rolar para projetos Astro, com foco em desempenho e acessibilidade. No modo padrão ('purist'), ele usa exclusivamente animações nativas de scroll-driven (animation-timeline) em CSS, eliminando qualquer JavaScript em tempo de execução, bundle ou hidratação. Já o modo 'observer' oferece suporte a navegadores mais antigos, com um pequeno pacote JS opcional. A instalação é simples via npm e a configuração é feita no arquivo astro.config.ts, podendo ser usada tanto como componente <Reveal> quanto através do atributo data-reveal em HTML puro, funcionando com qualquer framework ou sem ele. São oferecidas sete animações básicas (up, down, left, right, fade, scale e blur), com a possibilidade de aplicar efeitos de stagger (atraso em cascata) via prop index. A biblioteca respeita a preferência prefers-reduced-motion em nível de CSS, garantindo acessibilidade. Toda a personalização é feita por meio de variáveis CSS, como --reveal-distance, --reveal-scale, --reveal-blur, --reveal-duration, --reveal-easing e --reveal-stagger, com presets para valores comuns (distancePreset, easing, speed) e herança temática a partir de elementos ancestrais. O projeto também inclui um prompt de IA pronto para uso com assistentes como Cursor, Claude e ChatGPT, cobrindo toda a API e boas práticas.",
+   "snippet": "This solution features no bundle by default, just CSS, or you can choose \"Observer\" mode which ships a tiny JS bundle. You can try out a few examples on the page, but the playground has a more comprehensive look at the features. Source code.",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": "This solution features no bundle by default, just CSS, or you can choose \"Observer\" mode which ships a tiny JS bundle. You can try out a few examples on the page, but the playground has a more comprehensive look at the features. Source code.",
+   "kind": "tool",
+   "section": "Tools, Code & Resources",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "accessibility",
+     "ux"
+    ],
+    "content-type": [
+     "library-release",
+     "getting-started"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "css"
+    ],
+    "framework-library-tool": [
+     "astro"
+    ],
+    "topic-technology": [
+     "animations",
+     "css",
+     "accessibility",
+     "web-performance",
+     "islands-architecture"
+    ]
+   }
+  },
+  {
+   "id": 22239,
+   "url": "https://equinox.netigen.com",
+   "sourceId": 3,
+   "sourceName": "Frontend Focus",
+   "title": "Equinox: A Simple Page to Test Light & Dark Modes Side-by-Side",
+   "titlePt": "Equinox: Uma página simples para testar modos claro e escuro lado a lado",
+   "summaryPt": "O artigo apresenta a Equinox, uma página simples criada para testar modos claro e escuro lado a lado. A ideia é permitir uma comparação visual direta entre as duas aparências. No entanto, o conteúdo também lista situações em que a página pode não funcionar corretamente, como em sites que bloqueiam incorporação via iframe, exigem login, cookies ou CAPTCHAs, usam service workers, WebSockets ou políticas rígidas de script, além de recursos como fontes, imagens ou mídias que rejeitam carregamento via proxy. Também há menção a scripts que impedem ou reescrevem a navegação via proxy. Essas limitações indicam que a ferramenta é útil em contextos controlados, mas pode falhar em páginas mais restritivas.",
+   "snippet": "Sites that block iframe embedding Login sessions, cookies, CAPTCHAs, or payment flows Service workers, WebSockets, or strict script policies Fonts, images, media, or assets that reject proxy loading Scripts that prevent or rewrite proxied navigation",
+   "issueUrl": "https://frontendfoc.us/issues/769",
+   "blurb": null,
+   "kind": "tool",
+   "section": "Tools, Code & Resources",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "testing",
+     "ui",
+     "accessibility",
+     "ux"
+    ],
+    "content-type": [
+     "demo",
+     "tooling"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "topic-technology": [
+     "dark-mode",
+     "theming"
+    ]
+   }
+  },
+  {
+   "id": 22240,
+   "url": "https://progrium.xyz/articles/2026/single-binary-postgres",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "minipg: Real Postgres in a Single Executable",
+   "titlePt": "minipg: Postgres real em um único executável",
+   "summaryPt": "O artigo apresenta o miniPG, uma ferramenta que traz a experiência do SQLite para o Postgres. Em vez de exigir um servidor separado ou Docker, o miniPG é um único executável que você aponta para um diretório — esse diretório vira o banco de dados e você já pode rodar consultas SQL diretamente. Ele também pode servir como um servidor Postgres real para outros programas, inclusive definindo variáveis de ambiente para ferramentas que esperam um banco de dados, sem deixar processos em segundo plano ao finalizar. O autor explica o processo de desenvolvimento até chegar ao miniPG. A primeira tentativa usou o PGlite (Postgres compilado para WebAssembly), mas ele suporta apenas uma conexão por vez, o que causava deadlocks em aplicações reais. Em seguida, tentou rodar Postgres em uma VM dentro de uma webview, mas a inicialização levava cerca de 7 segundos. Por fim, com a tecnologia Hyper9, conseguiu executar Postgres quase em velocidade nativa, com inicialização em 800ms, resultando no miniPG. O miniPG não substitui Postgres em produção, mas é ideal para uso local, desenvolvimento, testes, aprendizado e aplicações que precisam de recursos como JSONB, pgvector etc., sem a complexidade de gerenciar um servidor. É um projeto experimental e o autor convida a comunidade a testá-lo e relatar problemas.",
+   "snippet": "What if Postgres worked a bit like SQLite for local, single-user use cases? minipg is a single executable that runs Postgres 18 on demand against a folder (containing the data, config, etc.) with no Docker needed. Here Jeff explains how he got it working. (GitHub repo) Like much these days, it's experimental, but you can try it in your browser here, with the demo running Postgres in a VM on the pa",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "What if Postgres worked a bit like SQLite for local, single-user use cases? minipg is a single executable that runs Postgres 18 on demand against a folder (containing the data, config, etc.) with no Docker needed. Here Jeff explains how he got it working. (GitHub repo) Like much these days, it's experimental, but you can try it in your browser here, with the demo running Postgres in a VM on the page.",
+   "kind": "news",
+   "section": null,
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "dev-experience",
+     "architecture"
+    ],
+    "content-type": [
+     "tool-release"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "framework-library-tool": [
+     "postgresql",
+     "sqlite",
+     "docker"
+    ],
+    "topic-technology": [
+     "relational-databases",
+     "sql",
+     "self-hosting"
+    ]
+   }
+  },
+  {
+   "id": 22241,
+   "url": "https://tapoueh.org/blog/2026/12/what-changes-for-sql-in-postgresql-19",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "What Changes for SQL in Postgres 19",
+   "titlePt": "O que muda no SQL no PostgreSQL 19",
+   "summaryPt": "O PostgreSQL 19.0 foi lançado em 19 de novembro, e o artigo analisa, a partir da atualização do livro The Art of PostgreSQL, as principais diferenças que a nova versão traz para consultas SQL já existentes. Recursos anunciados na fase beta ficaram de fora da versão final, como GROUP BY ALL, ALTER TABLE ... MERGE/SPLIT PARTITION(S), SQL/PGQ property graphs, UPDATE/DELETE ... FOR PORTION OF, entre outros; scripts escritos contra a beta podem falhar na 19.0. Por outro lado, a versão inclui cerca de 20 novidades e várias mudanças no comportamento do planejador de consultas. Entre as mudanças de maior impacto: o planejador agora usa constraints NOT NULL para transformar consultas NOT IN e outer joins usados como anti join em hash anti joins, e também realiza agregação antecipada ('eager aggregation'), reduzindo linhas antes do join quando isso não altera o resultado. A nova função nativa random(timestamptz, timestamptz) passa a ter precedência sobre funções homônimas definidas pelo usuário, o que pode 'sombrear' helpers de dados de teste. Também há impactos em full-text search e pg_trgm: mudanças na classificação de caracteres e nos stemmers do Snowball exigem reindexação e recomputação de tsvectors após o upgrade, e o JIT agora vem desativado por padrão. A recomendação é verificar cada recurso nas notas de versão antes de confiar nele.",
+   "snippet": "Before updating his book, The Art of PostgreSQL, Dimitri ran the queries from it on 18.6 and 19.0 to see if anything had changed. More came up than I'd have expected, covering areas like constraints, text search, plans, and the effects of JIT now being off by default.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "Before updating his book, The Art of PostgreSQL, Dimitri ran the queries from it on 18.6 and 19.0 to see if anything had changed. More came up than I'd have expected, covering areas like constraints, text search, plans, and the effects of JIT now being off by default.",
+   "kind": "news",
+   "section": null,
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "optimization",
+     "performance"
+    ],
+    "content-type": [
+     "deep-dive",
+     "analysis"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "sql",
+     "relational-databases",
+     "query-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22242,
+   "url": "https://git.postgresql.org/gitweb?p=postgresql.git;a=commit;h=6a0a66b3e7ac394c499708b790effea9a564ef0d",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Logical replication subscriptions can now record resolved conflicts in a table",
+   "titlePt": "PostgreSQL 20: conflitos de replicação lógica agora podem ser registrados em uma tabela",
+   "summaryPt": "O PostgreSQL 20 traz um novo recurso para replicação lógica: subscrições podem registrar conflitos resolvidos em uma tabela consultável, em vez de depender apenas dos logs do servidor. A tabela de log de conflitos armazena informações sobre a transação remota (xid, LSN final, timestamp de commit), a chave de identidade da réplica da linha conflitante e metadados das tuplas locais envolvidas. Apenas conflitos resolvidos em nível LOG são registrados; conflitos que geram ERROR, como violações de constraint única, interrompem a replicação e só aparecem no log do servidor. A tabela de conflitos é excluída da decodificação lógica para evitar loops ou interferências. Para evitar problemas com tuplas muito grandes, a coluna 'remote_tuple' foi removida, e 'local_conflicts' armazena apenas metadados da transação. Quando a tabela usa REPLICA IDENTITY FULL, 'replica_identity_full' é marcado como true e 'replica_identity' fica NULL. Em outros casos, 'replica_identity' guarda um JSON com os valores da chave; valores que excedem 64kB são omitidos com um marcador de tamanho para não gerar respostas erradas em joins. A coluna 'local_conflicts' é um array de JSON, permitindo registrar futuramente conflitos com várias tuplas locais. O recurso também impõe restrições: com two_phase habilitado, DROP SUBSCRIPTION e ALTER SUBSCRIPTION são recusados enquanto houver transações preparadas, para evitar travamentos. A preservação da tabela de conflitos no pg_upgrade será tratada em um patch separado.",
+   "snippet": "A feature has landed for Postgres 20! Logical replication subscriptions can now record resolved conflicts in a table you can query, rather than having to dig through logs. It follows a lengthy design discussion on pgsql-hackers.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "A feature has landed for Postgres 20! Logical replication subscriptions can now record resolved conflicts in a table you can query, rather than having to dig through logs. It follows a lengthy design discussion on pgsql-hackers.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "data-engineering",
+     "observability"
+    ],
+    "content-type": [
+     "release-announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "relational-databases",
+     "databases",
+     "sql"
+    ]
+   }
+  },
+  {
+   "id": 22243,
+   "url": "https://indico.cern.ch/event/1720940",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "CERN PGDay 2027",
+   "titlePt": "CERN PGDay 2027",
+   "summaryPt": "O CERN PGDay 2027 é o encontro anual da comunidade PostgreSQL na região da Suíça ocidental e das áreas vizinhas da fronteira francesa, co-organizado pelo CERN e pelo SwissPUG. O evento acontece em Genebra, em 12 de fevereiro de 2027, a partir das 09h15, com uma trilha única de sete palestras em inglês, seguidas de um evento social para networking no campus do CERN. As inscrições estarão abertas de 15 de outubro de 2026 até 8 de fevereiro de 2027, com desconto para membros do SwissPUG e funcionários ou ex-funcionários do CERN. A chamada de trabalhos (Call for Papers) fica disponível até 8 de novembro de 2026. O evento também adota um esquema de privacidade com crachás vermelhos para quem não deseja ter fotos divulgadas e estabelece um código de conduta alinhado ao projeto PostgreSQL.",
+   "snippet": "Takes place on February 12, 2027 in Geneva, Switzerland. The schedule is here and registration is open till February 8.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "Takes place on February 12, 2027 in Geneva, Switzerland. The schedule is here and registration is open till February 8.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "announcement",
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "topic-technology": [
+     "relational-databases",
+     "sql",
+     "databases"
+    ]
+   }
+  },
+  {
+   "id": 22244,
+   "url": "https://2027.pgday.paris",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "pgDay Paris 2027",
+   "titlePt": "pgDay Paris 2027",
+   "summaryPt": "O PostgreSQL Europe anunciou o pgDay Paris 2027, que acontecerá em 18 de março no Paris Marriott Opera Ambassador. O evento é descrito como um 'encontro PostgreSQL' e abordará diversos aspectos do PostgreSQL. A chamada de propostas (CFP) está aberta até 10 de janeiro.",
+   "snippet": "Billed as a 'PostgreSQL rendezvous', takes place on March 18, 2027 in Paris. Its CFP is open until January 10.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "Billed as a 'PostgreSQL rendezvous', takes place on March 18, 2027 in Paris. Its CFP is open until January 10.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "open-source",
+     "community"
+    ],
+    "content-type": [
+     "announcement",
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "relational-databases",
+     "sql",
+     "databases"
+    ]
+   }
+  },
+  {
+   "id": 22245,
+   "url": "https://incident.io/blog/the-side-quest-that-freed-10-of-our-database",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Taking a Query from 34% of Database CPU Time to 0.3%",
+   "titlePt": "Reduzindo uma query de 34% para 0,3% do CPU do banco",
+   "summaryPt": "O artigo conta como a equipe de confiabilidade da incident.io reduziu o consumo de CPU de uma única query no PostgreSQL de 34% para apenas 0,3% do tempo total de CPU do banco. A query em questão respondia \"quem está de plantão agora\" e, devido a um índice ineficiente, lia todo o histórico de cada camada da rotação antes de encontrar o registro mais recente, causando alto uso de buffers e latência. A causa raiz foi identificada com o auxílio de query insights e estatísticas do pg_stat_statements. O índice existente era uma restrição GiST criada para evitar sobreposição de horários, mas não incluía organisation_id nem start_at, o que forçava o planner do Postgres a percorrer todos os registros passados. A solução envolveu duas mudanças: criar um novo índice btree com as colunas corretas e reescrever a query usando comparação de linha inteira, em vez de condições separadas, para enganar o planejador e fazê-lo escolher o novo índice. O resultado foi uma melhoria drástica no desempenho, sem alterar o resultado da query.",
+   "snippet": "A 'who's on call now?' query was using a lot of database time due to a poor choice of index making Postgres look through every previous entry to find the latest one. Bertie fixed it with a new index, plus a row comparison rewrite to get Postgres to use it.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "A 'who's on call now?' query was using a lot of database time due to a poor choice of index making Postgres look through every previous entry to find the latest one. Bertie fixed it with a new index, plus a row comparison rewrite to get Postgres to use it.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "profiling",
+     "reliability"
+    ],
+    "content-type": [
+     "case-study",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "query-optimization",
+     "sql",
+     "relational-databases",
+     "performance-optimization",
+     "databases"
+    ]
+   }
+  },
+  {
+   "id": 22246,
+   "url": "https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-1",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Stop Fighting Synchronous Replication",
+   "titlePt": "Pare de Lutar com a Replicação Síncrona",
+   "summaryPt": "O artigo apresenta o novo comando WAIT FOR LSN do PostgreSQL 19, que permite que aplicações aguardem, com timeout, até que um LSN (número de sequência do log) específico seja alcançado em um standby. Isso resolve problemas da replicação síncrona tradicional, como commits travando indefinidamente quando o standby falha, e dá à aplicação o controle sobre quando e onde esperar pela durabilidade ou visibilidade dos dados. O autor explica como combinar WAIT FOR LSN com synchronous_commit = off para obter uma garantia de durabilidade semelhante à replicação síncrona, mas apenas para transações que realmente precisam dela. Também destaca a importância de definir corretamente wal_writer_flush_after e wal_writer_delay para evitar atrasos, e alerta para bugs no PostgreSQL 19.0, recomendando usar a versão 19.1 em produção. A série continua com um passo a passo para DBAs e testes de desempenho em partes seguintes.",
+   "snippet": "Jobin tackles the troubles with synchronous replication, focusing on Postgres 19's WAIT FOR LSN, a command that lets apps wait with a timeout for a specific commit to reach a standby. Part 2 then gives a walkthrough of steps DBAs can follow.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "Jobin tackles the troubles with synchronous replication, focusing on Postgres 19's WAIT FOR LSN, a command that lets apps wait with a timeout for a specific commit to reach a standby. Part 2 then gives a walkthrough of steps DBAs can follow.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "reliability",
+     "availability",
+     "performance",
+     "architecture"
+    ],
+    "content-type": [
+     "explainer",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "replication",
+     "relational-databases",
+     "high-availability",
+     "fault-tolerance"
+    ]
+   }
+  },
+  {
+   "id": 22247,
+   "url": "https://techcommunity.microsoft.com/blog/adforpostgresql/a-basic-overview-of-query-planning-and-execution-in-postgresql/4578041",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "A Basic Overview of Query Planning and Execution in Postgres",
+   "titlePt": "Visão Geral do Planejamento e Execução de Consultas no Postgres",
+   "summaryPt": "Este artigo, parte da série da Microsoft sobre PostgreSQL, foi escrito por David Rowley, colaborador e committer do projeto, e explica como o PostgreSQL processa consultas SQL internamente. O texto destaca que o SQL é uma linguagem declarativa, cabendo ao banco descobrir a melhor forma de responder à consulta. O foco é o planejador baseado em custos, que estima o esforço de diferentes estratégias e escolhe o plano mais eficiente, diferentemente de um otimizador tradicional. O processo inclui otimizações heurísticas iniciais, como elevar subconsultas ou empurrar condições para dentro delas, e a criação de caminhos de acesso para varreduras e índices, com custos de inicialização e custo total associados. O planejador avalia várias combinações de junções (Nested Loop, Hash Join e Merge Join), além de métodos para DISTINCT, GROUP BY e ORDER BY, incluindo Hash Aggregates, Unique e Incremental Sort. Ele também considera planos paralelos, embora isso não seja detalhado. O executor então executa o plano final em três fases: inicialização, execução e encerramento. Alguns nós, como Sort e Hash Join, são “gananciosos”, pois precisam consumir todas as linhas antes de retornar qualquer resultado, enquanto outros, como Seq Scan, emitem linhas assim que as encontram. Tudo isso envolve o uso de memória limitada por parâmetros como work_mem. O artigo termina com um exemplo prático de um SELECT com ORDER BY, mostrando como o Sort armazena as linhas vindas do Seq Scan e as ordena antes de devolver os resultados.",
+   "snippet": "A refresher of some fundamentals from a committer who works on Postgres's planner.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "A refresher of some fundamentals from a committer who works on Postgres's planner.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "optimization",
+     "performance"
+    ],
+    "content-type": [
+     "explainer"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "query-optimization",
+     "relational-databases",
+     "sql"
+    ]
+   }
+  },
+  {
+   "id": 22248,
+   "url": "https://dev.to/franckpachot/postgresql-torn-page-detection-and-protection-n09",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Postgres's Torn Page Detection and Protection",
+   "titlePt": "Detecção e proteção de páginas corrompidas (torn pages) no PostgreSQL",
+   "summaryPt": "O artigo explica o problema de torn pages no PostgreSQL: quando uma gravação de página de 8 KB é interrompida por uma falha, como queda de energia ou crash do sistema, o armazenamento pode ficar com uma mistura de versões antiga e nova da página. O autor compara a abordagem do PostgreSQL com a do Oracle. Enquanto o Oracle depende de checksums e recovery por mídia para blocos corrompidos, o PostgreSQL usa full-page images (FPIs) no WAL durante a recuperação de crash, com a opção full_page_writes habilitada por padrão. Isso permite reconstruir a página inteira a partir da imagem salva no WAL, desde que a corrupção tenha sido causada por uma escrita interrompida por um crash. Em experimentos de laboratório, o autor mostra que, sem data checksums, uma página corrompida fora de um cenário de crash pode passar despercebida, gerando resultados incorretos silenciosamente. Já quando a corrupção ocorre antes do checkpoint ser concluído, a recuperação usa o FPI e restaura o estado consistente dos dados. O texto também alerta que FPIs têm custo alto: aumentam o volume do WAL, a E/S de disco, a replicação e a retenção de backups. A recomendação prática é sempre habilitar data checksums, pois eles permitem detectar corrupções que a recuperação por WAL não conseguiria identificar ou reparar sozinha. Por fim, o artigo mostra que, se o próprio WAL estiver corrompido, a recuperação para no primeiro registro inválido, podendo descartar transações commitadas além desse ponto — e o log não deixa claro se havia WAL válido depois dali. Portanto, FPIs protegem contra torn pages causadas por crash, mas não substituem checksums nem backups como defesa contra toda forma de corrupção.",
+   "snippet": "A 'torn page' is what you get when a crash leaves a page half-written, which Franck creates deliberately to show how Postgres can handle and recover from them.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "A 'torn page' is what you get when a crash leaves a page half-written, which Franck creates deliberately to show how Postgres can handle and recover from them.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "reliability",
+     "error-handling"
+    ],
+    "content-type": [
+     "deep-dive",
+     "explainer"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "relational-databases",
+     "fault-tolerance"
+    ]
+   }
+  },
+  {
+   "id": 22249,
+   "url": "https://www.pinecone.io/blog/postgres-to-foundationdb",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Why Pinecone's Data Plane No Longer Runs on Postgres",
+   "titlePt": "Por que o data plane da Pinecone não usa mais Postgres",
+   "summaryPt": "A Pinecone migrou todo o data plane do Postgres gerenciado para uma combinação de object storage e FoundationDB (FDB), eliminando os últimos bancos Postgres em setembro de 2026. A mudança reduziu os custos em cerca de 20 vezes. O Postgres era usado como repositório de metadados, mas não era adequado para a carga de trabalho, que é essencialmente do tipo chave-valor e exige alta frequência de leituras e escritas. Problemas como escalabilidade, custos operacionais, limitações dos serviços gerenciados em diferentes nuvens e até milhões de tabelas vazias criadas por um bug interno levaram a equipe a buscar uma alternativa.",
+   "snippet": "They've moved it to FoundationDB and object storage.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "They've moved it to FoundationDB and object storage.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "architecture",
+     "cost-optimization",
+     "performance",
+     "reliability"
+    ],
+    "content-type": [
+     "case-study",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql",
+     "sqlite"
+    ],
+    "topic-technology": [
+     "database-migrations",
+     "relational-databases",
+     "nosql",
+     "key-value-stores",
+     "distributed-systems"
+    ]
+   }
+  },
+  {
+   "id": 22250,
+   "url": "https://postgres.ai/blog/20261118-hidden-costs-of-create-temp-table",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "The Hidden Costs of CREATE TEMP TABLE",
+   "titlePt": "Os custos ocultos do CREATE TEMP TABLE",
+   "summaryPt": "O artigo mede os custos reais de usar CREATE TEMP TABLE dentro de transações frequentes no PostgreSQL, algo comum em sistemas que migraram do Oracle. Foram testados três padrões: uma CTE, uma tabela temporária criada uma vez por sessão e uma tabela temporária criada e descartada a cada transação. Na comparação, a CTE alcançou 86.997 TPS, a tabela por sessão 17.866 TPS e a tabela por transação apenas 3.783 TPS — ou seja, criar e dropar a tabela a cada transação custa cerca de 4,7x mais do que manter a tabela na sessão, e 23x mais do que usar CTE.",
+   "snippet": "For years I warned against creating temporary tables in hot code because of catalog bloat. This time I measured it. The bloat was real, and it was only one of the costs. What does CREATE TEMP TABLE cost if your code runs it in every transaction? On Postgres 18, two things: Catalog rows and files, every time. A temp table per transaction ran at 3783 TPS, one that each session keeps at 17866, and",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": null,
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "scalability",
+     "throughput",
+     "concurrency"
+    ],
+    "content-type": [
+     "benchmark",
+     "performance-report"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "relational-databases",
+     "sql",
+     "performance-optimization",
+     "scalability",
+     "transactions"
+    ]
+   }
+  },
+  {
+   "id": 22251,
+   "url": "https://stormatics.tech/blogs/postgresql-copy",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Postgres's Best Kept Secret: COPY",
+   "titlePt": "COPY: o segredo mais bem guardado do PostgreSQL",
+   "summaryPt": "O comando COPY do PostgreSQL é uma alternativa poderosa a INSERT e SELECT para carregar e exportar grandes volumes de dados. Diferentemente do INSERT, que exige parsing, planejamento e execução a cada linha, o COPY abre um fluxo contínuo: o comando é processado uma única vez e as linhas são enviadas em sequência, com comunicação de ida e volta apenas no início e no fim da operação. Em um exemplo prático, migrar um pipeline Flink de INSERT para COPY dobrou a taxa de escrita. O ganho aumenta conforme a latência da rede, tornando COPY ideal para cargas grandes; para conjuntos pequenos ou quando a simplicidade do código é mais importante, INSERT ainda é a melhor escolha, e não há equivalente de COPY para UPDATE. No sentido oposto, COPY TO permite transmitir resultados de consultas como um fluxo contínuo, sem limite de linhas e sem precisar armazenar tudo na memória do cliente. A diferença para SELECT é que, com COPY, os erros chegam dentro do próprio fluxo e o aplicativo precisa tratá-los. O comando também suporta arquivos no servidor e COPY FROM PROGRAM, mas essas opções exigem acesso de superusuário e não estão disponíveis nos principais serviços gerenciados; por isso, na maioria das aplicações, o recomendado é usar STDIN e STDOUT. No geral, COPY é uma ferramenta essencial para quem busca alto desempenho com PostgreSQL, especialmente ao processar grandes conjuntos de dados em uma única execução.",
+   "snippet": "A customer asked me recently how to optimize performance writing to PostgreSQL from a Flink pipeline. Without hesitation, I recommended using PostgreSQL’s COPY interface. The result was approximately twice the throughput. This post explores what makes COPY different, and when you should consider using it. To be fair, my recommendation hadn’t come out of nowhere. I had previously had experience bui",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": null,
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "throughput",
+     "data-pipelines"
+    ],
+    "content-type": [
+     "deep-dive",
+     "explainer"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "relational-databases",
+     "sql",
+     "performance-optimization",
+     "etl",
+     "data-pipelines"
+    ]
+   }
+  },
+  {
+   "id": 22252,
+   "url": "https://github.com/dalibo/temboard/releases/tag/v10.1.0",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "temBoard 10.1",
+   "titlePt": "temBoard 10.1: correções de segurança e novas opções de configuração",
+   "summaryPt": "O temBoard 10.1 é uma versão focada em endurecimento de segurança para a interface web de monitoramento e gerenciamento de instâncias PostgreSQL. Entre as mudanças, o suporte ao Debian Bullseye foi removido, e a nova opção de configuração external_url (definida por padrão a partir do fqdn) é necessária para o correto funcionamento do link de redefinição de senha. Também foram corrigidos problemas de formatação, ordenação e rolagem em plugins de statements e maintenance, além de um erro do psycopg2 ao renomear usuários. Várias vulnerabilidades foram mitigadas: prevenção de injeção SQL no plugin maintenance (que poderia levar a execução remota de código), restrição de requisições POST a administradores, uso de consultas parametrizadas no plugin pgconf, proteção contra XSS via nome de instância, mensagem de erro e application_name, e bloqueio de hostname inválidos na criação de instâncias. Também há um mecanismo de throttling no login, cookies protegidos e isolados de JavaScript, senhas hashadas com argon2 e sessões invalidáveis no logout. O agente ganhou uma nova opção external_url para uso atrás de proxy, deixou de confiar no cabeçalho Host, oferece link único de redefinição e alerta sobre versão desatualizada. No geral, a versão reforça a segurança e a robustez do temBoard, especialmente em ambientes expostos.",
+   "snippet": "A security hardening release for Dalibo's web UI for monitoring/managing Postgres instances.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "A security hardening release for Dalibo's web UI for monitoring/managing Postgres instances.",
+   "kind": "release",
+   "section": "RELEASES AND CODE",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "security",
+     "authentication",
+     "authorization",
+     "ui"
+    ],
+    "content-type": [
+     "version-release"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend",
+     "python"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "relational-databases",
+     "sql",
+     "authentication",
+     "authorization",
+     "web-development"
+    ]
+   }
+  },
+  {
+   "id": 22253,
+   "url": "https://clickhouse.com/blog/pg-clickhouse-0-11-1",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "pg_clickhouse 0.11.1",
+   "titlePt": "pg_clickhouse 0.11.1",
+   "summaryPt": "A versão 0.11.1 do pg_clickhouse, extensão que permite consultar o ClickHouse a partir do Postgres, traz uma série de melhorias e correções. Destaque para o mapeamento do tipo pgvector: agora é possível mapear colunas Array(Float32) ou Array(Float64) do ClickHouse para o tipo vector do Postgres, com pushdown de operadores como igualdade, distâncias L2, L1, cosseno e produto interno, além das funções de dimensão. O recurso também detecta índices vetoriais (HNSW) criados no ClickHouse e reporta seu uso no plano de execução. Outra novidade é o suporte a comandos UPDATE, DELETE e TRUNCATE em tabelas MergeTree, com pushdown para lightweight updates/deletes. Também foram adicionados pushdown para funções de regressão linear (regr_*), ajustes para que funções agregadas retornem NULL quando não há valores (usando variantes *OrNull), pushdown de subscrito JSONB, configuração automática de session_timezone para compatibilidade de timestamps, e melhoria no tratamento de números decimais usando Decimal(76,38) com remoção de zeros à direita. A atualização está disponível automaticamente, mas usuários de versões anteriores devem executar ALTER EXTENSION pg_clickhouse UPDATE para atualizar.",
+   "snippet": "An extension to query ClickHouse from Postgres. Now with pgvector type mapping, plus support for UPDATE, DELETE, and TRUNCATE statements on MergeTree tables.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "An extension to query ClickHouse from Postgres. Now with pgvector type mapping, plus support for UPDATE, DELETE, and TRUNCATE statements on MergeTree tables.",
+   "kind": "release",
+   "section": "RELEASES AND CODE",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "data-engineering",
+     "type-safety"
+    ],
+    "content-type": [
+     "version-release"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "vector-search",
+     "vector-database",
+     "relational-databases",
+     "databases"
+    ],
+    "trending-emerging": [
+     "vector-search"
+    ]
+   }
+  },
+  {
+   "id": 22254,
+   "url": "https://github.com/percona/pg_stat_monitor/releases/tag/2.4.1",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "pg_stat_monitor 2.4.1",
+   "titlePt": "pg_stat_monitor 2.4.1",
+   "summaryPt": "O pg_stat_monitor 2.4.1, ferramenta de monitoramento de consultas da Percona, adiciona suporte oficial ao PostgreSQL 19. Nesta versão, a visão do pg_stat_monitor inclui os contadores generic_plan_calls e custom_plan_calls, que rastreiam quantas vezes uma instrução preparada foi executada com plano genérico ou personalizado. O suporte a property graphs, introduzido na versão 2.4.0 para o beta 3 do PostgreSQL 19, foi removido porque o recurso foi revertido no PostgreSQL 19. Além disso, a nova versão traz melhorias de desempenho: o texto do plano de consulta agora é gerado apenas quando será armazenado, reduzindo a sobrecarga quando pg_stat_monitor.pgsm_enable_query_plan está habilitado, especialmente para instruções aninhadas quando apenas as de nível superior são monitoradas. Também foram corrigidos bugs, como o ignorar instruções sem query ID, alinhando-se ao comportamento do pg_stat_statements, e a estabilidade dos testes de regressão foi aprimorada.",
+   "snippet": "Percona's query monitoring tool adds Postgres 19 support and can track how many times prepared statements were executed with generic or custom plans.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "Percona's query monitoring tool adds Postgres 19 support and can track how many times prepared statements were executed with generic or custom plans.",
+   "kind": "release",
+   "section": "RELEASES AND CODE",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "monitoring",
+     "performance"
+    ],
+    "content-type": [
+     "version-release",
+     "tool-release"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql"
+    ],
+    "topic-technology": [
+     "relational-databases",
+     "observability",
+     "metrics"
+    ]
+   }
+  },
+  {
+   "id": 22255,
+   "url": "https://github.com/porsager/postgres/releases/tag/v4.2.0",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Postgres.js 4.2",
+   "titlePt": "Postgres.js 4.2: desempenho, novas APIs e correções importantes",
+   "summaryPt": "O Postgres.js 4.2, cliente PostgreSQL para Node.js e Deno, chega com foco em desempenho, novas APIs e correções robustas. Entre as novidades, destaca-se o cancelamento de transações e reservas de conexão com `sql.begin` e `sql.reserve`, que agora aceitam `.cancel()` e `.signal()` enquanto aguardam conexão. A opção `transform(false)` permite obter resultados sem a transformação da instância, mantendo os nomes originais das colunas. A função `.parsers()` ganhou acesso à posição da coluna, e tipos customizados podem usar `decode` para ler valores diretamente dos bytes, reduzindo CPU e memória em consultas pesadas. Também foi adicionado o `require_auth` para limitar métodos de autenticação e suporte a valores `Temporal` escritos com seus tipos correspondentes.",
+   "snippet": "Fast full-featured Postgres client for Node.js and Deno.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "Fast full-featured Postgres client for Node.js and Deno.",
+   "kind": "release",
+   "section": "RELEASES AND CODE",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "error-handling",
+     "async",
+     "debugging",
+     "performance"
+    ],
+    "content-type": [
+     "library-release"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "nodejs",
+     "backend"
+    ],
+    "ecosystem-language": [
+     "javascript",
+     "nodejs",
+     "sql"
+    ],
+    "framework-library-tool": [
+     "postgresql",
+     "nodejs",
+     "bun"
+    ],
+    "topic-technology": [
+     "nodejs",
+     "sql",
+     "database-access",
+     "transactions",
+     "error-handling"
+    ]
+   }
+  },
+  {
+   "id": 22256,
+   "url": "https://getstream.io/blog/rds-to-cloudnativepg-migration",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Migrating 50(ish) Databases from RDS to CloudNativePG",
+   "titlePt": "Migrando cerca de 50 bancos de dados do RDS para o CloudNativePG",
+   "summaryPt": "A Stream está migrando toda a sua infraestrutura da AWS para o GCP, e uma das partes mais delicadas é a movimentação de aproximadamente 50 instâncias de Postgres gerenciadas pelo RDS para o CloudNativePG (CNPG), um operador de Postgres para Kubernetes. Até o momento, 26 bancos de dados, totalizando 17 TB, já foram migrados sem downtime não planejado para os clientes. O artigo descreve a estratégia usada para lidar com as incertezas do processo: para cada etapa, a equipe perguntava se, mesmo com o desconhecido dando errado, o pior caso ainda seria suportável. Se não fosse, o plano era ajustado ou o ponto era explorado até que o risco se tornasse aceitável. Antes de iniciar a migração, a equipe validou se o CNPG atenderia às necessidades operacionais, de desempenho e de custo. Para operação, foram criadas ferramentas CLI e skills de IA para tarefas críticas como failover, escalonamento de máquina, ajuste de disco, upgrades de versão e backup/restore. No desempenho, réplicas espelhadas foram usadas para comparar o CNPG com o RDS sob carga real. No custo, a equipe estimou cenários otimista e pessimista e descartou opções atraentes, como o uso de réplicas de leitura, que não trariam economia suficiente. A migração em si usa replicação lógica: cópia inicial, sincronização de mudanças, congelamento de escrita e troca de endpoint. As fases de cópia e sincronização são mais seguras, enquanto o cutover é crítico e recebe atenção especial para minimizar impacto aos clientes.",
+   "snippet": "Stream is about halfway through moving from AWS to GCP, with 26 databases totalling 17TB moved so far, with no unplanned customer-facing downtime.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "Stream is about halfway through moving from AWS to GCP, with 26 databases totalling 17TB moved so far, with no unplanned customer-facing downtime.",
+   "kind": "news",
+   "section": "main",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "availability",
+     "reliability",
+     "orchestration",
+     "cloud"
+    ],
+    "content-type": [
+     "migration-guide",
+     "case-study"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "sql"
+    ],
+    "topic-technology": [
+     "database-migrations",
+     "relational-databases",
+     "kubernetes"
+    ]
+   }
+  },
+  {
+   "id": 22257,
+   "url": "https://github.com/Zabaca/peat",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Peat: Neon's Serverless Postgres, Forked for Postgres 18/19",
+   "titlePt": "Peat: o Postgres serverless da Neon, bifurcado para Postgres 18/19",
+   "summaryPt": "Peat é um fork do Neon, o Postgres serverless de código aberto, que mantém o motor de armazenamento do Neon funcionando nas versões recentes do Postgres (18 e 19) e adiciona um operador Kubernetes para instalação e gerenciamento automáticos. O projeto surgiu porque o repositório aberto do Neon parou de receber novas versões do Postgres em 2025, deixando a plataforma defasada. Peat resolve isso mantendo o código vivo e atual, além de simplificar a operação com um control plane e operador K8s: basta declarar um objeto Platform e o sistema inteiro é instalado e gerenciado, incluindo upgrades ordenados e movimentação de bancos entre versões do Postgres. A solução mantém os recursos-chave do Neon: escala para zero (bancos inativos são pausados e acordam em segundos), branches instantâneos via copy-on-write, recuperação point-in-time (7 dias por padrão) e réplicas de leitura. Comparado a alternativas como CloudNativePG com ZFS, o Peat é muito mais rápido (branch em <3s vs 16s, restore em ~1s vs 20s+). O projeto está em alpha (v1alpha1) e já roda bancos de produção da Zabaca. O quickstart local leva cerca de dois minutos usando Docker, kind e kubectl, e há documentação detalhada para instalação em clusters reais. O código é licenciado sob Apache 2.0, sem afiliação com a Neon ou Databricks.",
+   "snippet": "The code behind Neon's public, self-hostable 'serverless Postgres' offering is open source but tops out at Postgres 17, so this fork brings it to Postgres 18 and 19 and adds a Kubernetes operator for self-hosting branchable, scale-to-zero Postgres.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "The code behind Neon's public, self-hostable 'serverless Postgres' offering is open source but tops out at Postgres 17, so this fork brings it to Postgres 18 and 19 and adds a Kubernetes operator for self-hosting branchable, scale-to-zero Postgres.",
+   "kind": "tool",
+   "section": "releases",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "serverless",
+     "orchestration",
+     "platform-engineering"
+    ],
+    "content-type": [
+     "tool-release",
+     "release-announcement"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "framework-library-tool": [
+     "postgresql",
+     "kubernetes"
+    ],
+    "topic-technology": [
+     "serverless",
+     "kubernetes",
+     "relational-databases",
+     "databases",
+     "sql"
+    ]
+   }
+  },
+  {
+   "id": 22258,
+   "url": "https://github.com/embeddable-hq/mason-data",
+   "sourceId": 5,
+   "sourceName": "Postgres Weekly",
+   "title": "Mason: A DuckDB-Powered Columnar Read Replica for Analytics",
+   "titlePt": "Mason: uma réplica de leitura colunar baseada em DuckDB para analytics",
+   "summaryPt": "Mason é um serviço leve em Node.js que funciona como uma réplica de leitura drop-in para o Postgres, usando DuckDB como motor de execução. Em vez de duplicar o banco inteiro, ele sincroniza apenas as tabelas e colunas que você escolher — sob demanda, por polling ou via replicação lógica — e as disponibiliza para consulta por qualquer cliente Postgres. As queries analíticas como COUNT, SUM e GROUP BY são reescritas para rodar no engine colunar do DuckDB, o que traz ganhos significativos de velocidade em tabelas grandes, mantendo a mesma sintaxe e o mesmo comportamento do Postgres. O projeto é pensado para agentes de IA: cada agente pode ter seu próprio usuário, com RBAC que limita as tabelas, colunas e linhas acessíveis, registro de todas as consultas e suporte nativo a MCP. A configuração é feita por arquivos versionáveis (mason/sources e mason/roles.yml) e comandos CLI como mason init, mason add e mason start. Mason é seguro por construção: apenas lê os dados de origem, nunca escreve no banco principal, e pode ser apontado para uma réplica de leitura existente. Também acompanha ferramentas de observabilidade, como mason status, mason ui, logs de erros e métricas de uso.",
+   "snippet": "A Node.js-powered service that syncs tables into DuckDB and handles existing SQL queries over the Postgres wire protocol, as a way to speed up analytical queries separate from your main database.",
+   "issueUrl": "https://postgresweekly.com/issues/676",
+   "blurb": "A Node.js-powered service that syncs tables into DuckDB and handles existing SQL queries over the Postgres wire protocol, as a way to speed up analytical queries separate from your main database.",
+   "kind": "tool",
+   "section": "releases",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "data-engineering",
+     "security"
+    ],
+    "content-type": [
+     "product-launch",
+     "tool-release"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend",
+     "nodejs"
+    ],
+    "ecosystem-language": [
+     "nodejs",
+     "sql"
+    ],
+    "framework-library-tool": [
+     "nodejs",
+     "postgresql"
+    ],
+    "topic-technology": [
+     "replication",
+     "query-optimization",
+     "relational-databases",
+     "nodejs",
+     "mcp",
+     "ai-agents"
+    ],
+    "trending-emerging": [
+     "mcp",
+     "ai-agents"
+    ]
+   }
+  },
+  {
+   "id": 22259,
+   "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Announcing Rust 1.100.1",
+   "titlePt": "Anunciando Rust 1.100.1",
+   "summaryPt": "A equipe do Rust lançou a versão 1.100.1, uma atualização pontual que corrige uma regressão na inferência de tipos. O problema afetava o reconhecimento de tipos que implementam a trait Iterator, impedindo que algumas implementações válidas fossem detectadas corretamente pelo compilador. A correção reverte uma alteração feita na 1.100.0 relacionada a uma versão const instável de Iterator, que não podia ser usada em código estável, mas causava esse efeito colateral. A atualização pode ser instalada facilmente por quem já usa o rustup, com o comando `rustup update stable`. O anúncio também lembra que quem quiser ajudar a testar versões futuras pode usar os canais beta ou nightly, reportando bugs encontrados. Este lançamento contou com a contribuição de diversas pessoas da comunidade Rust.",
+   "snippet": "The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as: $ rustup update stable If you don't have it already, you can get rustup from the appropriate page on our website. If you'd like to h",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "release",
+   "section": "Official",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "version-release"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22260,
+   "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Introducing Laravel Rust",
+   "titlePt": "Apresentando o Laravel Rust",
+   "summaryPt": "O Laravel Rust é um novo framework full-stack que leva a filosofia e o conjunto de recursos do Laravel para a linguagem Rust, agora em versão beta. Construído de forma idiomática para Rust, o framework promete desempenho extremo: em benchmarks internos, roda 18x mais rápido que o Laravel PHP, usando menos CPU e memória. Todo o stack é assíncrono, baseado em Axum e Tokio, cobrindo HTTP, banco de dados, filas, Redis, S3, SQS e WebSockets. A tipagem forte do Rust permite que colunas de banco, relacionamentos, validação de formulários, autorizações e segredos sejam verificados em tempo de compilação. Entre os destaques estão roteamento com macros seguras, validação tipada com structs, models com relacionamentos e eager loading, migrations compiladas no binário, consultas SQL com parâmetros vinculados, concorrência assíncrona, jobs em filas, workflows duráveis para processos de longa duração, e-mail tipado, broadcasting em tempo real e suporte a Inertia.js para frontends modernos. O framework também foi desenhado para a era da IA: novos projetos já incluem habilidades de agente que guiam agentes de codificação a escrever e testar código idiomático. Há ainda tracing automático com OpenTelemetry e quase paridade de recursos com o Laravel PHP, faltando apenas pequenos ajustes que serão fechados nas próximas semanas.",
+   "snippet": "Today we are releasing the first beta of Laravel Rust, bringing the full-stack philosophy and feature set of Laravel to Rust, including routing, middleware, sessions, authentication, database models, queues, mail, workflows, and testing helpers. Laravel Rust is not a blind port of Laravel to Rust. It is Laravel reimagined in idiomatic Rust for a modern, high-performance stack, thoughtfully curated",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "tool",
+   "section": "Project/Tooling Updates",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "async",
+     "dev-experience",
+     "guardrails"
+    ],
+    "content-type": [
+     "product-launch"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "framework-library-tool": [
+     "laravel",
+     "axum"
+    ],
+    "topic-technology": [
+     "web-development",
+     "async-await",
+     "performance-optimization"
+    ],
+    "trending-emerging": [
+     "ai-coding-agents"
+    ]
+   }
+  },
+  {
+   "id": 22261,
+   "url": "https://kerkour.com/rust-eliminating-allocations",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Eliminating allocations in Rust: from embedded systems to high-throughput servers",
+   "titlePt": "Eliminando alocações em Rust: de sistemas embarcados a servidores de alta vazão",
+   "summaryPt": "O artigo apresenta estratégias para reduzir alocações de memória no heap em Rust, tanto em plataformas embarcadas (como ESP32, STM32 e NRF52, com menos de 500KB de RAM) quanto em servidores de alta demanda. O autor destaca que a fragmentação do heap é um problema sério: alocar muitos objetos pequenos com frequência pode deixar espaços inutilizáveis e, em sistemas embarcados com alocadores simples, pode levar a falhas ao longo do tempo. Em servidores, a fragmentação também aumenta o uso de memória e prejudica a performance. Uma solução rápida é usar alocadores como jemalloc ou mimalloc, que reduziram drasticamente o consumo de memória em um exemplo com apenas duas linhas de código. Porém, isso não resolve a causa raiz: o excesso de pequenas alocações no heap. Para isso, o autor sugere usar estruturas de dados com capacidade fixa, como heapless, buffers com contagem de referência da crate bytes e SmallVec. Essas ferramentas permitem trabalhar com buffers na stack, evitar cópias desnecessárias e usar o heap apenas quando realmente necessário. O autor aplica essas técnicas em uma pilha HTTP para a stdx, visando uma API que funcione bem tanto em microcontroladores quanto em servidores de alta performance, mas ressalta que o projeto ainda não está pronto para produção. Suas três principais ferramentas são: heapless para vetores e mapas com tamanho máximo conhecido; bytes para clonar e fatiar buffers de rede sem alocar; e smallvec para casos em que não há limite superior definido, mas é possível armazenar dados inline até um certo tamanho. O objetivo final é não usar Vec ou String em toda a biblioteca, evitando alocações dinâmicas sempre que possível e reduzindo a fragmentação da memória.",
+   "snippet": "I'm currently working on an HTTP stack for stdx (Rust's extended standard library, https://github.com/rust-stdx/stdx ), and one of the main requirements is to be able to use the library on no_std embedded platforms, such as ESP32 / STM32 / NRF52 microcontrollers. The common practice on these platforms, which generally have less than 500KB of RAM, is to never allocate any kind of heap memory and p",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization"
+    ],
+    "content-type": [
+     "deep-dive",
+     "best-practices"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22262,
+   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Migrating our Messages API to Rust",
+   "titlePt": "Migrando nossa API de Messages para Rust",
+   "summaryPt": "O artigo descreve a migração da API Messages da Anthropic, originalmente escrita em Python, para Rust. Com o crescimento massivo do tráfego — cerca de 1.800 vezes entre 2024 e 2026 — a equipe precisou reduzir o uso de CPU por requisição. A migração começou de forma incremental, mas os ganhos não compensavam a complexidade extra, então optaram por reescrever o caminho principal da API em Rust. O maior desafio não foi gerar o código, mas verificar se o novo sistema era equivalente ao antigo, especialmente porque a API em Python continuava evoluindo, as respostas do modelo eram não determinísticas e os dados dos clientes não podiam ser lidos diretamente por questões de privacidade. Para resolver isso, a equipe usou a própria API de produção como verificador, criando um sistema de shadowing que comparava as versões Python e Rust usando a mesma saída do modelo. Como não podiam inspecionar o conteúdo das mensagens, registraram apenas a forma das diferenças: em qual etapa do processamento ocorriam, onde começavam e qual era o tamanho da divergência. Com técnicas de checkpointing e fingerprinting, foi possível agrupar bugs por padrões e enviar agentes automáticos para corrigi-los. O resultado foi uma API em Rust que usa cerca de 70% menos CPU por requisição e reduz em aproximadamente 20% a mediana do tempo até o primeiro token, sem derrubar o serviço nem congelar o desenvolvimento de novas funcionalidades.",
+   "snippet": "Many problems have a generator–verifier gap: it’s often far easier to verify that a solution is correct than to come up with one. Sudoku is a classic example. It’s simple to check the solution (just count the numbers in each row, column, and box), but finding that solution can take a long time. Many ambitious Claude projects have relied on this gap: formalizing proofs in mathematics or migrating l",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "anthropic",
+     "claude"
+    ],
+    "concept-theme": [
+     "performance",
+     "testing",
+     "optimization"
+    ],
+    "content-type": [
+     "case-study",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend",
+     "python"
+    ],
+    "ecosystem-language": [
+     "rust",
+     "python"
+    ],
+    "topic-technology": [
+     "software-development",
+     "code-models",
+     "generative-ai",
+     "performance-optimization",
+     "system-design"
+    ],
+    "trending-emerging": [
+     "ai-coding-agents"
+    ]
+   }
+  },
+  {
+   "id": 22263,
+   "url": "https://blog.zortax.de/posts/benchmarking-gui-frameworks",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Benchmarking GUI Frameworks",
+   "titlePt": "Comparativo de Frameworks de GUI",
+   "summaryPt": "O autor criou um benchmark honesto para comparar frameworks de GUI, substituindo cronômetros internos inconsistentes por um compositor Wayland sem cabeça chamado fakeland, que simula um monitor Dell 1280×800 a 144 Hz e injeta eventos reais de entrada. O benchmark mede o tempo de resposta entre o evento e a renderização concluída, testando nove stacks (zgui, GPUI, Freya, Vizia, Floem, Iced, egui, Dioxus Native e Tauri + SolidJS), além de variantes otimizadas, num total de treze binários. Os resultados mostram que, em apps pequenos (30 linhas, ~558 elementos), todos são rápidos — hover em menos de 4 ms e inicialização abaixo de meio segundo. As diferenças aparecem com milhares de elementos vivos. Framework com reatividade fina (zgui, Freya, Tauri) têm comportamento quase plano; egui é previsivelmente linear, pois roda todo o código UI a cada frame; GPUI e Vizia têm crescimento acentuado, com GPUI padrão perdendo metade dos refreshes ao rolar em UIs do tamanho de uma janela do Zed. O artigo destaca ainda que o limite entre views no GPUI impede otimizações em elementos internos, que frameworks retentivos pagam caro para criar/destruir estado, e que Iced é mais rápido do que o esperado, enquanto sinais não garantem renderização rápida (Floem e Vizia perdem até para egui).",
+   "snippet": "A little while ago I published A Critique of GPUI,1 making an architectural argument about UI state models backed by a quick, unpublished benchmark harness. A fair question kept coming back: where do these numbers actually come from? The honest answer was “from inside each framework,” which is a bad place to measure a GUI. Every toolkit has its own convenient definition of when a frame is done: o",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance"
+    ],
+    "content-type": [
+     "benchmark",
+     "comparison"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "rust",
+     "javascript",
+     "typescript"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "software-development",
+     "system-design"
+    ]
+   }
+  },
+  {
+   "id": 22264,
+   "url": "https://contextgeneric.dev/blog/incoherent-rust-today",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Try incoherent traits on stable Rust today with Context-Generic Programming (CGP)",
+   "titlePt": "Experimente traits incoerentes em Rust estável hoje com a Programação Context-Genérica (CGP)",
+   "summaryPt": "Este artigo discute como a biblioteca Context-Generic Programming (CGP) permite testar, em Rust estável, parte das ideias propostas no conceito de “traits incoerentes” (incoherent traits), que desafiam as regras tradicionais de coerência do Rust. O autor parte de uma série de posts recentes de Nadrieril, Boxy e Niko Matsakis sobre traits explícitos, passagem de dicionários e dependências cíclicas entre implementações, e mostra como CGP consegue expressar algumas dessas ideias hoje, usando padrões de design dentro das regras atuais do type system. CGP introduz um tipo de contexto que substitui o Self em traits, permitindo que múltiplas implementações sobrepostas coexistam sem conflitos. Por meio de “provider traits” e macros, é possível reutilizar implementações de forma plugável, como no exemplo de uma versão alternativa do trait Serialize do serde. Um segundo padrão, mais avançado, move o tipo original para um parâmetro genérico e usa um contexto central, permitindo que crates de terceiros redefinam implementações localmente sem afetar a coerência global — algo que atende parcialmente ao problema de evolução do ecossistema. O texto também compara o contexto de CGP com o estilo de passagem de dicionários da literatura de Haskell, aponta limitações da abordagem (como a necessidade de adaptar traits existentes) e reflete sobre como essas ideias podem influenciar o futuro do Rust, incluindo o experimento da equipe de tipos e a formalização da linguagem. Em resumo, CGP oferece um caminho prático para explorar conceitos avançados sem esperar por mudanças no compilador, mas não resolve completamente os desafios de coerência e formalização em discussão.",
+   "snippet": "In March, three blog posts started a discussion about traits and coherence in Rust. Nadrieril's Elaborating Rust Traits to Explicit Trait Proofs and What If Traits Carried Values read trait impls as values passed through a program, and Boxy's An Incoherent Rust used that reading to ask what Rust would look like with incoherent traits, which can opt out of coherence. The discussion has since become",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "deep-dive",
+     "analysis"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22265,
+   "url": "https://cachebag.sh/journal/palindrome",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "1.1.1.1 is a palindrome",
+   "titlePt": "1.1.1.1 é um palíndromo",
+   "summaryPt": "O artigo descreve um bug sutil encontrado na biblioteca Rust nmrs, usada para comunicação com o NetworkManager via D-Bus e adotada como backend de rede no COSMIC Settings do Pop!_OS. Ao importar configurações WireGuard, os endereços DNS eram armazenados com os octetos invertidos — por exemplo, 10.2.0.1 virava 1.0.2.10 — o que fazia a resolução de DNS falhar, dando a impressão de que não havia internet. O problema estava no uso de u32::from(Ipv4Addr), que converte o endereço para um número em ordem de bytes do host, enquanto o NetworkManager espera os octetos em ordem de rede ao ler a representação binária. A correção foi usar u32::from_ne_bytes(server.octets()) para montar o inteiro com os bytes na ordem em que o NetworkManager os interpreta localmente. O autor também analisa por que o bug passou despercebido por meses: os testes comparavam o resultado com a mesma conversão u32::from, e os endereços usados (8.8.8.8, 1.1.1.1) eram palíndromos, mascarando a inversão. Ele reescreveu os testes para decodificar o valor como o NetworkManager faz e incluiu um caso com 10.2.0.1 para garantir a ordem correta dos octetos. Por fim, recomenda escrever testes melhores e ter o código revisado por outra pessoa.",
+   "snippet": "i have been incredibly fortunate enough to maintain nmrs, a rust library for talking to networkmanager over d-bus. this past july it became the networking backend for cosmic settings on pop!_os. not long after it was merged in, someone opened this issue: WireGuard import: IPv4 DNS/Address octets stored in reversed byte order (e.g. 10.2.0.1 → 1.0.2.10) the idea here is that when you import a wir",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "debugging",
+     "api-design"
+    ],
+    "content-type": [
+     "deep-dive",
+     "explainer"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22266,
+   "url": "https://edvong.com/eliminate-prelude-imports",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "How to Eliminate \"use xxx::prelude::\\*\"",
+   "titlePt": "Como eliminar \"use xxx::prelude::*\"",
+   "summaryPt": "O artigo discute um problema comum em Rust ao usar bibliotecas que implementam métodos em traits fragmentadas, forçando o desenvolvedor a importar `prelude::*` para acessar funcionalidades. O autor explica que isso ocorre porque os métodos nativos do tipo são separados em traits de extensão, como `CompareExt`, `TextExt`, etc. A solução apresentada é transformar esses métodos em métodos inerentes (`impl`), usando traits vazias apenas como marcadores de contrato em cláusulas `where` para restringir quais tipos podem chamar cada método. Isso elimina a necessidade de imports explícitos e evita poluição de escopo, colisões de nomes e dificuldades na documentação.",
+   "snippet": "When pulling certain third-party crates into a Rust project, such as stream processing frameworks, data computation pipelines, or configuration rule engines, many developers run into a baffling compiler error in their application code. Suppose you have a Var<String> variable msg representing text, or a Var<i64> variable count representing a counter. You follow the documentation examples and write",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "dev-experience",
+     "dx"
+    ],
+    "content-type": [
+     "how-to"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22267,
+   "url": "https://heikoseeberger.de/2026-12-01-stack-position",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Where your stack lives can move a benchmark by 50%",
+   "titlePt": "Onde sua pilha fica pode alterar um benchmark em 50%",
+   "summaryPt": "Ao adicionar timers ao tellus, um framework de atores em Rust, uma comparação de benchmarks mostrou que os testes 'queued' ficaram 55% mais lentos e os 'flood' até 24% mais rápidos. A investigação revelou que a causa não era o código dos timers, mas a localização da pilha das threads: um campo não utilizado mudou o layout de memória e moveu o resultado em 48 pontos percentuais. Usando uma pequena biblioteca via LD_PRELOAD para deslocar a pilha em bytes extras, a equipe descobriu que o mesmo binário variava até 67% conforme o deslocamento, com penalidades repetindo a cada 4096 bytes, o tamanho de uma página. O problema era um load de 16 bytes não alinhado em aarch64 (ldur q0, [sp, #13]) que, em certos deslocamentos, cruzava a fronteira de uma página e se tornava lento. O acesso não alinhado vinha dos tipos ActorId(Uuid) e Incoming<M>: um Uuid tem alinhamento 1, então cópias de Incoming eram feitas com loads e stores não alinhados. A correção óbvia, #[repr(align(16))] em ActorId, eliminou os deslocamentos lentos na máquina local, mas quase dobrou a memória da mailbox e custou até 21% em fan_out em Neoverse-N2 e 4–6% em x86_64; outras cinco variantes não resolveram todos os casos. A solução adotada foi mudar o processo de comparação: um 'stack sweep' que roda cada binário em 16 deslocamentos de pilha, compara medianas, usa controles A/A e só considera resultados confiáveis. Em execuções nulas, o sweep não levantou falsos alarmes e detectou custos reais; os timers acabaram virando opt-in no nível de tipo.",
+   "snippet": "When we added timers to tellus, our actor framework for Rust, a benchmark comparison said that the queued benchmarks of our messaging suite got 55% slower. The same comparison said that the flood benchmarks got up to 24% faster. flood measures how long it takes until a single actor has processed 100,000 messages from one sender. queued does the same with concurrent sender tasks. A fixed per-messag",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization"
+    ],
+    "content-type": [
+     "deep-dive",
+     "analysis"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust",
+     "c"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "profiling",
+     "concurrency"
+    ]
+   }
+  },
+  {
+   "id": 22268,
+   "url": "https://dev.to/axvidev/loco-13-for-laravel-developers-sessions-retries-unique-jobs-and-notifications-side-by-side-4686",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Loco 1.3 for Laravel developers",
+   "titlePt": "Loco 1.3 para desenvolvedores Laravel",
+   "summaryPt": "O artigo apresenta o Loco 1.3, um framework web em Rust que se assemelha ao Laravel, e mostra como um desenvolvedor acostumado com Laravel pode migrar seus conhecimentos. A versão 1.3 fecha lacunas importantes: login por sessão com \"Remember me\" (auth_session), retries embutidos em jobs (equivalente a $tries e $backoff), filas únicas (ShouldBeUnique), notificações estilo Laravel com canais e e-mails, e um cache de banco de dados compartilhado entre processos. O autor migrou um blog completo para Loco e destaca que o código em Rust é comparável ao PHP, com exemplos reais rodando em Postgres. Além disso, o texto compara recursos específicos: Auth::login() vira session.renew().set_user_id(), filas com persistência funcionam como queue:retry, e notificações usam um trait Notifier. O cache em memória é mais rápido (20.500 req/s) mas não é compartilhado; o cache em banco entrega ~5.900 req/s e é mais consistente. O artigo é um resumo do livro \"Loco for Laravel Developers\", que constrói um blog completo em 13 passos.",
+   "snippet": "Loco is the Rust web framework that feels most like Laravel: generators, models, migrations, workers, mailers, a scheduler, all from one CLI. Version 1.3 closed the gaps a Laravel developer hits on day one. You no longer write your own browser login, retries are built in, and emails can go through notifications. I moved a complete blog to it, and this is the map from the Laravel code you already",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "authentication",
+     "reliability"
+    ],
+    "content-type": [
+     "tutorial",
+     "migration-guide"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust",
+     "php"
+    ],
+    "topic-technology": [
+     "web-development",
+     "authentication",
+     "sessions",
+     "background-jobs",
+     "retries",
+     "cron-jobs"
+    ]
+   }
+  },
+  {
+   "id": 22269,
+   "url": "https://youtu.be/M8NT8bw6oCg",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Rust API Best Practices (video)",
+   "titlePt": "Vídeo: Boas Práticas de API em Rust",
+   "summaryPt": "Vídeo sobre boas práticas para criação de APIs em Rust, cobrindo desde a definição de contratos públicos até o uso apropriado do sistema de tipos e gerenciamento de erros. O conteúdo destaca estratégias para tornar as bibliotecas mais ergonômicas e seguras, incluindo exemplos práticos e convenções da comunidade Rust. Ideal para desenvolvedores que buscam aprimorar o design de suas APIs.",
+   "snippet": "Rust API Best Practices (video)",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "api-design",
+     "type-safety",
+     "error-handling"
+    ],
+    "content-type": [
+     "best-practices",
+     "video"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "api-design",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22270,
+   "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Implementing 128-bit atomics in Cranelift",
+   "titlePt": "Implementando atomics de 128 bits no Cranelift",
+   "summaryPt": "O artigo descreve o processo de adicionar suporte a operações atômicas de 128 bits no backend AArch64 do Cranelift, o gerador de código usado pelo rustc_codegen_cranelift. Essa falta de suporte impedia a compilação da biblioteca padrão do Rust sem patches adicionais. O autor detalha os desafios de implementar load, store, compare-and-swap (CAS) e read-modify-write (RMW) para inteiros de 128 bits na arquitetura ARM, usando instruções como ldaxp/stlxp e loops com acesso exclusivo. Como o Cranelift é fortemente influenciado pelo WebAssembly, que exige ordenação sequencialmente consistente, é preciso garantir que as operações geradas sigam esse modelo, mesmo quando a arquitetura base oferece apenas acquire/release. O texto também mostra como o LLVM resolve o problema e como o autor encontrou os pontos de integração no código do Cranelift, usando ISLE para definir novas instruções como LoadAcquire128, que precisa de dois registradores de destino e um registrador temporário extra para o status da operação de store exclusiva.",
+   "snippet": "The Cranelift-based code generation backend for rustc, rustc_codegen_cranelift, can build most Rust projects just fine, with a few exceptions due to current limitations, such as incomplete support for platform-specific intrinsics. But perhaps the most prominent project that it cannot currently compile is the Rust standard library. Currently, two patches (1, 2) are necessary to compile the standar",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "concurrency",
+     "parallelism"
+    ],
+    "content-type": [
+     "deep-dive"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "concurrency",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22271,
+   "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "How WinHelp files work",
+   "titlePt": "Como funcionam os arquivos WinHelp",
+   "summaryPt": "O artigo explica a estrutura interna dos arquivos .hlp do antigo sistema de ajuda do Windows, um formato que a Microsoft nunca documentou oficialmente. Para conseguir abrir esses arquivos, o autor criou a biblioteca libhlp, escrita em Rust, com base em documentação reversa feita por terceiros e na análise de arquivos reais. Um arquivo .hlp funciona como um arquivo compactado: contém um diretório interno em árvore B+, com blocos de texto que podem ser comprimidos em LZ77 e, em alguns casos, com uma camada extra de compressão por frases comuns, como a chamada compressão Hall. Os links entre tópicos não guardam posições, mas sim hashes dos nomes dos tópicos, e a formatação é feita pela troca de fontes definidas em uma tabela interna. O texto usa a página de código do Windows da época, podendo ser de byte duplo em idiomas do Leste Asiático. O artigo também menciona as diferenças do WinHelp 3.0, que é quase um formato próprio, e a incompatibilidade com arquivos .hlp de outros compiladores, como o do Borland e o do MS-DOS QuickHelp. A biblioteca libhlp está publicada no crates.io e é usada pelo Paperback para abrir arquivos .hlp antigos.",
+   "snippet": "November 25, 2026 I wanted Paperback to be able to open some old WinHelp .hlp files I had laying around, so I wrote libhlp, a pure-Rust reader for them. I had my wisdom teeth out on a Friday morning, spent the rest of that day completely out of it, and then woke up Saturday and did this instead of resting like a normal person. Recovering patients make great decisions. Microsoft never docum",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Miscellaneous",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "company-vendor-model": [
+     "microsoft",
+     "claude"
+    ],
+    "content-type": [
+     "deep-dive",
+     "explainer"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ],
+    "trending-emerging": [
+     "ai-coding-agents"
+    ]
+   }
+  },
+  {
+   "id": 22272,
+   "url": "https://www.youtube.com/watch?v=rRf8lLvQSqk",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "The Future of Unmanned Systems Is Built on Rust (video)",
+   "titlePt": "O Futuro dos Sistemas Não Tripulados é Construído em Rust (vídeo)",
+   "summaryPt": "Este vídeo aborda o uso crescente da linguagem de programação Rust no desenvolvimento de sistemas não tripulados, como drones, veículos autônomos e equipamentos robóticos. A apresentação destaca como as características do Rust — segurança de memória, alto desempenho e confiabilidade — são fundamentais para aplicações críticas onde falhas podem ser catastróficas. O conteúdo explora exemplos práticos e casos de uso que ilustram como a linguagem está se tornando uma base sólida para o futuro dessas tecnologias, além de discutir os desafios e as oportunidades que surgem com essa adoção.",
+   "snippet": "The Future of Unmanned Systems Is Built on Rust (video)",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Miscellaneous",
+   "date": "2026-12-02",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "video"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "robotics",
+     "autonomous-vehicles",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22273,
+   "url": "https://crates.io/crates/relativedelta",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "relativedelta",
+   "titlePt": "relativedelta",
+   "summaryPt": "relativedelta é uma crate (biblioteca Rust) para definir regras de datas, como adicionar ou subtrair intervalos de tempo relativos a uma data. Ela é compatível com as bibliotecas jiff e time, facilitando o trabalho com cálculos de calendário e recorrências. A crate oferece uma abordagem simples e flexível para manipular datas de forma relativa, como 'próxima segunda-feira' ou 'daqui a três meses'.",
+   "snippet": "a crate for date rules, compatible with jiff and time.",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+   "blurb": "a crate for date rules, compatible with jiff and time.",
+   "kind": "tool",
+   "section": "Crate of the Week",
+   "date": "2026-12-02",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "library-release"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
     ]
    }
   }

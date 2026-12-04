@@ -15,6 +15,7 @@ export default function ArticleGrid({
   onOpen,
   visible,
   relationById = null,
+  freshIds = null,
   favorites = null,
   onToggleFavorite = null,
 }) {
@@ -42,6 +43,7 @@ export default function ArticleGrid({
               toolTypes={toolTypes}
               onOpen={onOpen}
               relation={relationById ? relationById.get(a.id) || null : null}
+              isNew={Boolean(freshIds && freshIds.has(a.id))}
               favorite={favorites ? favorites.has(a.id) : false}
               onToggleFavorite={onToggleFavorite}
               entryDelay={firstLoad.current && i < 24 ? Math.min(i, 12) * 0.045 : 0}

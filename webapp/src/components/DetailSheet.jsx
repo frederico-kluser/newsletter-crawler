@@ -22,6 +22,7 @@ export default function DetailSheet({
   isMobile,
   onClose,
   onToggleTag,
+  isNew = false,
   favorite = false,
   onToggleFavorite = null,
 }) {
@@ -161,6 +162,11 @@ export default function DetailSheet({
           <span className="badge" data-kind={kind}>
             {KIND_LABEL[kind] || kind}
           </span>
+          {isNew && (
+            <span className="badge badge-new" title={STR.newHint}>
+              {STR.newLabel}
+            </span>
+          )}
           {a.verify_status && a.verify_status !== 'ok' && (
             <span className="badge badge-verify" data-verify={a.verify_status}>
               {VERIFY_LABEL[a.verify_status]}

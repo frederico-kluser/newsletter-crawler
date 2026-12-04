@@ -38,6 +38,7 @@ import {
 } from './lib/filters.js';
 import { loadViewState, saveViewState } from './lib/viewState.js';
 import { searchText } from './lib/textSearch.js';
+import { computeFreshness } from './lib/freshness.js';
 import { useLocale, useStrings } from './i18n.jsx';
 import Tutorial from './components/Tutorial.jsx';
 import { PlayerProvider } from './player.jsx';
@@ -206,6 +207,10 @@ export default function App() {
     [meta],
   );
   const sortOpts = useMemo(() => ({ mix: true, sourceName }), [sourceName]);
+
+  // Frescor do acervo (borda de acento + selo NOVO): âncora = data mais nova do snapshot e janela de
+  // 48 h — independe do relógio do visitante e de o crawl do dia ter trazido item (lib/freshness.js).
+  const freshness = useMemo(() => computeFreshness(articles, meta), [articles, meta]);
 
   const filtered = useMemo(
     () =>
@@ -775,6 +780,7 @@ export default function App() {
                   onOpen={setDetailId}
                   visible={visible}
                   relationById={relationById}
+                  freshIds={freshness.ids}
                   favorites={favorites}
                   onToggleFavorite={toggleFavorite}
                 />
@@ -802,6 +808,7 @@ export default function App() {
             isMobile={!isDesktop}
             onClose={() => setDetailId(null)}
             onToggleTag={(facet, tag) => dispatch({ type: 'toggleTag', facet, tag })}
+            isNew={detail ? freshness.ids.has(detail.id) : false}
             favorite={detail ? favorites.has(detail.id) : false}
             onToggleFavorite={toggleFavorite}
           />

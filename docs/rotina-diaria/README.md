@@ -105,11 +105,27 @@ chega pelo canal local/e-mail.
 | Log do launchd | `~/.newsletter-crawler/logs/launchd-nc-daily.log` |
 | Deploy do site | `frederico-kluser/frederico-kluser.github.io` → `.github/workflows/deploy.yml` |
 
+## Ajustes por variável de ambiente
+
+| Variável | Default | O que faz |
+| --- | --- | --- |
+| `NC_SINCE` | `2026-01-01` | piso da janela do crawl |
+| `NC_FRESH_HOURS` | `12` | guarda de frescura: não repete a run se a última deu OK há menos disso |
+| `NC_DEPLOY_WAIT` | `900` | limite (s) do polling do site depois do dispatch |
+| `NC_NET_WAIT` | `600` | **espera de rede** antes do preflight de `run` (`0` desliga). Existe porque o job de boot pode acordar a máquina antes da rede: em 2026-12-04 05:01 o preflight falhou com “gh não autenticado” + “site não respondeu” (o `gh auth status` valida o token contra a API — sem rede ele reporta não autenticado) |
+| `NC_MIN_OPENROUTER_USD` | `3` | abaixo disso o relatório avisa do saldo |
+| `NC_SITE_URL` | `https://frederico-kluser.github.io` | site conferido no polling |
+
 ## Problemas comuns
 
 - **`preflight FALHOU` / “projeto ilegível (TCC/FDA?)”:** a sessão usada não tem FDA. Teste por
   SSH (`ssh macmini`), não pelo Terminal.app; confirme Remote Login (ⓘ) → “Allow full disk access
   for remote users”.
+- **Preflight falhou com “gh não autenticado” + “site não respondeu” logo após um reboot:** os
+  dois checks dependem de rede (`gh auth status` fala com a API). Com `NC_NET_WAIT` > 0 a run
+  espera a rede em vez de falhar; se a máquina reiniciou no MEIO de um crawl, a run anterior fica
+  `running` órfã no banco e o próximo crawl a reaproveita (`resetInProgress`) — não é preciso
+  intervir.
 - **`lock ocupado`:** há uma run manual/da rotina a correr. O PID morto é assumido
   automaticamente; se for um falso positivo após reboot, remova
   `~/.local/state/newsletter-crawler/coletar-e-publicar.lock`.

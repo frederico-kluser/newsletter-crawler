@@ -56,6 +56,7 @@ PAGES_WORKFLOW="${NC_PAGES_WORKFLOW:-deploy.yml}"
 FRESH_HOURS="${NC_FRESH_HOURS:-12}"
 DEPLOY_WAIT="${NC_DEPLOY_WAIT:-${NC_DEPLOY_TIMEOUT:-900}}"
 MIN_OPENROUTER_USD="${NC_MIN_OPENROUTER_USD:-3}"
+NET_WAIT="${NC_NET_WAIT:-600}"
 LOG_ROTATE_BYTES="${NC_LOG_ROTATE_BYTES:-5242880}"
 
 START_EPOCH=0
@@ -210,9 +211,41 @@ except Exception:
 PY
 }
 
+# A rotina pode acordar a máquina ANTES da rede. Em 2026-12-04 05:01 o preflight acusou
+# "gh não autenticado" + "site não respondeu" e os DOIS checks dependem de rede — `gh auth status`
+# valida o token contra a API, então sem rede ele reporta não autenticado. Esperar aqui evita perder
+# a coleta do dia: a guarda de frescura não repete a run e o próximo disparo só no dia seguinte.
+# NC_NET_WAIT=0 desliga a espera (volta ao comportamento antigo: falha na hora).
+network_ready() {
+    curl -fsS --max-time 10 "$SITE_META" >/dev/null 2>&1 || return 1
+    "$GH" auth status >/dev/null 2>&1 || return 1
+    return 0
+}
+
+wait_for_network() {
+    local waited=0
+    [ "${NET_WAIT:-0}" -gt 0 ] || return 0
+    if network_ready; then
+        return 0
+    fi
+    log "rede ainda não pronta — aguardando até ${NET_WAIT}s"
+    while [ "$waited" -lt "$NET_WAIT" ]; do
+        sleep 10
+        waited=$((waited + 10))
+        if network_ready; then
+            log "rede pronta após ${waited}s"
+            return 0
+        fi
+        if [ $((waited % 60)) -eq 0 ]; then
+            log "  … ainda sem rede (${waited}s/${NET_WAIT}s)"
+        fi
+    done
+    return 1
+}
+
 preflight() {
     local fail=0 avail
-    log "preflight: projeto, TCC, node, gh, site, banco, chaves, espaço"
+    log "preflight: projeto, TCC, node, rede, gh, site, banco, chaves, espaço"
     if [ ! -d "$PROJECT" ]; then
         log "  ✗ projeto ausente: $PROJECT"
         fail=1
@@ -226,6 +259,11 @@ preflight() {
         fail=1
     elif ! "$NODE" -e 'const fs=require("fs");process.exit(fs.readFileSync(process.argv[1],"utf8").length>0?0:1)' "$PROJECT/package.json" >/dev/null 2>&1; then
         log "  ✗ node não consegue ler o projeto (TCC/FDA?)"
+        fail=1
+    fi
+    # `preflight --wait-net` (só no cmd_run): espera a rede ANTES dos checks que dependem dela.
+    if [ "${1:-}" = "--wait-net" ] && ! wait_for_network; then
+        log "  ✗ rede indisponível após ${NET_WAIT}s"
         fail=1
     fi
     if ! command -v "$GH" >/dev/null 2>&1; then
@@ -452,7 +490,7 @@ cmd_run() {
         "ended_at=" "ended_epoch=" "exit_code=" "mail=" "log=$LOG" "site_url=$SITE_URL"
     log "=== rotina diária iniciada (pid $$, force=$force) ==="
 
-    preflight || { FAIL_STAGE="preflight"; finish_fail 1; }
+    preflight --wait-net || { FAIL_STAGE="preflight"; finish_fail 1; }
 
     TOTAL_BEFORE=$(db_count)
     OPENROUTER_REMAINING=$(openrouter_remaining)

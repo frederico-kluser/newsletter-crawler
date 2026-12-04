@@ -823,6 +823,18 @@
 .card:hover::after {
   opacity: 1;
 }
+
+/* ---- card NOVO (últimas 48 h do acervo — lib/freshness.js) ----
+   O anel de acento entra como box-shadow, a MESMA técnica da borda padrão do card (--shadow-1 já é
+   `0 0 0 1px …`), para acompanhar o border-radius sem `border` (que engordaria o layout) e sem
+   duplicar a hairline. No hover o ::after troca o anel fraco por um cheio. */
+.card[data-new] {
+  background: color-mix(in oklab, var(--accent) 4.5%, var(--card-bg));
+  box-shadow: 0 0 0 1.5px color-mix(in oklab, var(--accent) 62%, transparent), var(--card-shadow);
+}
+.card[data-new]::after {
+  box-shadow: 0 0 0 1.5px var(--accent), var(--card-shadow-hover);
+}
 .card-hit {
   display: flex;
   flex-direction: column;
@@ -953,6 +965,19 @@
 .badge[data-kind='release'] {
   background: color-mix(in oklab, var(--ok) 14%, var(--bg-raised));
   color: var(--ok);
+}
+.badge-new {
+  background: var(--accent);
+  color: var(--on-accent);
+  letter-spacing: 0.1em;
+}
+.badge-new::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  margin-right: 5px;
+  border-radius: 50%;
+  background: currentColor;
 }
 .badge-ai[data-relation='direct'] {
   background: color-mix(in oklab, var(--ai) 15%, var(--bg-raised));

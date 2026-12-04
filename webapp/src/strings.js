@@ -153,6 +153,9 @@ const pt = {
   pillSince: (d) => `desde ${d}`,
   pillUntil: (d) => `até ${d}`,
   loadMore: 'Carregar mais',
+  // selo das notícias das últimas 48 h do acervo (ver lib/freshness.js)
+  newLabel: 'NOVO',
+  newHint: 'Publicado nas últimas 48 h do acervo',
   emptyBase: 'O acervo está vazio — rode `ncrawl export --format web` para gerar os dados.',
   emptyFiltered: 'Nada por aqui com esses filtros.',
   loadError: 'Não deu para carregar o acervo.',
@@ -470,6 +473,9 @@ const en = {
   pillSince: (d) => `since ${d}`,
   pillUntil: (d) => `until ${d}`,
   loadMore: 'Load more',
+  // badge for the archive's last 48 h (see lib/freshness.js)
+  newLabel: 'NEW',
+  newHint: 'Published in the archive\'s last 48 h',
   emptyBase: 'The archive is empty — run `ncrawl export --format web` to generate the data.',
   emptyFiltered: 'Nothing here with these filters.',
   loadError: 'Could not load the archive.',

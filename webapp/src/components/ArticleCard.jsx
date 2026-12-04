@@ -58,6 +58,7 @@ export default function ArticleCard({
   onOpen,
   entryDelay = 0,
   relation = null,
+  isNew = false,
   favorite = false,
   onToggleFavorite = null,
 }) {
@@ -79,6 +80,7 @@ export default function ArticleCard({
         layout
         data-article-id={a.id}
         data-kind={kind}
+        data-new={isNew || undefined}
         className="card"
         data-playing={isCurrent || undefined}
         initial={{ opacity: 0, y: 14, scale: 0.985 }}
@@ -144,6 +146,11 @@ export default function ArticleCard({
             <span className="badge" data-kind={kind}>
               {KIND_LABEL[kind] || kind}
             </span>
+            {isNew && (
+              <span className="badge badge-new" title={STR.newHint}>
+                {STR.newLabel}
+              </span>
+            )}
             {relation && (
               <span className="badge badge-ai" data-relation={relation}>
                 {relation === 'direct' ? STR.aiRelationDirect : STR.aiRelationSimilar}

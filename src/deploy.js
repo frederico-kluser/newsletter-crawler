@@ -322,6 +322,10 @@ export async function mergePullRequest(prRef, ghFn = gh, {
     );
   }
   const deadline = Date.now() + waitMs;
+  const timeoutError = () => new DeployError(
+    `o PR ${ref} não foi mesclado em ${Math.round(waitMs / 60_000)} min (CI/ruleset sem conclusão).`,
+    `veja "gh pr checks ${ref}"; complete à mão com "gh pr merge ${ref} --squash".`,
+  );
   let autoTried = false;
   let autoOn = false;
   for (;;) {
@@ -335,6 +339,22 @@ export async function mergePullRequest(prRef, ghFn = gh, {
       }
       const msg = String(mergeErr?.message || mergeErr || '');
       if (/already merged/i.test(msg)) return true;
+      // O ruleset exige a head ATUALIZADA com a main: outra publicação pode entrar entre a
+      // criação do PR e o merge. `gh pr update-branch` mescla a main na branch e o retry
+      // seguinte conclui (o CI re-roda por cima do commit novo).
+      if (/not up to date with the base branch/i.test(msg)) {
+        try {
+          ghFn(['pr', 'update-branch', ref]);
+        } catch (e) {
+          throw new DeployError(
+            `não consegui atualizar a branch do PR ${ref} com a main: ${String(e?.message || e).split('\n')[0]}`,
+            `atualize à mão ("gh pr update-branch ${ref}" ou git pull) e repita o deploy; pode haver conflito com a main.`,
+          );
+        }
+        if (Date.now() >= deadline) throw timeoutError();
+        await new Promise((r) => { setTimeout(r, pollMs); });
+        continue;
+      }
       // Só a corrida com o ruleset justifica auto-merge; outro erro (conflito, permissão) é
       // definitivo — falha agora com o motivo real em vez de esperar 10 min à toa.
       if (!/policy prohibits the merge|Required status check/i.test(msg)) {
@@ -374,10 +394,7 @@ export async function mergePullRequest(prRef, ghFn = gh, {
       );
     }
     if (Date.now() >= deadline) {
-      throw new DeployError(
-        `o PR ${ref} não foi mesclado em ${Math.round(waitMs / 60_000)} min (CI/ruleset sem conclusão).`,
-        `veja "gh pr checks ${ref}"; complete à mão com "gh pr merge ${ref} --squash".`,
-      );
+      throw timeoutError();
     }
     await new Promise((r) => { setTimeout(r, pollMs); });
   }

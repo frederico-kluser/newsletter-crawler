@@ -264,3 +264,21 @@ test('mergePullRequest: erro definitivo do gh (conflito) falha na hora, sem auto
   );
   assert.ok(!gh.calls.includes('pr merge 7 --squash --auto'), 'conflito não é corrida de CI');
 });
+
+test('mergePullRequest: head atrasada → gh pr update-branch e mescla no retry', async () => {
+  let tries = 0;
+  const gh = mkGh({
+    'pr view 7 --json statusCheckRollup': OK_ROLLUP,
+    'pr merge 7 --squash --delete-branch': () => {
+      tries += 1;
+      if (tries === 1) {
+        throw new Error('X Pull request #7 is not mergeable: the head branch is not up to date with the base branch.');
+      }
+      return '';
+    },
+    'pr update-branch 7': '',
+  });
+  assert.equal(await mergePullRequest(7, gh, { pollMs: 1, waitMs: 500 }), true);
+  assert.ok(gh.calls.includes('pr update-branch 7'), 'atualizou a branch antes de mesclar');
+  assert.equal(tries, 2, 'merge direto tentado de novo depois do update-branch');
+});

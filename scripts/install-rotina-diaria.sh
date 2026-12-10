@@ -2,11 +2,13 @@
 # =============================================================================
 # install-rotina-diaria.sh — instala/remove a rotina diária no launchd do Mac
 # =============================================================================
-# O job com.nc.daily-crawl corre às 05:00 (hora local) como minim1. Como um job
-# de launchd direto NÃO lê /Volumes/Ext2TB (TCC de volume removível), o job abre
-# uma sessão SSH local com a chave ~/.ssh/nc-daily_ed25519; o authorized_keys
-# dessa chave tem forced command + restrict + from=127.0.0.1,::1. A sessão SSH
-# herda a Full Disk Access do sshd-keygen-wrapper.
+# O job com.nc.daily-crawl corre às 05:00 (hora local) como minim1, com
+# RETENTATIVAS às 09:00 e 15:00 — a guarda de frescura de 12 h salta as
+# retentativas quando a run do dia já terminou OK. Como um job de launchd direto
+# NÃO lê /Volumes/Ext2TB (TCC de volume removível), o job abre uma sessão SSH
+# local com a chave ~/.ssh/nc-daily_ed25519; o authorized_keys dessa chave tem
+# forced command + restrict + from=127.0.0.1,::1. A sessão SSH herda a Full Disk
+# Access do sshd-keygen-wrapper.
 #
 # Uso:
 #   scripts/install-rotina-diaria.sh install     # instala (precisa de sudo -n)
@@ -103,12 +105,26 @@ write_plist() {
     </array>
 
     <key>StartCalendarInterval</key>
-    <dict>
-        <key>Hour</key>
-        <integer>5</integer>
-        <key>Minute</key>
-        <integer>0</integer>
-    </dict>
+    <array>
+        <dict>
+            <key>Hour</key>
+            <integer>5</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+        <dict>
+            <key>Hour</key>
+            <integer>9</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+        <dict>
+            <key>Hour</key>
+            <integer>15</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+    </array>
 
     <key>RunAtLoad</key>
     <true/>
@@ -149,7 +165,7 @@ do_install() {
     sudo launchctl bootout "system/$LABEL" 2>/dev/null || true
     sudo launchctl bootstrap system "$PLIST"
     sudo launchctl enable "system/$LABEL" 2>/dev/null || true
-    echo "instalado: $LABEL (05:00 local, RunAtLoad)"
+    echo "instalado: $LABEL (05:00/09:00/15:00 local, RunAtLoad; retentativas saltam se a run do dia já está fresca)"
     echo "log do launchd: $LAUNCH_LOG"
     echo "status: $ROTINA status"
     echo
@@ -169,7 +185,7 @@ do_check() {
     if [ -f "$PLIST" ]; then
         if plutil -lint "$PLIST" >/dev/null 2>&1; then echo "✓ plist válido"; else echo "✗ plist inválido"; ok=0; fi
         echo "-- agendamento --"
-        plutil -p "$PLIST" | grep -A4 'StartCalendarInterval' || true
+        plutil -p "$PLIST" | grep -A14 'StartCalendarInterval' || true
     else
         echo "✗ plist ausente"
         ok=0

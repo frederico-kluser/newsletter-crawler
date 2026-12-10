@@ -289,6 +289,117 @@ export async function waitForChecks(prRef, ghFn = gh, {
   }
 }
 
+// Conclusões que significam CI VERMELHO — usadas p/ abortar cedo (sem esperar o teto de 10 min)
+// quando o rollup do PR já mostra que um teste falhou.
+const CHECK_FAILED = new Set(['FAILURE', 'ERROR', 'CANCELLED', 'TIMED_OUT', 'ACTION_REQUIRED']);
+
+/** Algum check do rollup falhou? (lê `conclusion` de check run e `state` de status context) */
+export function rollupHasFailure(rollup) {
+  return (rollup || []).some((c) => CHECK_FAILED.has(String(c.conclusion || c.state || '').toUpperCase()));
+}
+
+/**
+ * Mescla o PR do deploy SEM depender de o CI ficar visível a tempo. O caminho feliz é o merge
+ * direto logo após o `waitForChecks`; se o ruleset ainda bloquear (checks pendentes ou rollup
+ * vazio), habilita o AUTO-MERGE: o GitHub espera o `tests-ok` e mescla sozinho. Sem auto-merge
+ * no repositório, volta a tentar o merge direto a cada poll até o teto.
+ *
+ * Incidente 2026-12-07: o `waitForChecks` devolveu um rollup VAZIO ao fim do `registerMs` (90 s)
+ * e o merge direto foi tentado com o `tests-ok` ainda a correr; o gh recusou ("base branch policy
+ * prohibits the merge"), o deploy abortou e o repo FICOU na branch deploy/data-*. O preflight da
+ * rotina passou a falhar TODOS os dias seguintes ("repo não está na main") e o site parou de
+ * atualizar por 3 dias. O auto-merge elimina essa corrida.
+ */
+export async function mergePullRequest(prRef, ghFn = gh, {
+  pollMs = 5000, waitMs = 10 * 60_000, checksMs = 15 * 60_000,
+} = {}) {
+  const ref = String(prRef);
+  const rollup = await waitForChecks(ref, ghFn, { waitMs: checksMs });
+  if (rollupHasFailure(rollup)) {
+    throw new DeployError(
+      `CI vermelho no PR ${ref} — deploy abortado sem publicar o snapshot.`,
+      `veja "gh pr checks ${ref}" e corrija; a rotina volta sozinha na próxima execução.`,
+    );
+  }
+  const deadline = Date.now() + waitMs;
+  const timeoutError = () => new DeployError(
+    `o PR ${ref} não foi mesclado em ${Math.round(waitMs / 60_000)} min (CI/ruleset sem conclusão).`,
+    `veja "gh pr checks ${ref}"; complete à mão com "gh pr merge ${ref} --squash".`,
+  );
+  let autoTried = false;
+  let autoOn = false;
+  for (;;) {
+    if (!autoOn) {
+      let mergeErr = null;
+      try {
+        ghFn(['pr', 'merge', ref, '--squash', '--delete-branch']);
+        return true;
+      } catch (e) {
+        mergeErr = e;
+      }
+      const msg = String(mergeErr?.message || mergeErr || '');
+      if (/already merged/i.test(msg)) return true;
+      // O ruleset exige a head ATUALIZADA com a main: outra publicação pode entrar entre a
+      // criação do PR e o merge. `gh pr update-branch` mescla a main na branch e o retry
+      // seguinte conclui (o CI re-roda por cima do commit novo).
+      if (/not up to date with the base branch/i.test(msg)) {
+        try {
+          ghFn(['pr', 'update-branch', ref]);
+        } catch (e) {
+          throw new DeployError(
+            `não consegui atualizar a branch do PR ${ref} com a main: ${String(e?.message || e).split('\n')[0]}`,
+            `atualize à mão ("gh pr update-branch ${ref}" ou git pull) e repita o deploy; pode haver conflito com a main.`,
+          );
+        }
+        if (Date.now() >= deadline) throw timeoutError();
+        await new Promise((r) => { setTimeout(r, pollMs); });
+        continue;
+      }
+      // Só a corrida com o ruleset justifica auto-merge; outro erro (conflito, permissão) é
+      // definitivo — falha agora com o motivo real em vez de esperar 10 min à toa.
+      if (!/policy prohibits the merge|Required status check/i.test(msg)) {
+        throw new DeployError(
+          `gh pr merge recusou o PR ${ref}: ${msg.split('\n')[0]}`,
+          `veja "gh pr view ${ref}" e "gh pr checks ${ref}".`,
+        );
+      }
+      if (!autoTried) {
+        autoTried = true;
+        try {
+          ghFn(['pr', 'merge', ref, '--squash', '--auto']);
+          autoOn = true;
+          log('merge imediato ainda bloqueado pelo ruleset — auto-merge habilitado (o GitHub mescla quando o tests-ok passar)…');
+        } catch (e) {
+          log(`auto-merge indisponível (${String(e?.message || e).split('\n')[0]}) — tentando o merge direto a cada ${Math.round(pollMs / 1000)}s…`);
+        }
+      }
+    }
+    // Encerra cedo em CI vermelho/PR fechado em vez de esperar o teto.
+    let view = null;
+    try {
+      const raw = ghFn(['pr', 'view', ref, '--json', 'state,statusCheckRollup'], { allowFail: true });
+      if (raw != null) view = JSON.parse(raw);
+    } catch { /* sem visibilidade: decide a tentativa/merge seguinte */ }
+    if (view?.state === 'MERGED') return true;
+    if (view?.state === 'CLOSED') {
+      throw new DeployError(
+        `o PR ${ref} foi FECHADO sem merge — o snapshot não foi publicado.`,
+        'veja o PR; repita o deploy (ncrawl deploy) depois de resolver.',
+      );
+    }
+    if (rollupHasFailure(view?.statusCheckRollup)) {
+      throw new DeployError(
+        `CI vermelho no PR ${ref} — deploy abortado sem publicar o snapshot.`,
+        `veja "gh pr checks ${ref}" e corrija; a rotina volta sozinha na próxima execução.`,
+      );
+    }
+    if (Date.now() >= deadline) {
+      throw timeoutError();
+    }
+    await new Promise((r) => { setTimeout(r, pollMs); });
+  }
+}
+
 // Conteúdo de um arquivo no HEAD (null se não existe lá — primeiro commit do snapshot).
 // `run` é o executor de git (o real, ou a costura de teste — ver runDeploy).
 function showHead(run, rel) {
@@ -648,10 +759,14 @@ export async function runDeploy(flags = {}, deps = {}) {
     // falha e o deploy abortava a meio (medido em 2026-10-23). Espera pelo rollup e só então
     // faz o squash — o comando só regressa com o merge feito (ou com erro claro).
     log('a aguardar os checks do CI (ruleset exige tests-ok)…');
-    await waitForChecks(prNum || deployBranch, runGh);
-    runGh(prNum
-      ? ['pr', 'merge', prNum, '--squash', '--delete-branch']
-      : ['pr', 'merge', deployBranch, '--squash', '--delete-branch']);
+    if (prNum) {
+      // Auto-merge de segurança: se o ruleset ainda bloquear o merge direto (checks pendentes /
+      // rollup ilegível), o GitHub espera o `tests-ok` e mescla sozinho — ver mergePullRequest.
+      await mergePullRequest(prNum, runGh);
+    } else {
+      await waitForChecks(deployBranch, runGh);
+      runGh(['pr', 'merge', deployBranch, '--squash', '--delete-branch']);
+    }
     sha = (prNum && runGh(['api', `repos/{owner}/{repo}/pulls/${prNum}`, '--jq', '.merge_commit_sha'], { allowFail: true })) || sha;
     log(`PR squash-merged ✓ — a Vercel constrói ${String(sha).slice(0, 7)} na ${branch}.`);
   } catch (e) {
@@ -679,6 +794,11 @@ export async function runDeploy(flags = {}, deps = {}) {
   } else {
     log(`${branch} local em dia com o origin ✓`);
   }
+
+  // Limpeza da branch efémera: o merge direto usa `--delete-branch`, mas o caminho do AUTO-MERGE
+  // não apaga a branch remota (e a local sempre fica). Fail-open: já apagada = ok.
+  run(['branch', '-D', deployBranch], { allowFail: true });
+  runGh(['api', '-X', 'DELETE', `repos/{owner}/{repo}/git/refs/heads/${deployBranch}`], { allowFail: true });
 
   // 10. O alvo do polling é o generatedAt DO HEAD (o que a Vercel vai construir) — não o da árvore
   //     de trabalho, que pode ter sido bumpado sem commit.

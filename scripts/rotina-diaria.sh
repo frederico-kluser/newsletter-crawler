@@ -281,9 +281,27 @@ preflight() {
         log "  ✗ site não respondeu: $SITE_META"
         fail=1
     fi
-    if [ "$(git -C "$PROJECT" branch --show-current 2>/dev/null)" != "main" ]; then
-        log "  ✗ repo não está na main"
-        fail=1
+    # AUTOCURA (incidente 2026-12-07→10): um deploy que morre DEPOIS de commitar o snapshot deixa o
+    # repo na branch efémera deploy/data-*; o preflight antigo só acusava "repo não está na main" e a
+    # rotina morria TODOS os dias sem coletar (o site ficou 3 dias parado). A árvore da rotina é
+    # sempre limpa (crawl/finish/deploy), então devolver o repo à main é seguro e idempotente.
+    local cur_branch
+    cur_branch=$(git -C "$PROJECT" branch --show-current 2>/dev/null)
+    if [ "$cur_branch" != "main" ]; then
+        if [ -n "$cur_branch" ] && [ "${cur_branch#deploy/data-}" != "$cur_branch" ] \
+           && [ -z "$(git -C "$PROJECT" status --porcelain 2>/dev/null)" ]; then
+            log "  ! repo na branch $cur_branch (deploy anterior não mesclado) — autocura: voltando para a main"
+            if git -C "$PROJECT" switch main >/dev/null 2>&1 \
+               && git -C "$PROJECT" pull --ff-only >/dev/null 2>&1; then
+                log "  ✓ autocura ok: repo na main ($(git -C "$PROJECT" rev-parse --short HEAD 2>/dev/null))"
+            else
+                log "  ✗ autocura falhou (branch $cur_branch) — deixe o repo na main (git switch main && git pull --ff-only)"
+                fail=1
+            fi
+        else
+            log "  ✗ repo não está na main (branch ${cur_branch:-detached})"
+            fail=1
+        fi
     fi
     if [ ! -f "$PROJECT/webapp/package-lock.json" ]; then
         log "  ✗ webapp/package-lock.json ausente"

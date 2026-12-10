@@ -1,12 +1,15 @@
 # Rotina diária — newsletter-crawler no Mac mini
 
-**Estado (2026-11-26):** instalada. Site de produção: <https://frederico-kluser.github.io/>.
-O projeto Vercel antigo foi deletado (a URL antiga responde 404); o site novo vive no GitHub Pages.
+**Estado (2026-12-10):** instalada e autocurável (ver “Autocura, auto-merge e retentativas” abaixo).
+Site de produção: <https://frederico-kluser.github.io/>. O projeto Vercel antigo foi deletado
+(a URL antiga responde 404); o site novo vive no GitHub Pages.
 
 ## O que acontece
 
 Todo dia às **05:00 (America/Sao_Paulo)** o LaunchDaemon `com.nc.daily-crawl` abre uma
-sessão SSH local e executa `scripts/rotina-diaria.sh run`:
+sessão SSH local e executa `scripts/rotina-diaria.sh run` (com **retentativas às 09:00 e 15:00**
+caso a run do dia não tenha concluído; a guarda de frescura de 12 h salta as retentativas quando
+ela já correu OK):
 
 1. **Coleta** — `crawl --since 2026-01-01` em todas as fontes (incremental: dedup por URL +
    cursor por fonte; só notícias novas, nunca sobrescreve o acervo).
@@ -20,6 +23,27 @@ sessão SSH local e executa `scripts/rotina-diaria.sh run`:
 O `RunAtLoad` cobre reboot/queda de energia; a **guarda de frescura de 12 h** evita repetir a
 coleta se o job já correu. O lock é o **mesmo** do comando manual (`mkdir` + PID), então a rotina
 e `npm run atualizar` nunca se sobrepõem.
+
+## Autocura, auto-merge e retentativas (incidente 2026-12-07→10)
+
+Em 07/12 a run coletou e exportou (22 106 artigos) e abriu o PR #45, mas o `gh pr merge` foi
+tentado enquanto o `tests-ok` ainda corria (o `waitForChecks` devolveu um rollup vazio ao fim do
+`registerMs` de 90 s). O GitHub recusou (“base branch policy prohibits the merge”) e o deploy
+abortou deixando o repo na branch `deploy/data-2026-12-07T08-06-34`. O preflight passou a acusar
+“repo não está na main” e a rotina morreu às 05:00 de 08, 09 e 10/12 — o site ficou **3 dias** no
+snapshot de 06/12 (em 10/12 o dono pediu a recuperação e a correção). O que foi instalado:
+
+1. **Auto-merge no deploy** (`mergePullRequest` em `src/deploy.js`): se o merge direto for recusado
+   pelo ruleset, habilita `gh pr merge --auto` e espera o PR virar `MERGED` (aborta cedo em CI
+   vermelho; teto de 10 min). É o SERVIDOR que espera o `tests-ok` — sem corrida no cliente.
+2. **Autocura no preflight** (`scripts/rotina-diaria.sh`): se o repo estiver numa branch
+   `deploy/data-*` com a árvore limpa, volta para a `main` (`switch` + `pull --ff-only`) e a
+   coleta do dia continua, em vez de morrer.
+3. **Retentativas** no LaunchDaemon: 05:00, 09:00 e 15:00 (a guarda de frescura de 12 h salta as
+   retentativas quando a run do dia já terminou OK).
+
+O PR #45 foi mesclado à mão em 10/12 (`gh pr merge 45 --squash`) e o Pages publicou o snapshot;
+em seguida a rotina rodou com `--force` e publicou o acervo do dia.
 
 ## Porque SSH local (e não o script direto no launchd)
 
@@ -129,6 +153,9 @@ chega pelo canal local/e-mail.
 - **`lock ocupado`:** há uma run manual/da rotina a correr. O PID morto é assumido
   automaticamente; se for um falso positivo após reboot, remova
   `~/.local/state/newsletter-crawler/coletar-e-publicar.lock`.
+- **Rotina falhou no deploy e o repo ficou numa branch `deploy/data-*`:** desde 10/12 o preflight
+  se **autocura** na execução seguinte (volta à `main` e coleta); o PR antigo pode ser
+  mesclado/fechado à mão. `bash scripts/rotina-diaria.sh run --force` recupera na hora.
 - **Site atrasado:** veja o run em
   <https://github.com/frederico-kluser/frederico-kluser.github.io/actions>; a rotina faz polling
   de 15 min. O workflow também tem `workflow_dispatch` e um agendamento diário de segurança.

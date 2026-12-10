@@ -9,6 +9,27 @@
 
 ---
 
+## 2026-12-10 — A rotina parou 3 dias: corrida do CI deixou o repo numa branch de deploy
+
+- **Contexto:** às 05:00 de 08, 09 e 10/12 a rotina falhava no preflight com “repo não está na
+  main”. O site ficou congelado no snapshot de 06/12 (22 084 artigos) enquanto o banco já tinha
+  22 106.
+- **Causa raiz:** a run de 07/12 coletou e exportou normal (22 106 artigos) e abriu o PR #45; o
+  `waitForChecks` devolveu um rollup VAZIO depois do `registerMs` (90 s) e o `gh pr merge` foi
+  tentado com o `tests-ok` ainda a correr. O GitHub recusou (“base branch policy prohibits the
+  merge”) e o deploy abortou deixando o repo na branch `deploy/data-2026-12-07T08-06-34`. O
+  preflight só sabia acusar “repo não está na main” e morria antes de coletar — todo dia, sem
+  autocura e sem ninguém para ver o alerta local (e-mail nunca foi configurado).
+- **Decisão/correção (2026-12-10):** (1) `mergePullRequest` em `src/deploy.js` — quando o merge
+  direto é recusado pelo ruleset, habilita AUTO-MERGE (`gh pr merge --auto`) e espera o PR virar
+  `MERGED` (detecção precoce de CI vermelho, teto de 10 min); (2) autocura no preflight do
+  `scripts/rotina-diaria.sh`: repo numa branch `deploy/data-*` com árvore limpa volta para a
+  `main` (switch + pull --ff-only) e a coleta do dia acontece; (3) LaunchDaemon com retentativas
+  às 09:00 e 15:00 (a guarda de frescura de 12 h salta se a run do dia já concluiu OK).
+- **Lição:** esperar pelo CI no cliente é uma corrida; o servidor (auto-merge) é a fonte de
+  verdade do ruleset. E nenhum estado deixado por uma run que falhou pode ser fatal para a
+  próxima — o preflight precisa saber SE RECUPERAR, não só diagnosticar.
+
 ## 2026-11-26 — Rotina diária no Mac mini + produção no GitHub Pages
 
 - **Contexto:** o dono pediu explicitamente uma rotina diária (madrugada) que colete as notícias,

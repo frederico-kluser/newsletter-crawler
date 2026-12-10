@@ -11,7 +11,9 @@ import os from 'node:os';
 // CONTRATO DE ISOLAMENTO: NC_HOME tmp ANTES do 1º import que alcança config.js/db.js.
 process.env.NC_HOME = mkdtempSync(path.join(os.tmpdir(), 'nc-deploy-pr-'));
 after(() => rmSync(process.env.NC_HOME, { recursive: true, force: true }));
-const { runDeploy, deployBranchName, DeployError } = await import('../src/deploy.js');
+const {
+  runDeploy, deployBranchName, waitForChecks, mergePullRequest, rollupHasFailure, DeployError,
+} = await import('../src/deploy.js');
 
 const META = (generatedAt, articles) =>
   JSON.stringify({ schemaVersion: 1, generatedAt, totals: { articles } }, null, 1) + '\n';
@@ -48,6 +50,7 @@ const HANDLERS_PADRAO = [
   [/^rev-parse --short HEAD$/, 'abc1234'],
   [/^push --no-verify origin HEAD:refs\/heads\/deploy\//, ''],
   [/^rev-parse HEAD$/, 'abc1234def'],
+  [/^branch -D deploy\//, ''],
   [/^switch main$/, ''],
   [/^merge --ff-only origin\/main$/, 'Fast-forward'],
 ];
@@ -136,4 +139,146 @@ test('runDeploy: sem gh CLI aborta ANTES de exportar', async () => {
   );
   assert.equal(exported, false, 'nada foi exportado/escrito antes do gate do gh');
   assert.ok(!calls.some((a) => a[0] === 'commit'), 'nenhum commit criado');
+});
+
+// ---- mergePullRequest: a corrida do CI que travou a rotina em 2026-12-07 ----
+
+const OK_ROLLUP = JSON.stringify({
+  statusCheckRollup: [{ conclusion: 'SUCCESS' }, { state: 'SUCCESS' }],
+});
+const ABERTO_OK = JSON.stringify({ state: 'OPEN', statusCheckRollup: [{ conclusion: 'SUCCESS' }] });
+const POLICY = 'X Pull request x/y#7 is not mergeable: the base branch policy prohibits the merge.\n' +
+  'To have the pull request merged after all the requirements have been met, add the `--auto` flag.';
+
+/** gh roteirizado por argv EXATO (valor pode ser função, p/ sequência). */
+function mkGh(handlers) {
+  const calls = [];
+  const run = (args, opts = {}) => {
+    const key = args.join(' ');
+    calls.push(key);
+    const h = handlers[key];
+    if (typeof h === 'function') return h(args);
+    if (h !== undefined) return h;
+    if (opts.allowFail) return null;
+    throw new Error(`chamada de gh inesperada no teste: ${key}`);
+  };
+  run.calls = calls;
+  return run;
+}
+
+test('rollupHasFailure: só conclusões de falha contam', () => {
+  assert.equal(rollupHasFailure([{ conclusion: 'SUCCESS' }, { state: 'SUCCESS' }]), false);
+  assert.equal(rollupHasFailure([{ conclusion: 'FAILURE' }]), true);
+  assert.equal(rollupHasFailure([{ state: 'ERROR' }]), true);
+  assert.equal(rollupHasFailure([]), false);
+  assert.equal(rollupHasFailure(null), false);
+});
+
+test('waitForChecks: rollup vazio desiste no registerMs (a corrida de 2026-12-07)', async () => {
+  const gh = mkGh({ 'pr view 7 --json statusCheckRollup': JSON.stringify({ statusCheckRollup: [] }) });
+  const t0 = Date.now();
+  const rollup = await waitForChecks(7, gh, { pollMs: 5, registerMs: 20, waitMs: 2000 });
+  assert.deepEqual(rollup, [], 'sem visibilidade dos checks, devolve vazio (e o merge decide)');
+  assert.ok(Date.now() - t0 >= 15, 'esperou o registerMs antes de desistir');
+});
+
+test('mergePullRequest: caminho feliz mescla direto (squash + delete-branch)', async () => {
+  const gh = mkGh({
+    'pr view 7 --json statusCheckRollup': OK_ROLLUP,
+    'pr merge 7 --squash --delete-branch': '',
+  });
+  assert.equal(await mergePullRequest(7, gh, { pollMs: 1, waitMs: 100 }), true);
+  assert.ok(!gh.calls.includes('pr merge 7 --squash --auto'), 'não precisou de auto-merge');
+});
+
+test('mergePullRequest: ruleset ainda bloqueia → auto-merge e espera o MERGED', async () => {
+  const gh = mkGh({
+    // O cenário REAL de 07/12: o rollup local já se diz terminal, mas o merge é recusado pelo
+    // ruleset porque o tests-ok (pós-test) ainda não reportou. O auto-merge fecha a janela.
+    'pr view 7 --json statusCheckRollup': OK_ROLLUP,
+    'pr merge 7 --squash --delete-branch': () => { throw new Error(POLICY); },
+    'pr merge 7 --squash --auto': '',
+    'pr view 7 --json state,statusCheckRollup': JSON.stringify({ state: 'MERGED', statusCheckRollup: [] }),
+  });
+  assert.equal(await mergePullRequest(7, gh, { pollMs: 1, waitMs: 500 }), true);
+  assert.ok(gh.calls.includes('pr merge 7 --squash --auto'), 'habilitou o auto-merge');
+  assert.ok(gh.calls.includes('pr view 7 --json state,statusCheckRollup'), 'confirmou o MERGED');
+});
+
+test('mergePullRequest: auto-merge indisponível → volta a tentar o merge direto', async () => {
+  let tries = 0;
+  const gh = mkGh({
+    'pr view 7 --json statusCheckRollup': OK_ROLLUP,
+    'pr merge 7 --squash --delete-branch': () => {
+      tries += 1;
+      if (tries === 1) throw new Error(POLICY);
+      return '';
+    },
+    'pr merge 7 --squash --auto': () => { throw new Error('Auto merge is not allowed for this repository'); },
+    'pr view 7 --json state,statusCheckRollup': ABERTO_OK,
+  });
+  assert.equal(await mergePullRequest(7, gh, { pollMs: 1, waitMs: 500 }), true);
+  assert.equal(tries, 2, 'segunda tentativa do merge direto passou');
+});
+
+test('mergePullRequest: CI vermelho aborta cedo (sem esperar o teto)', async () => {
+  const gh = mkGh({
+    'pr view 7 --json statusCheckRollup': OK_ROLLUP,
+    'pr merge 7 --squash --delete-branch': () => { throw new Error(POLICY); },
+    'pr merge 7 --squash --auto': '',
+    'pr view 7 --json state,statusCheckRollup': JSON.stringify({
+      state: 'OPEN', statusCheckRollup: [{ conclusion: 'FAILURE' }],
+    }),
+  });
+  await assert.rejects(
+    () => mergePullRequest(7, gh, { pollMs: 1, waitMs: 60_000 }),
+    (e) => e instanceof DeployError && /CI vermelho/.test(e.message),
+  );
+});
+
+test('mergePullRequest: PR sem merge até o teto falha com hint acionável', async () => {
+  const gh = mkGh({
+    'pr view 7 --json statusCheckRollup': OK_ROLLUP,
+    'pr merge 7 --squash --delete-branch': () => { throw new Error(POLICY); },
+    'pr merge 7 --squash --auto': '',
+    'pr view 7 --json state,statusCheckRollup': ABERTO_OK,
+  });
+  await assert.rejects(
+    () => mergePullRequest(7, gh, { pollMs: 5, waitMs: 30 }),
+    (e) => e instanceof DeployError
+      && /não foi mesclado/.test(e.message)
+      && /gh pr checks 7/.test(e.hint),
+  );
+});
+
+test('mergePullRequest: erro definitivo do gh (conflito) falha na hora, sem auto-merge', async () => {
+  const gh = mkGh({
+    'pr view 7 --json statusCheckRollup': OK_ROLLUP,
+    'pr merge 7 --squash --delete-branch': () => {
+      throw new Error('Pull request is not mergeable: the merge commit cannot be cleanly created');
+    },
+  });
+  await assert.rejects(
+    () => mergePullRequest(7, gh, { pollMs: 1, waitMs: 1000 }),
+    (e) => e instanceof DeployError && /merge commit cannot be cleanly created/.test(e.message),
+  );
+  assert.ok(!gh.calls.includes('pr merge 7 --squash --auto'), 'conflito não é corrida de CI');
+});
+
+test('mergePullRequest: head atrasada → gh pr update-branch e mescla no retry', async () => {
+  let tries = 0;
+  const gh = mkGh({
+    'pr view 7 --json statusCheckRollup': OK_ROLLUP,
+    'pr merge 7 --squash --delete-branch': () => {
+      tries += 1;
+      if (tries === 1) {
+        throw new Error('X Pull request #7 is not mergeable: the head branch is not up to date with the base branch.');
+      }
+      return '';
+    },
+    'pr update-branch 7': '',
+  });
+  assert.equal(await mergePullRequest(7, gh, { pollMs: 1, waitMs: 500 }), true);
+  assert.ok(gh.calls.includes('pr update-branch 7'), 'atualizou a branch antes de mesclar');
+  assert.equal(tries, 2, 'merge direto tentado de novo depois do update-branch');
 });

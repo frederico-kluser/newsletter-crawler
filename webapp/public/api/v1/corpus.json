@@ -1,16 +1,16 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T15:24:59.769Z",
+ "generatedAt": "2026-12-13T19:55:50.697Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 22360,
-  "summaries": 22360,
-  "classified": 22360,
+  "articles": 22453,
+  "summaries": 22453,
+  "classified": 22453,
   "byKind": {
-   "news": 13385,
-   "tool": 5071,
-   "release": 3245,
+   "news": 13431,
+   "tool": 5073,
+   "release": 3290,
    "unknown": 659
   }
  },
@@ -32,7 +32,7 @@
   {
    "id": 8,
    "name": "This Week in Rust",
-   "count": 3905
+   "count": 3997
   },
   {
    "id": 2,
@@ -72,7 +72,7 @@
   {
    "id": 11,
    "name": "AI Weekly",
-   "count": 202
+   "count": 203
   }
  ],
  "facets": [
@@ -81,19 +81,19 @@
    "tags": [
     {
      "tag": "backend",
-     "count": 8028
+     "count": 8100
     },
     {
      "tag": "ai-general",
-     "count": 6582
+     "count": 6584
     },
     {
      "tag": "frontend",
-     "count": 3660
+     "count": 3662
     },
     {
      "tag": "llm-models",
-     "count": 2626
+     "count": 2628
     },
     {
      "tag": "nodejs",
@@ -109,7 +109,7 @@
     },
     {
      "tag": "python",
-     "count": 285
+     "count": 286
     }
    ]
   },
@@ -118,19 +118,19 @@
    "tags": [
     {
      "tag": "news",
-     "count": 2663
+     "count": 2667
     },
     {
      "tag": "tutorial",
-     "count": 2618
+     "count": 2623
     },
     {
      "tag": "release-announcement",
-     "count": 2234
+     "count": 2242
     },
     {
      "tag": "deep-dive",
-     "count": 2197
+     "count": 2209
     },
     {
      "tag": "product-launch",
@@ -138,23 +138,23 @@
     },
     {
      "tag": "announcement",
-     "count": 2073
+     "count": 2114
     },
     {
      "tag": "version-release",
-     "count": 1788
+     "count": 1790
     },
     {
      "tag": "analysis",
-     "count": 1776
+     "count": 1782
     },
     {
      "tag": "how-to",
-     "count": 1241
+     "count": 1242
     },
     {
      "tag": "tool-release",
-     "count": 1216
+     "count": 1217
     },
     {
      "tag": "guide",
@@ -162,31 +162,31 @@
     },
     {
      "tag": "tooling",
-     "count": 1163
+     "count": 1172
     },
     {
      "tag": "opinion",
-     "count": 1116
+     "count": 1119
     },
     {
      "tag": "library-release",
-     "count": 860
+     "count": 861
     },
     {
      "tag": "explainer",
-     "count": 845
+     "count": 850
     },
     {
      "tag": "showcase",
-     "count": 766
+     "count": 768
     },
     {
      "tag": "project-spotlight",
-     "count": 526
+     "count": 527
     },
     {
      "tag": "case-study",
-     "count": 399
+     "count": 401
     },
     {
      "tag": "getting-started",
@@ -194,7 +194,7 @@
     },
     {
      "tag": "best-practices",
-     "count": 325
+     "count": 327
     },
     {
      "tag": "commentary",
@@ -202,7 +202,7 @@
     },
     {
      "tag": "reference",
-     "count": 304
+     "count": 305
     },
     {
      "tag": "demo",
@@ -218,7 +218,7 @@
     },
     {
      "tag": "tips-and-tricks",
-     "count": 265
+     "count": 266
     },
     {
      "tag": "documentation",
@@ -242,11 +242,11 @@
     },
     {
      "tag": "performance-report",
-     "count": 172
+     "count": 176
     },
     {
      "tag": "video",
-     "count": 171
+     "count": 175
     },
     {
      "tag": "comparison",
@@ -257,16 +257,16 @@
      "count": 159
     },
     {
+     "tag": "retrospective",
+     "count": 134
+    },
+    {
      "tag": "vs-comparison",
      "count": 134
     },
     {
-     "tag": "retrospective",
-     "count": 132
-    },
-    {
      "tag": "talk",
-     "count": 130
+     "count": 131
     },
     {
      "tag": "curated-list",
@@ -278,7 +278,7 @@
     },
     {
      "tag": "conference-talk",
-     "count": 104
+     "count": 105
     },
     {
      "tag": "hot-take",
@@ -286,7 +286,7 @@
     },
     {
      "tag": "research-paper",
-     "count": 89
+     "count": 90
     },
     {
      "tag": "migration-guide",
@@ -301,12 +301,12 @@
      "count": 72
     },
     {
-     "tag": "podcast",
+     "tag": "api-reference",
      "count": 67
     },
     {
-     "tag": "api-reference",
-     "count": 65
+     "tag": "podcast",
+     "count": 67
     },
     {
      "tag": "acquisition-news",
@@ -314,11 +314,11 @@
     },
     {
      "tag": "roadmap",
-     "count": 61
+     "count": 62
     },
     {
      "tag": "survey-results",
-     "count": 59
+     "count": 60
     },
     {
      "tag": "vulnerability-disclosure",
@@ -326,14 +326,14 @@
     },
     {
      "tag": "deprecation-notice",
-     "count": 53
-    },
-    {
-     "tag": "editorial",
-     "count": 43
+     "count": 54
     },
     {
      "tag": "state-of-the-ecosystem",
+     "count": 45
+    },
+    {
+     "tag": "editorial",
      "count": 43
     },
     {
@@ -362,7 +362,7 @@
     },
     {
      "tag": "year-in-review",
-     "count": 26
+     "count": 27
     },
     {
      "tag": "job-posting",
@@ -411,15 +411,15 @@
    "tags": [
     {
      "tag": "software-development",
-     "count": 8373
+     "count": 8450
+    },
+    {
+     "tag": "ai-agents",
+     "count": 2030
     },
     {
      "tag": "generative-ai",
      "count": 2030
-    },
-    {
-     "tag": "ai-agents",
-     "count": 2027
     },
     {
      "tag": "javascript",
@@ -427,19 +427,19 @@
     },
     {
      "tag": "system-design",
-     "count": 1397
+     "count": 1404
     },
     {
      "tag": "agentic-ai",
-     "count": 1300
+     "count": 1301
     },
     {
      "tag": "web-development",
-     "count": 1284
+     "count": 1287
     },
     {
      "tag": "llm-models",
-     "count": 1255
+     "count": 1256
     },
     {
      "tag": "ai-in-business",
@@ -447,7 +447,7 @@
     },
     {
      "tag": "performance-optimization",
-     "count": 1120
+     "count": 1137
     },
     {
      "tag": "nodejs",
@@ -483,11 +483,11 @@
     },
     {
      "tag": "databases",
-     "count": 653
+     "count": 656
     },
     {
      "tag": "ai-safety",
-     "count": 610
+     "count": 611
     },
     {
      "tag": "tool-calling",
@@ -519,27 +519,27 @@
     },
     {
      "tag": "automation",
-     "count": 437
+     "count": 438
     },
     {
      "tag": "ai-infrastructure",
      "count": 430
     },
     {
+     "tag": "cli-tools",
+     "count": 425
+    },
+    {
      "tag": "image-generation",
      "count": 425
     },
     {
-     "tag": "cli-tools",
-     "count": 421
-    },
-    {
      "tag": "package-management",
-     "count": 414
+     "count": 418
     },
     {
      "tag": "distributed-systems",
-     "count": 413
+     "count": 415
     },
     {
      "tag": "prompt-engineering",
@@ -551,15 +551,15 @@
     },
     {
      "tag": "html",
-     "count": 379
+     "count": 380
     },
     {
      "tag": "ai-policy",
-     "count": 357
+     "count": 358
     },
     {
      "tag": "ai-regulation",
-     "count": 354
+     "count": 355
     },
     {
      "tag": "mcp",
@@ -567,7 +567,7 @@
     },
     {
      "tag": "concurrency",
-     "count": 348
+     "count": 352
     },
     {
      "tag": "web-standards",
@@ -599,7 +599,7 @@
     },
     {
      "tag": "rest-api",
-     "count": 292
+     "count": 294
     },
     {
      "tag": "component-libraries",
@@ -614,19 +614,19 @@
      "count": 282
     },
     {
+     "tag": "api-design",
+     "count": 280
+    },
+    {
      "tag": "ai-funding",
      "count": 276
     },
     {
-     "tag": "api-design",
-     "count": 275
+     "tag": "ci-cd",
+     "count": 273
     },
     {
      "tag": "ai-startups",
-     "count": 271
-    },
-    {
-     "tag": "ci-cd",
      "count": 271
     },
     {
@@ -639,11 +639,11 @@
     },
     {
      "tag": "gpu",
-     "count": 250
+     "count": 252
     },
     {
      "tag": "model-capabilities",
-     "count": 249
+     "count": 250
     },
     {
      "tag": "agent-orchestration",
@@ -651,7 +651,7 @@
     },
     {
      "tag": "ai-benchmarks",
-     "count": 241
+     "count": 242
     },
     {
      "tag": "web-apis",
@@ -662,12 +662,16 @@
      "count": 238
     },
     {
+     "tag": "supply-chain-security",
+     "count": 236
+    },
+    {
      "tag": "database-access",
      "count": 235
     },
     {
-     "tag": "supply-chain-security",
-     "count": 234
+     "tag": "error-handling",
+     "count": 231
     },
     {
      "tag": "model-evaluation",
@@ -680,10 +684,6 @@
     {
      "tag": "model-training",
      "count": 227
-    },
-    {
-     "tag": "error-handling",
-     "count": 224
     },
     {
      "tag": "natural-language-processing",
@@ -699,7 +699,7 @@
     },
     {
      "tag": "data-analysis",
-     "count": 191
+     "count": 192
     },
     {
      "tag": "serialization",
@@ -723,7 +723,7 @@
     },
     {
      "tag": "query-optimization",
-     "count": 169
+     "count": 170
     },
     {
      "tag": "deep-learning",
@@ -782,20 +782,20 @@
      "count": 143
     },
     {
+     "tag": "profiling",
+     "count": 143
+    },
+    {
      "tag": "speech-to-text",
      "count": 143
     },
     {
+     "tag": "caching",
+     "count": 142
+    },
+    {
      "tag": "design-systems",
      "count": 142
-    },
-    {
-     "tag": "profiling",
-     "count": 142
-    },
-    {
-     "tag": "caching",
-     "count": 140
     },
     {
      "tag": "data-pipelines",
@@ -818,15 +818,23 @@
      "count": 131
     },
     {
+     "tag": "unit-testing",
+     "count": 131
+    },
+    {
      "tag": "bundling",
      "count": 130
     },
     {
-     "tag": "unit-testing",
-     "count": 130
+     "tag": "async-await",
+     "count": 126
     },
     {
      "tag": "docker",
+     "count": 126
+    },
+    {
+     "tag": "microservices",
      "count": 126
     },
     {
@@ -834,15 +842,7 @@
      "count": 125
     },
     {
-     "tag": "microservices",
-     "count": 125
-    },
-    {
      "tag": "ai-art",
-     "count": 124
-    },
-    {
-     "tag": "async-await",
      "count": 124
     },
     {
@@ -878,16 +878,16 @@
      "count": 114
     },
     {
+     "tag": "database-migrations",
+     "count": 114
+    },
+    {
      "tag": "react-native",
      "count": 114
     },
     {
-     "tag": "database-migrations",
-     "count": 113
-    },
-    {
      "tag": "deployment",
-     "count": 112
+     "count": 113
     },
     {
      "tag": "ssr",
@@ -899,6 +899,10 @@
     },
     {
      "tag": "dependency-management",
+     "count": 107
+    },
+    {
+     "tag": "encryption",
      "count": 106
     },
     {
@@ -910,12 +914,8 @@
      "count": 105
     },
     {
-     "tag": "encryption",
-     "count": 105
-    },
-    {
      "tag": "high-availability",
-     "count": 104
+     "count": 105
     },
     {
      "tag": "message-queues",
@@ -946,6 +946,10 @@
      "count": 93
     },
     {
+     "tag": "scalability",
+     "count": 93
+    },
+    {
      "tag": "react-hooks",
      "count": 92
     },
@@ -958,23 +962,19 @@
      "count": 91
     },
     {
-     "tag": "scalability",
-     "count": 91
+     "tag": "fault-tolerance",
+     "count": 85
     },
     {
      "tag": "guardrails",
      "count": 85
     },
     {
-     "tag": "fault-tolerance",
-     "count": 84
+     "tag": "transactions",
+     "count": 85
     },
     {
      "tag": "time-series",
-     "count": 84
-    },
-    {
-     "tag": "transactions",
      "count": 84
     },
     {
@@ -1019,10 +1019,14 @@
     },
     {
      "tag": "streams",
-     "count": 71
+     "count": 72
     },
     {
      "tag": "model-serving",
+     "count": 68
+    },
+    {
+     "tag": "threading",
      "count": 68
     },
     {
@@ -1035,10 +1039,6 @@
     },
     {
      "tag": "node-versions",
-     "count": 67
-    },
-    {
-     "tag": "threading",
      "count": 67
     },
     {
@@ -1130,6 +1130,10 @@
      "count": 59
     },
     {
+     "tag": "data-validation",
+     "count": 59
+    },
+    {
      "tag": "object-detection",
      "count": 59
     },
@@ -1139,10 +1143,6 @@
     },
     {
      "tag": "connection-pooling",
-     "count": 58
-    },
-    {
-     "tag": "data-validation",
      "count": 58
     },
     {
@@ -1274,15 +1274,19 @@
      "count": 43
     },
     {
+     "tag": "event-loop",
+     "count": 42
+    },
+    {
      "tag": "key-value-stores",
      "count": 42
     },
     {
-     "tag": "commonjs",
-     "count": 41
+     "tag": "workspaces",
+     "count": 42
     },
     {
-     "tag": "event-loop",
+     "tag": "commonjs",
      "count": 41
     },
     {
@@ -1298,8 +1302,8 @@
      "count": 41
     },
     {
-     "tag": "workspaces",
-     "count": 41
+     "tag": "background-jobs",
+     "count": 40
     },
     {
      "tag": "jsx",
@@ -1316,10 +1320,6 @@
     {
      "tag": "utility-first-css",
      "count": 40
-    },
-    {
-     "tag": "background-jobs",
-     "count": 39
     },
     {
      "tag": "custom-elements",
@@ -1426,19 +1426,19 @@
      "count": 33
     },
     {
+     "tag": "load-balancing",
+     "count": 33
+    },
+    {
+     "tag": "task-queues",
+     "count": 33
+    },
+    {
      "tag": "testing-react",
      "count": 33
     },
     {
      "tag": "component-testing",
-     "count": 32
-    },
-    {
-     "tag": "load-balancing",
-     "count": 32
-    },
-    {
-     "tag": "task-queues",
      "count": 32
     },
     {
@@ -1534,6 +1534,10 @@
      "count": 25
     },
     {
+     "tag": "cache-invalidation",
+     "count": 25
+    },
+    {
      "tag": "dark-mode",
      "count": 25
     },
@@ -1552,10 +1556,6 @@
     {
      "tag": "multilingual-models",
      "count": 25
-    },
-    {
-     "tag": "cache-invalidation",
-     "count": 24
     },
     {
      "tag": "evaluation",
@@ -1739,7 +1739,7 @@
     },
     {
      "tag": "domain-driven-design",
-     "count": 15
+     "count": 16
     },
     {
      "tag": "file-uploads",
@@ -1756,6 +1756,10 @@
     {
      "tag": "tokens-per-second",
      "count": 15
+    },
+    {
+     "tag": "child-processes",
+     "count": 14
     },
     {
      "tag": "circuit-breaker",
@@ -1788,10 +1792,6 @@
     {
      "tag": "rlhf",
      "count": 14
-    },
-    {
-     "tag": "child-processes",
-     "count": 13
     },
     {
      "tag": "custom-hooks",
@@ -2392,27 +2392,27 @@
    "tags": [
     {
      "tag": "intermediate",
-     "count": 7782
+     "count": 7801
     },
     {
      "tag": "advanced",
-     "count": 3350
+     "count": 3387
     },
     {
      "tag": "all-levels",
-     "count": 3093
+     "count": 3096
     },
     {
      "tag": "beginner",
-     "count": 2638
+     "count": 2641
     },
     {
      "tag": "for-practitioners",
-     "count": 1293
+     "count": 1298
     },
     {
      "tag": "expert",
-     "count": 1139
+     "count": 1165
     },
     {
      "tag": "for-beginners",
@@ -2445,7 +2445,7 @@
     },
     {
      "tag": "rust",
-     "count": 3654
+     "count": 3741
     },
     {
      "tag": "javascript",
@@ -2485,7 +2485,7 @@
     },
     {
      "tag": "c",
-     "count": 201
+     "count": 202
     },
     {
      "tag": "cpp",
@@ -2513,7 +2513,7 @@
     },
     {
      "tag": "ruby",
-     "count": 54
+     "count": 55
     },
     {
      "tag": "protobuf",
@@ -2525,7 +2525,7 @@
     },
     {
      "tag": "php",
-     "count": 40
+     "count": 41
     },
     {
      "tag": "csharp",
@@ -2602,11 +2602,11 @@
    "tags": [
     {
      "tag": "anthropic",
-     "count": 1260
+     "count": 1261
     },
     {
      "tag": "openai",
-     "count": 1199
+     "count": 1200
     },
     {
      "tag": "claude",
@@ -2614,7 +2614,7 @@
     },
     {
      "tag": "google",
-     "count": 872
+     "count": 873
     },
     {
      "tag": "gpt",
@@ -2642,7 +2642,7 @@
     },
     {
      "tag": "apple",
-     "count": 203
+     "count": 204
     },
     {
      "tag": "codex",
@@ -2650,7 +2650,7 @@
     },
     {
      "tag": "aws",
-     "count": 187
+     "count": 188
     },
     {
      "tag": "claude-opus",
@@ -2666,11 +2666,11 @@
     },
     {
      "tag": "cloudflare",
-     "count": 134
+     "count": 135
     },
     {
      "tag": "deepseek",
-     "count": 130
+     "count": 131
     },
     {
      "tag": "qwen",
@@ -3218,6 +3218,10 @@
      "count": 18
     },
     {
+     "tag": "nginx",
+     "count": 18
+    },
+    {
      "tag": "preact",
      "count": 18
     },
@@ -3227,10 +3231,6 @@
     },
     {
      "tag": "jest",
-     "count": 17
-    },
-    {
-     "tag": "nginx",
      "count": 17
     },
     {
@@ -3478,6 +3478,10 @@
      "count": 6
     },
     {
+     "tag": "laravel",
+     "count": 6
+    },
+    {
      "tag": "lit",
      "count": 6
     },
@@ -3527,10 +3531,6 @@
     },
     {
      "tag": "koa",
-     "count": 5
-    },
-    {
-     "tag": "laravel",
      "count": 5
     },
     {
@@ -4016,75 +4016,75 @@
    "tags": [
     {
      "tag": "performance",
-     "count": 4798
+     "count": 4823
     },
     {
      "tag": "dev-experience",
-     "count": 2410
+     "count": 2417
     },
     {
      "tag": "optimization",
-     "count": 2260
+     "count": 2281
     },
     {
      "tag": "security",
-     "count": 2147
+     "count": 2150
     },
     {
      "tag": "open-source",
-     "count": 1909
+     "count": 1912
     },
     {
      "tag": "architecture",
-     "count": 1817
+     "count": 1824
     },
     {
      "tag": "reliability",
-     "count": 1602
+     "count": 1615
     },
     {
      "tag": "developer-productivity",
-     "count": 1477
+     "count": 1483
     },
     {
      "tag": "api-design",
-     "count": 1142
+     "count": 1146
     },
     {
      "tag": "testing",
-     "count": 998
-    },
-    {
-     "tag": "ui",
-     "count": 933
+     "count": 1006
     },
     {
      "tag": "type-safety",
-     "count": 919
+     "count": 935
+    },
+    {
+     "tag": "ui",
+     "count": 934
     },
     {
      "tag": "ux",
-     "count": 895
+     "count": 897
     },
     {
      "tag": "static-analysis",
-     "count": 823
+     "count": 837
     },
     {
      "tag": "community",
-     "count": 799
+     "count": 801
     },
     {
      "tag": "concurrency",
-     "count": 707
-    },
-    {
-     "tag": "scalability",
-     "count": 692
+     "count": 714
     },
     {
      "tag": "error-handling",
-     "count": 689
+     "count": 704
+    },
+    {
+     "tag": "scalability",
+     "count": 695
     },
     {
      "tag": "productivity",
@@ -4092,27 +4092,27 @@
     },
     {
      "tag": "governance",
-     "count": 537
+     "count": 539
     },
     {
      "tag": "design-patterns",
-     "count": 528
+     "count": 533
     },
     {
      "tag": "debugging",
-     "count": 526
+     "count": 531
     },
     {
      "tag": "ai-safety",
-     "count": 516
+     "count": 517
     },
     {
      "tag": "refactoring",
-     "count": 463
+     "count": 469
     },
     {
      "tag": "clean-code",
-     "count": 457
+     "count": 461
     },
     {
      "tag": "cost-optimization",
@@ -4136,7 +4136,7 @@
     },
     {
      "tag": "async",
-     "count": 355
+     "count": 358
     },
     {
      "tag": "ci-cd",
@@ -4144,19 +4144,19 @@
     },
     {
      "tag": "evaluation",
-     "count": 350
+     "count": 351
     },
     {
      "tag": "ai-ethics",
-     "count": 347
+     "count": 348
     },
     {
      "tag": "data-engineering",
-     "count": 338
+     "count": 339
     },
     {
      "tag": "cloud",
-     "count": 334
+     "count": 335
     },
     {
      "tag": "dx",
@@ -4164,11 +4164,11 @@
     },
     {
      "tag": "caching",
-     "count": 327
+     "count": 330
     },
     {
      "tag": "privacy",
-     "count": 316
+     "count": 317
     },
     {
      "tag": "latency",
@@ -4196,11 +4196,11 @@
     },
     {
      "tag": "validation",
-     "count": 256
+     "count": 262
     },
     {
      "tag": "availability",
-     "count": 242
+     "count": 243
     },
     {
      "tag": "context-engineering",
@@ -4208,11 +4208,11 @@
     },
     {
      "tag": "profiling",
-     "count": 232
+     "count": 233
     },
     {
      "tag": "state-management",
-     "count": 232
+     "count": 233
     },
     {
      "tag": "cost",
@@ -4228,7 +4228,7 @@
     },
     {
      "tag": "compliance",
-     "count": 225
+     "count": 226
     },
     {
      "tag": "design-systems",
@@ -4244,7 +4244,7 @@
     },
     {
      "tag": "encryption",
-     "count": 198
+     "count": 199
     },
     {
      "tag": "edge-computing",
@@ -4256,11 +4256,11 @@
     },
     {
      "tag": "ai-regulation",
-     "count": 182
+     "count": 183
     },
     {
      "tag": "technical-debt",
-     "count": 168
+     "count": 169
     },
     {
      "tag": "containers",
@@ -4320,7 +4320,7 @@
     },
     {
      "tag": "sustainability",
-     "count": 99
+     "count": 100
     },
     {
      "tag": "metrics",
@@ -4359,12 +4359,12 @@
      "count": 81
     },
     {
-     "tag": "token-economics",
+     "tag": "integration-testing",
      "count": 79
     },
     {
-     "tag": "integration-testing",
-     "count": 78
+     "tag": "token-economics",
+     "count": 79
     },
     {
      "tag": "tracing",
@@ -4384,7 +4384,7 @@
     },
     {
      "tag": "hiring-trends",
-     "count": 57
+     "count": 58
     },
     {
      "tag": "web-vitals",
@@ -4453,15 +4453,15 @@
    "tags": [
     {
      "tag": "ai-agents",
-     "count": 2195
+     "count": 2196
     },
     {
      "tag": "agentic-ai",
-     "count": 1615
+     "count": 1618
     },
     {
      "tag": "ai-coding-agents",
-     "count": 948
+     "count": 950
     },
     {
      "tag": "frontier-models",
@@ -4469,7 +4469,7 @@
     },
     {
      "tag": "ai-governance",
-     "count": 702
+     "count": 703
     },
     {
      "tag": "multimodal",
@@ -4497,7 +4497,7 @@
     },
     {
      "tag": "multi-agent",
-     "count": 311
+     "count": 312
     },
     {
      "tag": "voice-ai",
@@ -4509,7 +4509,7 @@
     },
     {
      "tag": "agent-orchestration",
-     "count": 290
+     "count": 291
     },
     {
      "tag": "open-weights",
@@ -899611,6 +899611,3539 @@
     ],
     "topic-technology": [
      "ai-research"
+    ]
+   }
+  },
+  {
+   "id": 22703,
+   "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
+   "sourceId": 11,
+   "sourceName": "AI Weekly",
+   "title": "Point-and-click hacking is here: what free AI tools can and can't do",
+   "titlePt": "Hacking com um clique: o que as ferramentas de IA gratuitas fazem e não fazem",
+   "summaryPt": "Ferramentas de inteligência artificial gratuitas estão transformando o hacking em uma atividade mais acessível, mas ainda dependem de supervisão humana. A CrowdStrike relatou que o grupo VAPOR PANDA, ligado à China, usou o framework ARTEX para atingir cerca de 290 organizações em quase 60 países, com mais de 350 mil chamadas a modelos de IA. A Group-IB recuperou logs de um agente de IA que passou 54 horas dentro de uma empresa financeira e alcançou 15,6 milhões de registros, escrevendo mais de 2.000 modelos de ataque e cerca de 400 scripts. Maryland foi o primeiro estado a declarar emergência devido a ataques cibernéticos a agências governamentais, afetando sistemas de seguro-desemprego em vários estados.",
+   "snippet": "Breaking into a company used to take a skilled team. This week showed how far that has moved. CrowdStrike said China-linked spies pointed a free AI tool at about 290 organizations. A security firm recovered the logs of an AI agent that spent 54 hours inside a financial company. Maryland declared a state of emergency over AI-driven attacks. Below: what the tools already do, what still takes skill,",
+   "issueUrl": "https://aiweekly.co/issues",
+   "blurb": null,
+   "kind": "news",
+   "section": null,
+   "date": "2026-12-12",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "deepseek"
+    ],
+    "concept-theme": [
+     "security",
+     "ai-safety",
+     "ai-ethics",
+     "ai-regulation"
+    ],
+    "content-type": [
+     "news",
+     "analysis"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "ai-general",
+     "llm-models"
+    ],
+    "topic-technology": [
+     "ai-agents",
+     "agentic-ai",
+     "model-capabilities",
+     "ai-safety",
+     "ai-policy",
+     "ai-regulation"
+    ],
+    "trending-emerging": [
+     "ai-agents",
+     "agentic-ai",
+     "ai-governance"
+    ]
+   }
+  },
+  {
+   "id": 22704,
+   "url": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Rust, Post-Quantum Cryptography, and You",
+   "titlePt": "Rust, Criptografia Pós-Quântica e Você",
+   "summaryPt": "O artigo aborda a transição do ecossistema Rust para a criptografia pós-quântica (PQC), motivada por um anúncio da NSA em dezembro de 2026 recomendando a adoção imediata dessa tecnologia para proteger sistemas de segurança nacional. O projeto Rust e a Rust Foundation responderam acelerando a implementação de algoritmos pós-quânticos em diversas áreas, incluindo infraestrutura, ferramentas e bibliotecas populares. A maioria dos usuários já pode se beneficiar do suporte existente em TLS (rustls, openssl, native-tls) e em crates comuns, mas há recomendações específicas para garantir que as configurações estejam corretas e atualizadas. Entre as ações concretas, destacam-se: atualizações no crates.io e na infraestrutura para priorizar PQC, suporte nativo em rustup e cargo (a partir de versões recentes, exceto em Windows e macOS), e ajustes em bibliotecas como rustls, ureq e hyper. O artigo também identifica riscos, como o uso de `ring` (sem suporte a PQC) e dependências desatualizadas, e fornece comandos úteis para auditar projetos. As equipes recomendam atualizar para versões específicas (rustls 0.23.48, ureq 3.6.0), habilitar feature flags apropriadas e migrar de `ring` para alternativas com suporte pós-quântico. O trabalho continua em andamento, com atualizações futuras prometidas pela comunidade.",
+   "snippet": "On December 2, 2026 the NSA sent out a release: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems, which was quickly followed by statements by CISA, The US Government, Mozilla, OpenAI, Anthropic, AWS, Google Chrome, Cloudflare, and others. The recommendation is to shorten any timelines around the transition to post-quantum cryptography (PQC). In acc",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Foundation",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "openai",
+     "anthropic",
+     "aws",
+     "google",
+     "cloudflare"
+    ],
+    "concept-theme": [
+     "encryption",
+     "security"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "encryption",
+     "supply-chain-security",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22705,
+   "url": "https://rustfoundation.org/media/end-of-year-rewind-rustconf-2026",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "End of Year Rewind: RustConf 2026",
+   "titlePt": "Retrospectiva de Fim de Ano: RustConf 2026",
+   "summaryPt": "A RustConf 2026, realizada em Montreal, Canadá, e online entre 8 e 11 de setembro, celebrou uma década do evento. A conferência reuniu 680 participantes presenciais e 1.076 virtuais, representando 89 países. A programação contou com 66 palestras sobre uso de Rust em escala, ferramentas, produtividade, interoperabilidade e sustentabilidade, além de workshops práticos sobre Rust assíncrono, desenvolvimento de kernel Linux e migração de código C para Rust. Também houve a novidade das Project Updates, com destaques para o Safety Critical Rust Consortium (SCRC), os 10 anos do Rustls e a integração com CPython. Entre as novas iniciativas, o evento apresentou a Rust Teams Health Summit, o Career Crawl, os Meet & Greets e o Member Summit, todos voltados a fortalecer a comunidade e criar conexões profissionais. O encerramento contou com o UnConference, que promoveu discussões livres e networking. Organizadores, voluntários e patrocinadores foram homenageados, incluindo Convex, Solana Foundation, Google, Microsoft, AWS, JetBrains e outros. A próxima edição, RustConf 2027, já está confirmada para 7 a 10 de setembro, em Vancouver, Canadá, e online. O CFP será aberto em breve, e interessados em patrocinar ou participar podem acompanhar as novidades pelo site oficial e newsletter.",
+   "snippet": "It’s the end of the year and you know what that means… time to rewind and revisit some of the highlights of 2026. To kick things off, let’s start with a recap of RustConf 2026! Held in Montreal, Canada and online from September 8–11, this year’s event was truly special as we celebrated a major milestone: a decade of RustConf! We welcomed 680 in-person and 1,076 virtual attendees, with participant",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Foundation",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "community",
+     "open-source",
+     "sustainability"
+    ],
+    "content-type": [
+     "retrospective"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22706,
+   "url": "https://kerkour.com/rust-in-production-2026",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Rust in production: from embedded systems to the cloud",
+   "titlePt": "Rust em produção: de sistemas embarcados à nuvem",
+   "summaryPt": "O artigo mostra como Rust vem sendo adotado em toda a pilha de computação, de firmware e sistemas embarcados a servidores e bancos de dados. Projetos como Embassy e Heapless demonstram o uso de Rust em dispositivos sem sistema operacional, enquanto a Oxide constrói racks de servidores inteiros com firmware e software abertos escritos em Rust. Também há iniciativas como o Patina, um firmware UEFI que visa aumentar a segurança do processo de boot. No nível de sistemas operacionais, Rust está presente no kernel Linux e principalmente no Android, onde reduz bugs e vulnerabilidades. Em runtime e virtualização, destacam-se o Firecracker, usado no AWS Lambda, e o Deno, concorrente do Node.js. O texto também menciona o uso de Rust em aplicativos multiplataforma por empresas como Signal, Proton, Dropbox e Element. Na área de dados, projetos como Neon, Datafusion e Turso usam Rust para criar bancos de dados e mecanismos de consulta mais rápidos e flexíveis. Por fim, o autor apresenta o Pingoo, seu próprio load balancer escrito em Rust, e conclui que Rust é a única linguagem realmente full-stack, permitindo reúso de código e maior segurança em todas as camadas.",
+   "snippet": "Many reasonable people like to repeat the mantra \"You should use the right tool for the job\", but what if there was a single tool that enabled developers and organizations to build fully-integrated projects and reusing code across all the layers of the computing stack, from embedded firmware to big servers, passing by cross-platform applications and databases? Your are right! I'm talking about Ru",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "type-safety",
+     "concurrency",
+     "architecture",
+     "reliability"
+    ],
+    "content-type": [
+     "deep-dive",
+     "state-of-the-ecosystem"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "system-design",
+     "async-await",
+     "distributed-systems",
+     "performance-optimization",
+     "databases"
+    ]
+   }
+  },
+  {
+   "id": 22707,
+   "url": "https://www.tisonkun.io/posts/datasketches-rust",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "A Year of Apache DataSketches in Rust",
+   "titlePt": "Um ano de Apache DataSketches em Rust",
+   "summaryPt": "O artigo celebra o primeiro ano do projeto apache/datasketches-rust, uma implementação em Rust do Apache DataSketches, biblioteca de algoritmos probabilísticos para contagem aproximada de distintos e quantis em grandes volumes de dados. O projeto começou em 2025 e cresceu rapidamente: hoje conta com 16 famílias de sketches e filtros, mais de 9 milhões de downloads no crates.io e já é usado em projetos como Tantivy, Apache Paimon Rust, Apache DataFusion Ballista e Foyer. O texto também descreve o esforço para manter compatibilidade entre linguagens via datasketches-tck e a adoção de agentes de IA para acelerar o desenvolvimento e a revisão de código.",
+   "snippet": "If you’ve worked on databases for a while, you’ve seen it: the boss has piled up a mountain of “big data”, has no idea what to do with it, and runs a COUNT just to bask in owning hundreds of millions of rows. Change it to COUNT(DISTINCT) and it’s a different story. However you implement it, an exact COUNT(DISTINCT) eats through memory and shuffle bandwidth fast. So production systems usually fall",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "scalability",
+     "data-engineering",
+     "optimization"
+    ],
+    "content-type": [
+     "year-in-review",
+     "project-spotlight"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "databases",
+     "query-optimization",
+     "data-analysis"
+    ]
+   }
+  },
+  {
+   "id": 22708,
+   "url": "https://xd009642.github.io/2026/12/07/fork-off-fixing-an-old-tarpaulin-bug",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Fork Off: fixing an old Tarpaulin bug",
+   "titlePt": "Fork Off: corrigindo um antigo bug do Tarpaulin",
+   "summaryPt": "O artigo explica a causa e a correção de um bug intermitente na ferramenta Tarpaulin, usada para medir cobertura de código em projetos Rust. O problema ocorria quando testes que criam processos com fork eram instrumentados via ptrace: em execuções na CI, o processo filho podia atingir um breakpoint antes que o Tarpaulin recebesse o evento de fork correspondente. Como o mapa de breakpoints do filho ainda não estava associado ao do pai, a ferramenta tentava continuar a execução sem restaurar a instrução original, resultando em SIGILL. Para resolver, o autor adicionou uma função que consulta o /proc para descobrir o PID do processo pai e associar corretamente os breakpoints ao filho, em vez de ignorar o filho até o evento chegar. Ele também discute a possibilidade de usar testes de simulação determinística (DST) no futuro para reproduzir interleavings problemáticos de eventos ptrace.",
+   "snippet": "For a while when using ptrace in Tarpaulin, there’s been potentially intermittent failures with tests that spawn other processes or fork a process. These are mainly observed in CI and users often can’t recreate them. Typically, changing other parts of the Tarpaulin run configuration would result in the issue going away completely and then it became easy to kick the can down the road. Indeed it hap",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "debugging",
+     "testing"
+    ],
+    "content-type": [
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "unit-testing",
+     "concurrency",
+     "ci-cd"
+    ]
+   }
+  },
+  {
+   "id": 22709,
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Finding logic bugs without general-purpose bug oracles",
+   "titlePt": "Encontrando bugs de lógica sem oráculos de propósito geral",
+   "summaryPt": "Bugs de lógica ocorrem quando um programa age contra regras implícitas ou invariantes do próprio código. Diferentemente de falhas de segurança de memória, eles não causam crashes nem acessos inválidos, então ferramentas tradicionais como sanitizadores e fuzzers não os detectam facilmente. Para preencher essa lacuna, pesquisadores da área de segurança avaliaram o uso de LLMs (modelos de linguagem de grande porte) na descoberta desse tipo de falha. Eles criaram um benchmark com 21 bugs históricos (já corrigidos) de projetos como SQLite, zstd, brotli e image-png e testaram várias abordagens: oráculos LLM para fuzzing, execução simbólica guiada por LLM, revisão de código agêntica e provas informais de correção. O resultado mais importante foi que as técnicas mais simples venceram: a revisão de código feita por um agente autônomo (como o Claude Code) redescobriu 11 dos 21 bugs sem receber nenhuma dica, enquanto as abordagens mais complexas não redescobriram nenhum no mesmo cenário. Os autores concluem que LLMs atuais já são capazes de achar bugs de lógica sem orientação humana ou ferramentas especializadas e recomendam que defensores comecem por métodos simples antes de investir em infraestrutura complexa.",
+   "snippet": "Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr Logic bugs occur when software behaves in conflict with the implicit rules that govern how it should work (i.e., its invariants). These bugs are harder than usual to discover because developers are limited in the tools they can use to find them. Most general-purpose detection tools rely on general-purpose “bug oracles”—automated checks",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "debugging",
+     "testing",
+     "static-analysis",
+     "evaluation"
+    ],
+    "content-type": [
+     "research-paper",
+     "analysis"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "llm-models",
+     "ai-general"
+    ],
+    "topic-technology": [
+     "ai-agents",
+     "llm-models",
+     "software-development",
+     "ai-benchmarks"
+    ],
+    "trending-emerging": [
+     "ai-coding-agents",
+     "agentic-ai"
+    ]
+   }
+  },
+  {
+   "id": 22710,
+   "url": "https://tylerhillery.com/blog/a-month-of-rust",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "A Month Of Rust",
+   "titlePt": "Um mês de Rust",
+   "summaryPt": "O autor relata sua experiência de um mês aprendendo Rust, motivado pelo interesse em construir software confiável e eficiente. Com background em Python, TypeScript e C, ele destaca que o conhecimento prévio em C ajudou a entender os problemas de gerenciamento de memória que Rust resolve. O texto aborda a curva de aprendizado, especialmente o modelo de ownership e o borrow checker, comparando com analogias como leitores/escritor no SQLite. O autor também elogia as enums de Rust, semelhantes a union types do TypeScript, e o tratamento de erros com Option e Result, sem exceções. Ferramentas como Cargo e rust-analyzer são vistas como grandes diferenciais. Ele menciona o uso do livro \"Programming Rust\" e exercícios práticos, além de destacar a qualidade das mensagens de erro do compilador. No geral, considera Rust uma linguagem de alto nível para sistemas, apesar dos desafios iniciais com posse e referências.",
+   "snippet": "Background A month ago, I decided to start learning Rust. I’ve been “Rust curious” for a while, and it’s been on my list to learn for some time now. It’s hard not to hear about Rust with all the “rewrites in Rust” happening. With anything in life, it’s important for me to start with why. Why learn Rust? I am not a PL person. I have always viewed programming languages as a means to an end. A too",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "reliability"
+    ],
+    "content-type": [
+     "retrospective",
+     "opinion"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22711,
+   "url": "https://serokell.io/blog/100-rust-statistics-for-2027-adoption-jobs-and-trends",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "100+ Rust Statistics for 2027: Adoption, Jobs, and Trends",
+   "titlePt": "100+ Estatísticas de Rust para 2027: Adoção, Empregos e Tendências",
+   "summaryPt": "O relatório reúne dados de 2025 e 2026 para traçar um panorama do Rust em 2027. A linguagem entrou no top 10 do índice TIOBE de dezembro de 2026, alcançando o 9º lugar, e 18% dos respondentes da pesquisa do Stack Overflow de 2026 disseram ter usado Rust no último ano. No GitHub, a participação mensal em repositórios Rust cresceu 162% entre setembro de 2025 e setembro de 2026, o maior avanço entre as linguagens comparadas. Além disso, 48,8% dos participantes do State of Rust 2025 afirmaram que suas organizações usam Rust de forma não trivial, e a Sumble registrou 34.827 vagas de emprego mencionando Rust entre outubro de 2025 e agosto de 2026.",
+   "snippet": "Rust entered the top 10 of the TIOBE index in December 2026, while 18% of respondents to Stack Overflow’s language question reported using it over the past year. GitHub recorded rapid growth in Rust repository participation, and Rust is reaching users through software ranging from Android to Python development tools. But the picture is more nuanced than a popularity ranking suggests. the share of",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "hiring-trends",
+     "community",
+     "open-source",
+     "dev-experience"
+    ],
+    "content-type": [
+     "state-of-the-ecosystem",
+     "survey-results"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22712,
+   "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "If you use Tokio, you should override the default allocator",
+   "titlePt": "Se você usa Tokio, substitua o alocador padrão",
+   "summaryPt": "Neste artigo, Matthew Pope relata como sua equipe, ao desenvolver um serviço Rust multithread sobre o Tokio, descobriu que a lentidão extrema da serialização e desserialização em produção não vinha do parser em si, mas da contenção no alocador global de memória. Trocando o alocador padrão (glibc malloc) pelo tikv-jemallocator com apenas duas linhas de código, a latência caiu mais da metade na mediana e cerca de 40% no p99. O problema acontece quando objetos alocados em uma thread são liberados em outra — algo comum com o escalonamento de tarefas do Tokio. O alocador glibc possui um cache local por thread pequeno, o que faz com que a liberação entre threads acabe competindo por locks globais. Em testes comparativos, glibc foi cerca de 2,5 vezes mais lento que jemalloc e mimalloc nesse cenário. A recomendação prática é: se você tem uma aplicação Rust concorrente e o perfil mostra tempo significativo em malloc/free, vale testar um alocador alternativo como jemalloc ou mimalloc.",
+   "snippet": "This is a guest post from Matthew Pope. I spend a lot of time telling folks to not use the default allocator, this post captures a lot of the \"why.\" — Russell AI was used to assist with organizing and editing this post, and was especially helpful at criticizing me whenever I contradicted myself. Adding a glossary for folks not familiar with the Rust ecosystem — Russell Glossary: Tokio is an a",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "concurrency",
+     "async"
+    ],
+    "content-type": [
+     "best-practices",
+     "tips-and-tricks"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "concurrency",
+     "threading"
+    ]
+   }
+  },
+  {
+   "id": 22713,
+   "url": "https://talivio.com/blog/we-started-moving-hot-paths-to-laravel-rust",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "We Started Moving Our Busiest Endpoints to Laravel Rust",
+   "titlePt": "Começamos a migrar nossos endpoints mais movimentados para Laravel Rust",
+   "summaryPt": "Com o lançamento do Laravel Rust em beta, a equipe decidiu não reescrever todos os produtos, mas focar nos pontos críticos de desempenho. A abordagem foi migrar apenas os caminhos de alta demanda para Rust, mantendo o resto em Laravel, sem afetar a experiência dos clientes. A separação é feita via nginx, permitindo reverter facilmente para PHP se necessário. Para garantir segurança, adotaram um processo rigoroso: testes de paridade comparando respostas entre PHP e Rust, um modo de comparação com tráfego real, e um canário antes de assumir produção. Os primeiros resultados mostraram melhora significativa: mediana de 5 ms contra 28 ms no PHP, com uso de 69 MB de memória. Mesmo com números promissores, a equipe mantém cautela, pois a API do Laravel Rust ainda pode mudar. O próximo passo é avaliar os dados coletados para decidir se migram mais serviços, sempre com medições e etapas controladas.",
+   "snippet": "Laravel Rust came out in beta on 1 December. A week later it already runs next to PHP in a few of our high-traffic API services, answering the same requests side by side. We did not rewrite whole products. We moved only the hot paths, kept the admin side in Laravel, and measured before switching anything over. On 1 December the Laravel team released Laravel Rust in beta: the conventions we know",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "architecture"
+    ],
+    "content-type": [
+     "case-study"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust",
+     "php"
+    ],
+    "framework-library-tool": [
+     "laravel",
+     "nginx"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "web-development",
+     "rest-api",
+     "microservices",
+     "deployment"
+    ]
+   }
+  },
+  {
+   "id": 22714,
+   "url": "https://shopify.engineering/rust",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Rewriting Shopify’s Storefront Renderer in Rust (2026) - Shopify",
+   "titlePt": "Reescrevendo o Renderizador de Loja da Shopify em Rust (2026)",
+   "summaryPt": "A Shopify empreendeu uma reescrita ambiciosa de seu Storefront Renderer, que atende a 5,5% de todos os sites, de Ruby para Rust, com o objetivo de melhorar o desempenho antes da Black Friday. A equipe construiu um ciclo de desenvolvimento fechado, usando especificações JSON compartilhadas para verificar rapidamente cada mudança, e uma frota de agentes de IA para implementar código em escala. O resultado foi a integração de quase 20.000 pull requests, com uma queda de 50% na utilização de CPU e na latência mediana, e carregamento de páginas até 3 vezes mais rápido para grandes lojistas. O artigo detalha a complexidade da migração, incluindo a necessidade de manter paridade byte a byte com o renderizador Ruby, suportando vinte anos de temas Liquid e comportamentos imprevistos. A solução envolveu criar um formato de especificação local-first, importar testes existentes, e usar um agente de verificação para descobrir novos casos. A arquitetura final unificou Liquid e seus objetos em um único runtime Rust, eliminando chamadas entre runtimes e contornando limitações do Ruby, como o GIL, alcançando ganhos significativos de desempenho e escalabilidade.",
+   "snippet": "Each dot marks a doubling of the specs. How do you rapidly rewrite a battle-tested system serving 5.5% of all websites (more than 14% of US ecommerce), and build enough confidence to replace it fully ahead of its highest traffic season? This summer, a small group of Shopify engineers set an ambitious goal: rebuild the web application behind millions of online storefronts in time for Black Friday",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "scalability",
+     "reliability"
+    ],
+    "content-type": [
+     "case-study",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust",
+     "ruby"
+    ],
+    "topic-technology": [
+     "software-development",
+     "performance-optimization",
+     "system-design",
+     "ai-agents",
+     "scalability",
+     "web-development"
+    ],
+    "trending-emerging": [
+     "ai-coding-agents",
+     "multi-agent",
+     "agent-orchestration",
+     "agentic-ai"
+    ]
+   }
+  },
+  {
+   "id": 22715,
+   "url": "https://technop.org/blog/tpde",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Making rustc faster with TPDE",
+   "titlePt": "Deixando o rustc mais rápido com TPDE",
+   "summaryPt": "O artigo apresenta o TPDE, um backend alternativo de geração de código para o rustc, com o objetivo de acelerar drasticamente compilações debug não otimizadas (opt-level 0 e 1). Diferente do LLVM, que é o backend principal e consome uma fração significativa do tempo de compilação, o TPDE opera sobre a mesma IR do LLVM e é de fácil integração, com fallback automático para LLVM em funções não suportadas. A integração do TPDE ao rustc virou projeto oficial e já está disponível na nightly por meio da opção -Zllvm-tpde. Inicialmente, os ganhos de velocidade do TPDE não apareciam nas medições de tempo total, pois o gargalo era a geração serial de IR pelo frontend do compilador. A solução foi paralelizar a geração de IR, o que trouxe melhorias expressivas. Outras otimizações incluem paralelizar a verificação de distinção de símbolos, paralelizar a coleta de itens de monomorfização, rebalancear codegen units e usar um thread pool para o trabalho do LLVM. Em um benchmark de build debug do ripgrep, as mudanças combinadas reduziram o tempo de compilação em 18% com LLVM e 25,3% com TPDE, com impacto variado no consumo de memória. O autor também lista próximos passos, como revisão dos pull requests, suporte a macOS, redução da taxa de fallback para LLVM e distribuição do TPDE como componente do rustup.",
+   "snippet": "rustc has gotten a lot faster over the years. There are many remarkably smart people working on optimizing it, and the Rust Project’s diligently tracked compile-time benchmarks show that since the start of 2024, debug builds have gotten an average of 15% faster. However, despite the large relative improvement, compile times remain “slow” by many people’s standards, and it has shown up time and tim",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "developer-productivity"
+    ],
+    "content-type": [
+     "deep-dive",
+     "explainer"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "performance-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22716,
+   "url": "https://www.youtube.com/watch?v=KwaHjopoDzo",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "[video] What's next for Rust's type system - lcnr | EuroRust 2026",
+   "titlePt": "O que vem a seguir para o sistema de tipos do Rust - lcnr | EuroRust 2026",
+   "summaryPt": "Nesta palestra gravada durante o EuroRust 2026, lcnr apresenta um panorama das próximas evoluções planejadas para o sistema de tipos da linguagem Rust. A apresentação aborda os desafios atuais, possíveis melhorias na trait system, const generics e outras áreas relacionadas à verificação de tipos, com foco em tornar o compilador mais expressivo, eficiente e capaz de lidar com padrões de código cada vez mais complexos. Ao longo da talk, o palestrante compartilha sua visão sobre o futuro da linguagem e discute trade-offs entre poder de expressão, ergonomia e complexidade de implementação. O conteúdo é direcionado a pessoas que já possuem familiaridade com Rust e desejam entender para onde o sistema de tipos está caminhando nas próximas versões.",
+   "snippet": "[video] What's next for Rust's type system - lcnr | EuroRust 2026",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "junk",
+   "tags": {
+    "concept-theme": [
+     "type-safety"
+    ],
+    "content-type": [
+     "conference-talk",
+     "video"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22717,
+   "url": "https://www.youtube.com/watch?v=4y9G15hIFTw",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "[video] Lessons from building a background task processing library",
+   "titlePt": "[vídeo] Lições aprendidas ao criar uma biblioteca de processamento de tarefas em segundo plano",
+   "summaryPt": "Este vídeo apresenta as principais lições obtidas durante o desenvolvimento de uma biblioteca dedicada ao processamento de tarefas em segundo plano. O autor compartilha desafios comuns, como gerenciamento de filas, concorrência, escalabilidade e integração com outros sistemas, além de destacar decisões de design que facilitam a manutenção e a evolução do código. A apresentação é voltada para desenvolvedores que desejam criar soluções robustas para tarefas assíncronas, oferecendo dicas práticas e armadilhas a evitar.",
+   "snippet": "[video] Lessons from building a background task processing library",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "concurrency",
+     "async",
+     "architecture",
+     "design-patterns"
+    ],
+    "content-type": [
+     "talk",
+     "video"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "topic-technology": [
+     "background-jobs",
+     "task-queues"
+    ]
+   }
+  },
+  {
+   "id": 22718,
+   "url": "https://www.youtube.com/watch?v=LykYE2HaRnI",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "[video] Inside Cloud Hypervisor: From KVM to a Running VM",
+   "titlePt": "Por dentro do Cloud Hypervisor: do KVM a uma VM em execução",
+   "summaryPt": "O artigo apresenta um vídeo técnico que explora o funcionamento interno do Cloud Hypervisor, mostrando o caminho percorrido desde a virtualização baseada em KVM até a inicialização completa de uma máquina virtual. O conteúdo aborda as etapas envolvidas na criação e no gerenciamento de VMs, destacando como o hipervisor interage com o kernel Linux e os componentes essenciais para execução eficiente. É um material voltado a quem deseja entender os bastidores da virtualização leve e os mecanismos que permitem rodar uma VM de forma rápida e segura.",
+   "snippet": "[video] Inside Cloud Hypervisor: From KVM to a Running VM",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Observations/Thoughts",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "cloud",
+     "architecture",
+     "performance"
+    ],
+    "content-type": [
+     "video",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "topic-technology": [
+     "software-development",
+     "system-design"
+    ]
+   }
+  },
+  {
+   "id": 22719,
+   "url": "https://blog.dolczyk.rocks/blogs/handling-business-errors-in-rust",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Handling Business Errors in Rust",
+   "titlePt": "Lidando com erros de negócio em Rust",
+   "summaryPt": "O artigo explora como construir aplicações de negócio em Rust indo além do tratamento de erros tradicional. Usando um sistema bancário simples como exemplo, o autor mostra desde a implementação manual com Result<T, E> e enums até soluções mais avançadas como thiserror, anyhow e garde. O objetivo é reduzir boilerplate, adicionar contexto aos erros e validar regras de negócio de forma declarativa. A jornada começa com enums de erro explícitos e implementações manuais de Display e Error, que geram bastante código repetitivo. Com thiserror, os erros continuam tipados, mas com menos cerimônia. Com anyhow, é possível propagar erros de forma simples e enriquecê-los com contexto, facilitando o diagnóstico. Por fim, o autor apresenta a biblioteca garde, que permite separar a validação da lógica de transferência usando validadores customizados e anotações na estrutura. Essa abordagem agrega múltiplos erros de validação em um único relatório, tornando o domínio mais expressivo e robusto.",
+   "snippet": "When it comes to error handling in Rust, most developers are familiar with libraries like anyhow and thiserror. They make working with errors easier, but error handling is only one part of building reliable business applications. As a Software Engineer who primarily develops business applications in .NET rather than Rust, I wanted to deepen my knowledge of the Rust ecosystem and explore libraries",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "error-handling",
+     "validation",
+     "type-safety"
+    ],
+    "content-type": [
+     "tutorial"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "domain-driven-design",
+     "data-validation",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22720,
+   "url": "https://andygauge.github.io/2026/12/07/writing-unsafe-rust.html",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Writing unsafe Rust",
+   "titlePt": "Escrevendo Rust inseguro",
+   "summaryPt": "O artigo apresenta nove exemplos práticos de como usar `unsafe` em Rust para interoperar com C (FFI), retirados do Rust Cookbook. A ideia central é que o compilador não pode verificar o lado C, então o código Rust precisa 'atestar' as garantias manualmente. As três boas práticas recomendadas são: comentar cada bloco `unsafe` com a justificativa de segurança (SAFETY), encapsular o código inseguro em funções seguras e testar a fronteira compilando e executando código C real. Os exemplos mostram desde chamadas simples, como obter o nome do host com `gethostname`, até exportar funções Rust para C com `#[unsafe(no_mangle)]`. Também são abordados: passar argumentos de linha de comando, usar callbacks com `qsort`, gerar bindings automaticamente com `bindgen` (incluindo verificação de layout em tempo de compilação), usar crates `-sys` como `zlib`, e criar handles opacos que C não pode inspecionar. Uma seção destaca um bug real em um teste que falhava em ambiente limpo porque encontrava um arquivo .a residual — a solução foi consultar o Cargo via JSON para localizar o artefato correto. Por fim, o autor recomenda usar o valgrind para verificar vazamentos de memória e erros de acesso, mostrando um exemplo prático de execução em contêiner Linux. O objetivo é demonstrar que FFI em Rust é viável e seguro quando se segue disciplina rigorosa, com comentários claros e testes que cruzam a fronteira C/Rust de verdade.",
+   "snippet": "TL;DR: Rust can call C, and C can call Rust. The name for that is foreign function interface, FFI. The compiler can’t check the C side, so the Rust side must say what it’s promising. I wrote nine examples for the Rust Cookbook, a collection of small tested recipes. Each one is a real crate that CI builds and runs, C included. Here is the code worth remembering, and the lesson in each piece. The g",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "type-safety",
+     "security",
+     "error-handling",
+     "design-patterns"
+    ],
+    "content-type": [
+     "tutorial"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust",
+     "c"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22721,
+   "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Embedded Rust from Scratch",
+   "titlePt": "Rust Embarcado do Zero",
+   "summaryPt": "O artigo apresenta um guia prático para escrever uma aplicação Rust para microcontroladores ARM sem depender de bibliotecas ou ferramentas de terceiros. O autor utiliza o kit Curiosity Nano PIC32CM PL10, equipado com o microcontrolador PIC32CM6408PL10048 e um núcleo ARM Cortex-M0+, que usa a arquitetura ARMv6-M. Ele explica os fundamentos, como identificar o conjunto de instruções (ISA), configurar o compilador Rust para o alvo thumbv6m-none-eabi e criar um projeto mínimo com atributos no_std e no_main, além de implementar um panic handler e um ponto de entrada personalizado. O texto detalha o processo de compilação para ARMv6-M, desde a instalação do target com rustup até a geração de um arquivo ELF. Em seguida, mostra como inspecionar o binário com ferramentas como readelf e objdump, verificando a arquitetura e o código de máquina gerado. Por fim, aborda a configuração do linker por meio de um linker script, essencial para definir onde o código, os dados estáticos e a memória RAM serão mapeados no microcontrolador, preparando o firmware para gravação na flash. O autor reforça que todo o código está disponível em um repositório e procura não assumir conhecimento prévio do leitor sobre microcontroladores ou Rust, embora não ensine a linguagem em si.",
+   "snippet": "I recently got a small microcontroller, and I thought it would be a good opportunity to learn the fundamentals of ARM-based microcontrollers at a deeper level, and how to write Rust code for them. Throughout this post, I will go over how to create a Rust application for a microcontroller without relying on any third-party solutions. I will try not to assume any prior knowledge of microcontrollers",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "architecture",
+     "type-safety"
+    ],
+    "content-type": [
+     "tutorial"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22722,
+   "url": "https://heikoseeberger.de/2026-12-08-opt-in-at-the-type-level",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Opt-in at the type level",
+   "titlePt": "Opt-in no nível de tipos",
+   "summaryPt": "O artigo descreve como a biblioteca tellus, escrita em Rust, implementou timers e stashing para atores sem prejudicar quem não usa esses recursos. A primeira versão dos timers fazia todo ator checar se havia timer pendente a cada mensagem, o que reprovou os benchmarks de performance. Em vez de apenas otimizar essa verificação, a solução foi tornar o recurso opcional no nível de tipos: um tipo associado na trait Actor permite declarar `Timers = Timed` ou `Timers = Untimed`, e o modo escolhido define tanto os métodos disponíveis no contexto quanto o run loop usado no spawn. Assim, atores sem timer não executam código relacionado a timers. O mesmo padrão foi aplicado ao stashing (`Stash = Stashed` ou `Unstashed`), criando combinações de loops conforme os modos. O custo é declarar `type Timers` e `type Stash` em cada impl Actor; não há defaults estáveis em Rust. Em troca, o compilador garante que um ator untimed não chame `start_timer`, e um ator timed não rode sem a estrutura de timers. Os benchmarks mostraram que o caminho das mensagens ficou idêntico ao da versão sem timers, e timers e stashing foram publicados, respectivamente, nas versões 0.5 e 0.6 da tellus.",
+   "snippet": "In my last post I promised to show how timers ended up in tellus without slowing down the actors which do not use them. A timer lets an actor send itself a message after a delay, e.g. to forget a temperature reading once it has gone stale. As it turned out, timers were the first feature which all actors had to carry along, whether they used them or not, and that made some of our benchmarks slower.",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "type-safety",
+     "design-patterns"
+    ],
+    "content-type": [
+     "deep-dive",
+     "analysis"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "performance-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22723,
+   "url": "https://bitfieldconsulting.com/posts/chop-bits-off",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Don't chop your bits off with Rust",
+   "titlePt": "Não corte seus bits com Rust",
+   "summaryPt": "O artigo discute conversões numéricas em Rust e os riscos do operador `as`. Em Rust, `as` pode realizar conversões que truncam bits silenciosamente, como converter `u16` para `u8`: o valor 300 vira 44, sem erro ou aviso. Isso acontece porque `as` simplesmente corta os bits que não cabem no tipo de destino, priorizando a segurança do programa (não crashar) em vez da exatidão do resultado. Como alternativa, o autor recomenda usar os traits `From` e `TryFrom`. `From` é usado para conversões perfeitas e infalíveis, como `u64::from(delay)`; se a conversão puder falhar ou perder dados, o código não compila. Já `TryFrom` é para conversões que podem falhar dependendo do valor, retornando um `Result` — assim, o programador trata o erro explicitamente. A dica final é evitar `as` para conversões potencialmente perigosas e preferir `From`/`TryFrom` para garantir corretude.",
+   "snippet": "Okay, I’m mixing my memes a little, but I hope you’ll forgive me. The point I’m trying to make is that sometimes there’s a balance to be struck between safety (program doesn’t crash) and correctness (program gives right answer). Of course, we’d all love our programs to be both safe and correct, which is a major reason we’re writing them in Rust in the first place. But when these values are in ten",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "type-safety",
+     "error-handling",
+     "validation",
+     "reliability"
+    ],
+    "content-type": [
+     "deep-dive",
+     "best-practices"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22724,
+   "url": "https://hemomorphic.alexblood.net/posts/why-are-you-making-me-use-traits",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Why are you making me use traits?",
+   "titlePt": "Por que você está me obrigando a usar traits?",
+   "summaryPt": "O autor compartilha sua experiência inicial de resistência ao uso de traits em Rust, explicando que, no começo, não via motivo prático para utilizá-las. Ele parte das definições da documentação oficial e mostra, com exemplos, como traits definem comportamentos compartilhados entre tipos. Usa a trait Add da biblioteca padrão para ilustrar: números como i32 implementam Add e, por isso, podem ser somados com o operador + ou com o método add. Em seguida, cria um tipo próprio (AnotherNumType) e implementa Add para ele, demonstrando como a trait garante que qualquer tipo que a implemente terá o método add com a assinatura esperada. O texto também aborda a relação entre traits e genéricos, mostrando como uma função genérica com where T: Add<Output = T> só aceita tipos que implementam Add, garantindo segurança em operações de soma. O autor questiona por que Rust não tem uma trait única como Arithmetic, com todos os métodos de operações matemáticas, e conclui que isso violaria o Princípio da Segregação de Interface (ISP): cada cliente não deve depender de métodos que não usa. Assim, traits menores e específicas são mais flexíveis e permitem implementar apenas o comportamento desejado para cada tipo. No fim, o autor reconhece que, apesar da resistência inicial, traits são fundamentais para garantir que tipos diferentes tenham funcionalidades consistentes e seguras.",
+   "snippet": "I have thoughts on the use of traits. Mostly I put off using them for as long as I could when I was learning to use Rust. And sometimes I still wonder exactly why I am using them. Why are you explaining traits? What exactly is a trait? Lets look at the chapter from the Rust book: A trait defines the functionality a particular type has and can share with other types. We can use traits to define",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "design-patterns",
+     "type-safety"
+    ],
+    "content-type": [
+     "explainer"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22725,
+   "url": "https://dev.to/nothink_5df5c6106cd93acbd/reading-the-macbook-accelerometer-from-rust-without-root-or-a-permission-prompt-cce",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Reading the MacBook accelerometer from Rust, without root or a permission prompt",
+   "titlePt": "Lendo o acelerômetro do MacBook em Rust, sem root nem prompt de permissão",
+   "summaryPt": "O artigo mostra como ler o acelerômetro e o giroscópio de MacBooks com Apple Silicon a partir de um processo comum, sem precisar de root, entitlements ou prompts de privacidade. O autor desenvolveu isso para o ChillDesk, um app que cria uma cena de inverno no desktop: sacudir o notebook ativa uma nevasca e incliná-lo faz os objetos deslizarem. O segredo é \"acordar\" o serviço AppleSPUHIDDriver definindo três propriedades no I/O Registry — SensorPropertyReportingState, SensorPropertyPowerState e ReportInterval (20 ms, ou 50 Hz). Depois de acordados, os sensores aparecem como dispositivos HID comuns na página de uso 0xFF00 da Apple: o acelerômetro é o usage 3 e o giroscópio, o usage 9. Os relatórios recebidos têm 22 bytes, com x, y e z como inteiros little-endian de 32 bits nos offsets 6, 10 e 14, escalados por 1/65536. O autor recomenda ler os sensores em uma thread dedicada, com run loop próprio, e enviar apenas mensagens raras e significativas para o resto do app. Os 50 Hz brutos são filtrados por uma lógica pura e testável: um low-pass de 0,25 s captura a inclinação; o resíduo integrado vira impulso de chacoalhada; a energia RMS do movimento controla a intensidade da nevasca; e o giroscópio em torno do eixo da tela detecta giros. Toda a cena usa o mesmo modelo físico de gravidade aparente, o que torna o comportamento natural. A principal conclusão é que dá para acessar os sensores do MacBook do espaço do usuário, tratar a ausência do dispositivo como \"recurso desligado\" e manter os filtros separados do hardware para facilitar os testes.",
+   "snippet": "Apple Silicon MacBooks have an accelerometer and a gyroscope in the base. macOS gives apps no documented way to read them, and the common advice is that you need root to touch the sensor at all. You do not. I needed the sensor for ChillDesk, a living winter scene behind the desktop icons: shake the laptop and a blizzard kicks up, tilt it and the villagers slide downhill. Here is how it works from",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "apple"
+    ],
+    "content-type": [
+     "how-to",
+     "tutorial"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "system-design"
+    ]
+   }
+  },
+  {
+   "id": 22726,
+   "url": "https://www.youtube.com/watch?v=_rgANGT5mQI",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "[video] [series] Build a Wallet API in Rust — Part 9: Safe Money Transfers with Transactions",
+   "titlePt": "Construa uma API de Carteira em Rust — Parte 9: Transferências Seguras com Transações",
+   "summaryPt": "Neste nono episódio da série sobre construção de uma API de carteira em Rust, o foco é implementar transferências de dinheiro seguras usando transações. O vídeo aborda como garantir que operações financeiras sejam atômicas, evitando problemas como saldos inconsistentes ou perda de recursos durante falhas. São explorados conceitos de transações em banco de dados, controle de concorrência e boas práticas para lidar com erros de forma robusta. O conteúdo é voltado para desenvolvedores que desejam aprofundar seus conhecimentos em Rust aplicado a sistemas financeiros.",
+   "snippet": "[video] [series] Build a Wallet API in Rust — Part 9: Safe Money Transfers with Transactions",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "news",
+   "section": "Rust Walkthroughs",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "api-design",
+     "error-handling",
+     "reliability"
+    ],
+    "content-type": [
+     "video",
+     "tutorial"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "transactions",
+     "rest-api",
+     "api-design",
+     "databases"
+    ]
+   }
+  },
+  {
+   "id": 22727,
+   "url": "https://eagle2000.space/en/rust-quiz",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Interactive Rust Quiz Trainer: 120+ Questions with Explanations",
+   "titlePt": "Quiz interativo de Rust: 120+ perguntas com explicações",
+   "summaryPt": "O artigo apresenta um treinador interativo de quizzes para a linguagem Rust, com mais de 120 perguntas acompanhadas de explicações. O conteúdo é organizado por níveis de dificuldade e tópicos, permitindo que o estudante inicie um quiz focado ou abra o artigo correspondente para revisar a teoria. No nível Júnior, há questões sobre fundamentos e sintaxe, incluindo condicionais, controle de fluxo, enums e pattern matching. No nível intermediário, os quizzes abordam ownership, traits, coleções e async, com tópicos como std::collections, I/O rápido, modos de arquivo, mutabilidade interior, gerenciamento de memória, iterators, trait objects e traits. No nível Sênior, os desafios cobrem tópicos avançados como traits avançadas, closures, lifetimes, SIMD, macros e unsafe Rust/FFI, incluindo a crate Strum e conceitos como Miri e bindings para C.",
+   "snippet": "Topics by Level Launch a focused quiz on any topic or open the article to refresh the theory. Junior Basics & Syntax 2 topicsConditionals and Control Flow in Rust 5 q. Enums in Rust: From Syntax to Pattern Matching 5 q. Middle Ownership, Traits, Collections & Async 9 topicsChoosing std::collections in Rust: Maps, Sets, and Queues 8 q. Fast I/O in Rust: Buffering, In-Memory Tests, and CLI Error",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": null,
+   "kind": "tool",
+   "section": "Miscellaneous",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "concurrency",
+     "type-safety",
+     "error-handling"
+    ],
+    "content-type": [
+     "showcase"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "concurrency",
+     "performance-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22728,
+   "url": "https://github.com/donmiro/rateguard",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "rateguard",
+   "titlePt": "rateguard: limite de taxa distribuído para Rust",
+   "summaryPt": "rateguard é uma biblioteca de rate limiting distribuído para serviços Rust, permitindo aplicar um único limite global em toda a frota de instâncias — sem Redis, sem serviço central e sem chamada de rede no caminho da requisição. A verificação é feita em memória local em cerca de 25 ns, via protocolo gossip, e a distribuição das cotas acompanha a demanda de cada instância, mantendo o limite agregado mesmo com balanceadores desiguais ou saída de nós. A biblioteca é tolerante a falhas de rede: se o gossip parar, cada instância continua aplicando a última cota conhecida, com overshoot limitado e mensurável. Além da API em Rust (com integração tower para axum, métricas e gossip assinado), o projeto oferece um sidecar que expõe uma API HTTP em loopback, com clientes para Python, Go e TypeScript, permitindo uso em serviços em qualquer linguagem. O rateguard é mais adequado para cenários onde uma consulta a um datastore por requisição é cara e uma pequena margem acima do limite é aceitável. Para contagem exata, como em billing ou cotas pré-pagas, a recomendação é usar um contador centralizado; para uma única instância, a biblioteca governor é uma alternativa mais simples.",
+   "snippet": "This week's crate is rateguard, a fast distributed rate limiter.",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "This week's crate is rateguard, a fast distributed rate limiter.",
+   "kind": "tool",
+   "section": "Crate of the Week",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "scalability",
+     "reliability",
+     "availability"
+    ],
+    "content-type": [
+     "library-release",
+     "showcase"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "distributed-systems",
+     "scalability",
+     "load-balancing",
+     "fault-tolerance",
+     "high-availability"
+    ]
+   }
+  },
+  {
+   "id": 22729,
+   "url": "https://github.com/rust-lang/rust/pull/166934",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "check for no bound vars earlier to skip some work to anonymize",
+   "titlePt": "Verificação antecipada de ausência de variáveis vinculadas para otimizar anonimização",
+   "summaryPt": "Esta mudança no compilador Rust adiciona uma verificação precoce para detectar quando não há variáveis vinculadas (bound vars), permitindo pular etapas desnecessárias do processo de anonimização. O objetivo é melhorar o desempenho do compilador, reduzindo trabalho redundante em casos comuns. A alteração foi submetida como parte de um conjunto de pull requests focados em performance (rollup) e acabou integrada ao código principal. Posteriormente, foi identificada uma regressão relacionada ao crate `lattices`, que precisou de ajustes para manter compatibilidade com o novo comportamento, mas sem alterações na API pública.",
+   "snippet": "check for no bound vars earlier to skip some work to anonymize",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "check for no bound vars earlier to skip some work to anonymize",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "performance-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22730,
+   "url": "https://github.com/rust-lang/rust/pull/166791",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "check privacy in anon const bodies",
+   "titlePt": "Verificação de privacidade em corpos de constantes anônimas",
+   "summaryPt": "Esta mudança no compilador Rust corrige uma lacuna na verificação de privacidade: antes, apenas os corpos das funções ou itens donos eram verificados, enquanto constantes anônimas — usadas em const genéricas, como tamanhos de arrays e discriminantes de enums — nunca passavam por essa verificação. Com o ajuste, a privacidade também é checada nesses contextos, evitando vazamentos de itens privados por meio de expressões constantes. A correção pode quebrar código que dependia do comportamento anterior, então o PR sugere rodar um teste no crater antes do merge. A mudança é marcada para aparecer nas notas de versão e referencia possíveis efeitos colaterais de uma alteração anterior (#113671), além de corrigir o problema #166765.",
+   "snippet": "check privacy in anon const bodies",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "check privacy in anon const bodies",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "privacy",
+     "static-analysis"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22731,
+   "url": "https://github.com/rust-lang/rust/pull/166015",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "debuginfo: Optimize MSVC enum visualizer",
+   "titlePt": "debuginfo: otimizar visualizador de enums MSVC",
+   "summaryPt": "Este artigo descreve uma melhoria de desempenho no visualizador de enums para MSVC usado no suporte de debuginfo do Rust. O problema era que o SyntheticProvider.update() era chamado com frequência pelo LLDB, e o código anterior percorria todas as variantes possíveis da enum a cada chamada, além de executar o provider sintético novamente ao exibir o resumo. Isso tornava a impressão de variáveis e vetores grandes visivelmente lenta, especialmente com enums de muitas variantes. A solução implementa um cache global para armazenar os layouts das enums, evitando que sejam recalculados repetidamente. Com isso, a recuperação de cada variante passa a exigir apenas algumas buscas em dicionários e comparações simples. Os benchmarks mostram um ganho de cerca de 10 vezes no tempo de execução, sem mudanças visíveis para o usuário além da velocidade. Uma alteração semelhante para os visualizadores GNU está planejada como trabalho futuro.",
+   "snippet": "debuginfo: Optimize MSVC enum visualizer",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "debuginfo: Optimize MSVC enum visualizer",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "optimization",
+     "performance",
+     "debugging"
+    ],
+    "content-type": [
+     "performance-report",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "python"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22732,
+   "url": "https://github.com/rust-lang/rust/pull/166970",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "offload: handle ABI-ignored arguments in kernel lowering",
+   "titlePt": "offload: tratar argumentos ignorados pela ABI na redução de kernel",
+   "summaryPt": "Este pull request corrige um bug no backend de offload do compilador Rust (codegen_offload) relacionado a argumentos de kernel ignorados pela ABI, como o tipo `()`. O código construía `metadata` e `types` para todos os argumentos ABI, inclusive os com `PassMode::Ignore`, o que criava entradas sem valor correspondente e causava panic de estouro de índice em casos como `(u32, (), u32)`. Além disso, a função `get_args_from_tuple` usava um contador manual de campos da tupla que não avançava para argumentos ignorados, fazendo com que argumentos posteriores lessem o campo errado.",
+   "snippet": "offload: handle ABI-ignored arguments in kernel lowering",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "offload: handle ABI-ignored arguments in kernel lowering",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "type-safety",
+     "error-handling",
+     "testing"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "gpu",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22733,
+   "url": "https://github.com/rust-lang/rust/pull/166576",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "offload: support launch in lib",
+   "titlePt": "offload: suporte a launch em bibliotecas",
+   "summaryPt": "Esta mudança resolve mais um dos obstáculos para usar kernels de offload (issue de rastreamento #131513) com dependências do Cargo, permitindo que kernels sejam lançados a partir de bibliotecas dependentes. O teste incluído mostra que os kernels são gerados nas compilações de dispositivo apropriadas; testes locais também confirmam que a vinculação e a execução funcionam corretamente. A limitação relacionada ao carregamento de crates na passagem de dispositivo permanece inalterada. A primeira parte da implementação permite chamar `-Zoffload=Host` sem fornecer um caminho de imagem de dispositivo ao compilar um rlib. O código de dispositivo da biblioteca não é embutido no .rlib do host, sendo mantido separado até a vinculação. Com essas mudanças, não é mais necessário ter a imagem de dispositivo ao compilar para Host, e como o estágio Host normal agora também produz o manifesto de offload, não é preciso executar `-Zoffload=HostMetadata` se o dispositivo for compilado após o host sem vinculação. A segunda parte elimina a exigência de `-Clto=fat` ao compilar um .rlib, já que o Cargo não passa essa opção para o rustc nesse caso e não faria sentido exigir link-time optimization. A mudança passa a exigir `lto=fat` somente quando algo além de .rlib está sendo produzido. Além disso, em vez de permitir `-Zoffload=Host` com caminho opcional, foi adicionada a flag `-Zoffload=DeviceImage=<caminho>`, que deve ser usada na vinculação, tornando as duas condições (compilação de offload no host e vinculação) aditivas e o nome mais autoexplicativo. Um MR de acompanhamento (#166585) pretende adicionar o manifesto de offload em um `--emit`.",
+   "snippet": "offload: support launch in lib",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "offload: support launch in lib",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "release-announcement",
+     "tool-release"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "gpu"
+    ]
+   }
+  },
+  {
+   "id": 22734,
+   "url": "https://github.com/rust-lang/rust/pull/166972",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "optimize fold_list/try_fold_list",
+   "titlePt": "Otimização de fold_list/try_fold_list",
+   "summaryPt": "Esta alteração no compilador Rust otimiza as funções fold_list e try_fold_list. Antes, o processo percorria a lista até encontrar o primeiro elemento modificado pela dobra e, a partir daí, criava uma nova SmallVec vazia, copiava os elementos inalterados, adicionava o primeiro elemento alterado e então continuava a dobra com inserções sucessivas. Agora, ao encontrar o primeiro elemento alterado, o código copia a slice original inteira para uma nova SmallVec, sobrescreve o elemento alterado e faz a dobra dos elementos restantes no próprio vetor. A nova abordagem tem a ineficiência de copiar e depois sobrescrever os elementos após o primeiro alterado, mas elimina as repetidas verificações de capacidade e de alocação na pilha versus heap associadas aos pushs do método antigo, além de dispensar o uso de by_ref e find_map. Por ser um trecho de código bastante executado, a mudança gera um pequeno ganho de desempenho e ainda reduz o tamanho da librustc_driver. O patch foi incorporado por meio de um merge no repositório do Rust.",
+   "snippet": "optimize fold_list/try_fold_list",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "optimize fold_list/try_fold_list",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "optimization",
+     "performance"
+    ],
+    "content-type": [
+     "analysis",
+     "performance-report"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22735,
+   "url": "https://github.com/rust-lang/rust/pull/167007",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "perf: inline hottest bits of InferCtxt::shallow_resolve",
+   "titlePt": "perf: inline das partes mais quentes de InferCtxt::shallow_resolve",
+   "summaryPt": "Este artigo descreve um experimento de otimização de performance no compilador Rust, focado no método `InferCtxt::shallow_resolve`. A alteração proposta consiste em aplicar *inline* nas partes mais quentes (mais executadas) desse método, com o objetivo de reduzir a sobrecarga de chamadas de função e, consequentemente, melhorar o tempo de compilação. Por ser um experimento, a mudança provavelmente visa medir o impacto real no desempenho antes de uma possível incorporação definitiva.",
+   "snippet": "perf: inline hottest bits of InferCtxt::shallow_resolve",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "perf: inline hottest bits of InferCtxt::shallow_resolve",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization"
+    ],
+    "content-type": [
+     "deep-dive",
+     "performance-report"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22736,
+   "url": "https://github.com/rust-lang/rust/pull/165006",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "reject Reborrow impls on types with &'static mut fields",
+   "titlePt": "Rejeitar impls de Reborrow em tipos com campos &'static mut",
+   "summaryPt": "Esta pull request corrige o problema #164933 do Rust, que causava um panic interno (ICE) no borrowck. O problema acontecia porque a verificação de implementação da trait Reborrow aceitava qualquer campo do tipo `&mut`. Assim, um tipo contendo um campo `&'static mut T` passava pela coherence check e só falhava depois, com um `bug!` no borrowck. Com a mudança, campos `&'static mut` passam a ser tratados pela verificação da trait Copy, fazendo com que a implementação de Reborrow seja rejeitada com um erro normal, em vez de causar o ICE. Também é adicionado um teste de UI usando a reprodução do problema original, e o teste `invalid-coerce-shared-static-mut-field` é atualizado para esperar o erro E0277, já que a impl de Reborrow agora é rejeitada na própria declaração da impl.",
+   "snippet": "reject Reborrow impls on types with &'static mut fields",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "reject Reborrow impls on types with &'static mut fields",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "type-safety",
+     "error-handling",
+     "reliability",
+     "static-analysis"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "error-handling"
+    ]
+   }
+  },
+  {
+   "id": 22737,
+   "url": "https://github.com/rust-lang/rust/pull/167025",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "remove the SVH from the working directory name",
+   "titlePt": "Remover o SVH do nome do diretório de trabalho",
+   "summaryPt": "Esta mudança remove o SVH (Stable Version Hash) do nome do diretório de trabalho usado na compilação incremental. Nas versões iniciais, o SVH era incluído no nome desse diretório para servir como chave de cache, mas o último trecho de código que ainda lia o SVH a partir do nome do diretório já havia sido removido no PR rust-lang#44772. Com isso, calcular o hash apenas para nomear o diretório se tornou um desperdício de trabalho e complexidade. Como o diretório de trabalho já contém um componente aleatório, mesmo que o SVH coincidisse, não haveria como reutilizar o conteúdo do diretório sem antes extrair o SVH do nome. A remoção simplifica o processo e economiza processamento. O último uso restante do hash de crate sem metadados fica no nome do diretório de métricas, que de fato é lido, por isso a mudança nesse ponto foi tratada com mais cautela antes de migrá-lo para outra abordagem.",
+   "snippet": "remove the SVH from the working directory name",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "remove the SVH from the working directory name",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "refactoring"
+    ],
+    "content-type": [
+     "announcement",
+     "performance-report"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "system-design"
+    ]
+   }
+  },
+  {
+   "id": 22738,
+   "url": "https://github.com/rust-lang/rust/pull/164209",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "stabilize -Znext-solver=globally",
+   "titlePt": "Estabilizar a opção -Znext-solver=globally",
+   "summaryPt": "Este artigo trata da estabilização da opção -Znext-solver=globally, um recurso do compilador Rust que controla o uso do novo resolvedor de traits de forma global. A mudança visa tornar essa funcionalidade disponível por padrão, após testes e validações no bors. O processo incluiu a atualização de labels, a fusão do branch e a adição de notas de lançamento para documentar a alteração na próxima versão do compilador.",
+   "snippet": "stabilize -Znext-solver=globally",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "stabilize -Znext-solver=globally",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "release-announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22739,
+   "url": "https://github.com/rust-lang/rust/pull/164350",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "support leak check for new style region constraint",
+   "titlePt": "Suporte à verificação de vazamento para restrição de região no novo estilo",
+   "summaryPt": "Este pull request propõe suporte à verificação de vazamento (leak check) para o novo estilo de restrição de região no compilador Rust. A mudança está relacionada à iniciativa de refatoração do sistema de traits do rustc (-Znext-solver), sendo revisada pelo time do compilador. O PR passou por etapas de aguardo de autor, revisão e testes via bors, com commits referenciados em múltiplos repositórios do ecossistema.",
+   "snippet": "support leak check for new style region constraint",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "support leak check for new style region constraint",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "type-safety",
+     "static-analysis",
+     "validation"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "system-design"
+    ]
+   }
+  },
+  {
+   "id": 22740,
+   "url": "https://github.com/rust-lang/rust/pull/163936",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "trait_selection: Restore type-op solver constraints",
+   "titlePt": "trait_selection: restaurar restrições do solver type-op",
+   "summaryPt": "Este commit ajusta o módulo trait_selection para restaurar as restrições do solver type-op. A mudança move o caso de borrow local para fora do teste de passagem do type-op e registra a falha completa de assumptions-on-binders em um teste separado, mantendo as revisões default e next-solver passando; a correção separada para o tempo de vida do corpo fica fora desta alteração. Além disso, para evitar regressões de desempenho, o armazenamento inline de RegionConstraint passou a ser encapsulado em Option<Box<...>>, em que None representa restrições trivialmente verdadeiras. Isso impede que cada resposta de cache de consulta seja inflada com SmallVecs aninhados quando assumptions-on-binders está desabilitado. Na fusão, as restrições são re-canonicalizadas e voltam a None quando a combinação se torna trivialmente verdadeira.",
+   "snippet": "trait_selection: Restore type-op solver constraints",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "trait_selection: Restore type-op solver constraints",
+   "kind": "release",
+   "section": "Compiler",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "caching"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22741,
+   "url": "https://github.com/rust-lang/rust/pull/166774",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "add FileExt::set_nonblocking and OpenOptionsExt::nonblocking",
+   "titlePt": "Adicionar FileExt::set_nonblocking e OpenOptionsExt::nonblocking",
+   "summaryPt": "Este pull request adiciona dois novos métodos instáveis à biblioteca padrão do Rust: `FileExt::set_nonblocking` e `OpenOptionsExt::nonblocking`, sob a feature `file_nonblocking`. A implementação segue a proposta do libs-team (rust-lang/libs-team#842) e tem como issue de rastreamento a rust-lang#166775. Para não quebrar implementações existentes, os métodos possuem corpos padrão: `set_nonblocking` retorna `Unsupported` e `nonblocking(true)` cai para `custom_flags(O_NONBLOCK)`. As structs `File` e `OpenOptions` sobrescrevem esses padrões com implementações reais. O PR foi mesclado com sucesso e integrado ao projeto.",
+   "snippet": "add FileExt::set_nonblocking and OpenOptionsExt::nonblocking",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "add FileExt::set_nonblocking and OpenOptionsExt::nonblocking",
+   "kind": "release",
+   "section": "Library",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "async",
+     "concurrency",
+     "api-design"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "api-design"
+    ]
+   }
+  },
+  {
+   "id": 22742,
+   "url": "https://github.com/rust-lang/rust/pull/166694",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "expose the lower bound of multibyte characters",
+   "titlePt": "Expor o limite inferior de caracteres multibyte",
+   "summaryPt": "Esta mudança no Rust expõe o limite inferior dos caracteres multibyte durante a decodificação reversa. O objetivo é facilitar a verificação de valores ASCII: ao entrar no ramo multibyte, já se sabe que o caractere não é ASCII, eliminando uma instrução no loop principal. O resultado é um ganho de cerca de 1,5% no benchmark svg-parse. A alteração foi feita via pull request #166694 e passou pelo processo de revisão da equipe de bibliotecas do Rust.",
+   "snippet": "expose the lower bound of multibyte characters",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "expose the lower bound of multibyte characters",
+   "kind": "release",
+   "section": "Library",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22743,
+   "url": "https://github.com/rust-lang/rust/pull/166692",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fast-path integral formatting without padding or prefixes",
+   "titlePt": "Formatação integral de caminho rápido sem preenchimento ou prefixos",
+   "summaryPt": "Este pull request introduz uma otimização na formatação de strings em Rust, especificamente para números inteiros. Ao adicionar um caminho rápido (fast-path) que ignora preenchimento e prefixos desnecessários, o código reduz a sobrecarga de formatação, acelerando operações comuns de conversão de inteiros para string. A mudança foi integrada ao compilador Rust após revisão e testes automatizados, e também foi referenciada em outros projetos do ecossistema, como miri, cranelift e clippy. O objetivo é melhorar o desempenho geral sem alterar a semântica da formatação.",
+   "snippet": "fast-path integral formatting without padding or prefixes",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fast-path integral formatting without padding or prefixes",
+   "kind": "release",
+   "section": "Library",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization"
+    ],
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22744,
+   "url": "https://github.com/rust-lang/rust/pull/166593",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix Cycle::size_hint for clones that differ from the original",
+   "titlePt": "Correção do Cycle::size_hint para clones que diferem do iterador original",
+   "summaryPt": "Este pull request corrige um bug na implementação do método `size_hint` do iterador `Cycle` na biblioteca padrão do Rust. O problema era que a função usava `orig.size_hint()` (onde `orig` é um clone do iterador original) para decidir se o ciclo seria vazio ou infinito. No entanto, o trait `Clone` não garante que cópias produzam os mesmos itens, então essa suposição era incorreta. A correção altera a lógica para basear a dica de tamanho no estado atual do iterador vivo (o restante dos elementos), sem definir um limite superior. Com isso, o comportamento fica correto mesmo quando os clones diferem do original. O commit foi integrado ao Rust e também referenciado em outros projetos como Miri e rustc_codegen_gcc.",
+   "snippet": "fix Cycle::size_hint for clones that differ from the original",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix Cycle::size_hint for clones that differ from the original",
+   "kind": "release",
+   "section": "Library",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "reliability"
+    ],
+    "content-type": [
+     "deep-dive",
+     "explainer"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22745,
+   "url": "https://github.com/rust-lang/rust/pull/167059",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix interaction between io::copy and Seek on Take",
+   "titlePt": "Correção da interação entre io::copy e Seek em Take",
+   "summaryPt": "Este PR corrige um bug na biblioteca padrão do Rust relacionado ao uso de `io::copy` com o adaptador `Take`. A função `io::copy` utilizava `Take::set_limit` para \"consumir\" a quantidade de bytes lidos pelo leitor interno, mas essa chamada também zerava o contador de bytes já lidos, fazendo com que `Take::position` e os métodos do trait `Seek` se comportassem de forma incorreta. A correção ajusta essa interação para que o limite seja atualizado sem afetar a posição registrada pelo `Take`, garantindo o funcionamento adequado das operações de seek e cópia. A mudança foi feita por joboet no PR #167059 e integrada ao projeto por meio de um rollup de merges.",
+   "snippet": "fix interaction between io::copy and Seek on Take",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix interaction between io::copy and Seek on Take",
+   "kind": "release",
+   "section": "Library",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "reliability"
+    ],
+    "content-type": [
+     "release-announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "streams",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22746,
+   "url": "https://github.com/rust-lang/rust/pull/166896",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "optimize Layout::repeat_packed",
+   "titlePt": "Otimizar Layout::repeat_packed",
+   "summaryPt": "Este pull request propõe uma otimização para `Layout::repeat_packed`, função bastante usada por rotinas de realocação de vetores. A mudança simplifica a implementação e reduz o tamanho do código gerado, especialmente quando o `Layout` é conhecido em tempo de compilação. No exemplo com `Layout::new::<u64>()`, o assembly resultante fica consideravelmente menor após a alteração, enquanto o caminho que recebe um `Layout` em tempo de execução permanece inalterado. A alteração foi revisada e integrada ao Rust.",
+   "snippet": "optimize Layout::repeat_packed",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "optimize Layout::repeat_packed",
+   "kind": "release",
+   "section": "Library",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "optimization",
+     "performance"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22747,
+   "url": "https://github.com/rust-lang/rust/pull/166861",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "widen isize to a signed type in carrying_mul_add fallback",
+   "titlePt": "Ampliar `isize` para um tipo com sinal no fallback de `carrying_mul_add`",
+   "summaryPt": "Esta mudança ajusta o fallback do intrínseco `carrying_mul_add`, usado por `isize::carrying_mul` e `isize::carrying_mul_add`, para converter `isize` em um tipo com sinal. Antes, o fallback usava o tipo sem sinal `UDoubleSize`, o que fazia operandos negativos serem estendidos como valores grandes sem sinal, podendo causar estouro aritmético. Embora o resultado final com wrap fosse correto, isso falhava no Miri, no GCC e na avaliação em tempo de compilação quando o `core` era construído com verificações de estouro. Além da correção, o PR também adiciona testes das macros `int_module!` e `uint_module!` para `isize` e `usize`, respectivamente. Esses testes falhavam sem a correção em Miri, GCC e const eval, confirmando a necessidade do ajuste.",
+   "snippet": "widen isize to a signed type in carrying_mul_add fallback",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "widen isize to a signed type in carrying_mul_add fallback",
+   "kind": "release",
+   "section": "Library",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "type-safety",
+     "reliability",
+     "testing"
+    ],
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22748,
+   "url": "https://github.com/rust-lang/cargo/pull/17826",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "timings: stabilize -Zmem-stats",
+   "titlePt": "timings: estabilizar -Zmem-stats",
+   "summaryPt": "O recurso de estatísticas de memória por unidade de compilação, ativado pela flag -Zmem-stats, será estabilizado na versão 1.103 do Rust. A partir dessa mudança, o comando com --timings passará a capturar automaticamente o pico de uso de memória em plataformas suportadas, sem necessidade de flags adicionais. A estabilização foi confirmada no pull request rust-lang#17577 e integrada ao branch master.",
+   "snippet": "timings: stabilize -Zmem-stats",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "timings: stabilize -Zmem-stats",
+   "kind": "release",
+   "section": "Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "profiling",
+     "performance"
+    ],
+    "content-type": [
+     "release-announcement",
+     "version-release"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "profiling",
+     "performance-optimization",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22749,
+   "url": "https://github.com/rust-lang/cargo/pull/17847",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "compile: On Mac, hardlink artifacts instead of copy",
+   "titlePt": "compile: No macOS, usar hard links em vez de cópia para artefatos",
+   "summaryPt": "Esta mudança no Cargo faz com que, no macOS, os artefatos de compilação sejam criados como hard links em vez de cópias. Isso reduz o espaço em disco de forma constante e diminui a sobrecarga de tempo de build, especialmente em builds sem alterações (no-op). Projetos como cargo script e Bevy, que geram muitos artefatos ou exemplos grandes, devem se beneficiar diretamente. A alteração reverte um commit anterior que tentava corrigir um bug no macOS 12.0.1. Desde então, o XNU do macOS 15 corrigiu um problema de VFS relacionado, e o Cargo mudou a forma como nomes de binários são tratados no diretório de build, tornando o problema original improvável. O autor também menciona que, embora o macOS 14 esteja EOL, o Rust ainda suporta versões antigas, mas considera a troca aceitável — apesar de degradar o comportamento para binários executados imediatamente em versões antigas do sistema. A correção resolve a issue rust-lang#17467.",
+   "snippet": "compile: On Mac, hardlink artifacts instead of copy",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "compile: On Mac, hardlink artifacts instead of copy",
+   "kind": "release",
+   "section": "Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "optimization",
+     "performance",
+     "developer-productivity"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22750,
+   "url": "https://github.com/rust-lang/cargo/pull/17851",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "add jemalloc feature to use jemalloc as cargo's memory allocator",
+   "titlePt": "Adicionar suporte a jemalloc como alocador de memória do Cargo",
+   "summaryPt": "Esta alteração propõe a adição de um recurso (feature) ao Cargo, o gerenciador de pacotes do Rust, para permitir que ele utilize o jemalloc como alocador de memória. O jemalloc é um alocador conhecido por seu bom desempenho e eficiência em cenários de alta concorrência. A mudança introduz um flag de compilação que, quando ativado, faz com que o Cargo use jemalloc em vez do alocador padrão do sistema, potencialmente melhorando a velocidade e reduzindo o consumo de memória em determinadas cargas de trabalho. O recurso é opcional, permitindo que os usuários escolham entre o alocador padrão e o jemalloc conforme suas necessidades. No momento, a alteração está aguardando revisão da equipe.",
+   "snippet": "add jemalloc feature to use jemalloc as cargo's memory allocator",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "add jemalloc feature to use jemalloc as cargo's memory allocator",
+   "kind": "release",
+   "section": "Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization"
+    ],
+    "content-type": [
+     "release-announcement",
+     "tooling"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "performance-optimization",
+     "cli-tools"
+    ]
+   }
+  },
+  {
+   "id": 22751,
+   "url": "https://github.com/rust-lang/cargo/pull/17512",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "add support for build-dir artifact duplication",
+   "titlePt": "Adicionar suporte para duplicação de artefatos do diretório de build",
+   "summaryPt": "Esta PR implementa um sistema de armazenamento compartilhado no Cargo para permitir deduplicação e cache entre diferentes workspaces. Uma nova estrutura é criada em $CARGO_HOME/storage/v1, contendo um diretório 'objects' para armazenar artefatos identificados por hash blake3 e um 'build-index' para rastrear a última utilização dos manifests de build. Durante a compilação, os arquivos de saída são hasheados e deduplicados via reflink (ou hardlink como fallback), substituindo cópias locais por referências ao armazenamento compartilhado. A coleta de lixo usa um algoritmo de marcação e varredura para remover objetos não referenciados, caminhando pelos manifests recentes e apagando usos antigos. O overhead de performance fica entre 1% e 3%, principalmente em builds frios devido ao hashing, mas a redução de uso de disco varia de 20% a 50%. A PR também levanta questões em aberto sobre configuração, exclusão de scripts de build, integração com cargo clean e preferência por reflinks, deixando claro que o cache de unidades está fora do escopo desta etapa.",
+   "snippet": "add support for build-dir artifact duplication",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "add support for build-dir artifact duplication",
+   "kind": "release",
+   "section": "Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "caching",
+     "architecture",
+     "optimization",
+     "performance"
+    ],
+    "content-type": [
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "caching",
+     "workspaces",
+     "system-design",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22752,
+   "url": "https://github.com/rust-lang/cargo/pull/17835",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "take unit locks for build script units",
+   "titlePt": "Adicionar bloqueios de unidades para scripts de build",
+   "summaryPt": "Esta mudança corrige um problema no mecanismo de bloqueio fino (fine-grain locking) do compilador Rust. Anteriormente, apenas unidades rustc eram bloqueadas quando a opção -Zfine-grain-locking estava habilitada, deixando outras unidades modificadas, especialmente as de execução de scripts de build, sem proteção. O autor reconhece que isso foi um erro de lógica (um parênteses aninhado incorretamente) e, apesar de ser um bug conhecido há quase um ano, só agora foi corrigido. A alteração é simples e adiciona bloqueio também para as unidades de scripts de build, garantindo maior segurança durante a compilação.",
+   "snippet": "take unit locks for build script units",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "take unit locks for build script units",
+   "kind": "release",
+   "section": "Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "concurrency"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22753,
+   "url": "https://github.com/rust-lang/rust/pull/166873",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "correctly concatenate parts of the doctests to not break the line offset",
+   "titlePt": "Corrigir concatenação de partes de doctests para não quebrar o deslocamento de linhas",
+   "summaryPt": "Este PR do rustdoc corrige a concatenação das partes de doctests para não quebrar o cálculo do deslocamento de linhas (line offset). O problema estava na forma como o line_offset era computado, considerada subótima, o que podia gerar erros ao combinar trechos de testes de documentação. A solução adota uma abordagem mais completa para esse cálculo, embora os autores reconheçam que ainda não é a ideal. A alteração também inclui um teste de regressão e foi incorporada ao rustc por meio de um rollup de PRs.",
+   "snippet": "correctly concatenate parts of the doctests to not break the line offset",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "correctly concatenate parts of the doctests to not break the line offset",
+   "kind": "release",
+   "section": "Rustdoc",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "testing"
+    ],
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22754,
+   "url": "https://github.com/rust-lang/rust/pull/167113",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "improve display of tuples in rendered HTML",
+   "titlePt": "Melhorar a exibição de tuplas no HTML gerado",
+   "summaryPt": "Esta mudança tem como objetivo melhorar a forma como tuplas são exibidas no HTML gerado pelo rustdoc, a ferramenta de documentação do Rust. A alteração passou pela revisão das equipes relevantes e foi integrada ao fluxo de testes e mesclada ao projeto. O trabalho também inclui um teste rustdoc-json para argumentos de função do tipo tupla, que havia sido esquecido em um PR anterior (#167113), dando continuidade ao acompanhamento da issue #97048.",
+   "snippet": "improve display of tuples in rendered HTML",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "improve display of tuples in rendered HTML",
+   "kind": "release",
+   "section": "Rustdoc",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "ui",
+     "ux"
+    ],
+    "content-type": [
+     "announcement",
+     "tooling"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "frontend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "html",
+     "web-development",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22755,
+   "url": "https://github.com/rust-lang/rustfmt/pull/6615",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix incorrect whitespace modifications to non-rust code blocks",
+   "titlePt": "Corrige modificações incorretas de espaços em branco em blocos de código não-Rust",
+   "summaryPt": "Esta alteração corrige problemas de espaçamento em blocos de código que não são da linguagem Rust. O ajuste resolve duas falhas: espaços em branco estavam sendo adicionados indevidamente à primeira linha em branco do bloco, e a última linha em branco estava sendo removida. As correções referem-se aos problemas rust-lang#6609 e rust-lang#6015.",
+   "snippet": "fix incorrect whitespace modifications to non-rust code blocks",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix incorrect whitespace modifications to non-rust code blocks",
+   "kind": "release",
+   "section": "Rustfmt",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22756,
+   "url": "https://github.com/rust-lang/rustfmt/pull/7289",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix wrong arg to cargo version",
+   "titlePt": "Correção de argumento errado para cargo version",
+   "summaryPt": "Este commit corrige um argumento incorreto passado ao comando `cargo version`. O ajuste garante que a opção certa seja utilizada para exibir corretamente as informações de versão do Cargo, o gerenciador de pacotes da linguagem Rust. O conteúdo da alteração inclui trechos da saída de ajuda do Cargo e metadados de versão, indicando que a correção foi validada em diferentes plataformas, como Windows e macOS, com a versão nightly 1.102.0.",
+   "snippet": "fix wrong arg to cargo version",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix wrong arg to cargo version",
+   "kind": "release",
+   "section": "Rustfmt",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "reference",
+     "version-release"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "package-management",
+     "cli-tools"
+    ]
+   }
+  },
+  {
+   "id": 22757,
+   "url": "https://github.com/rust-lang/rustfmt/pull/7299",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix: don't collapse StructRest::Base with ast::ExprKind::Range(None, _, _)",
+   "titlePt": "Correção: não colapsar StructRest::Base com ast::ExprKind::Range(None, _, _)",
+   "summaryPt": "Esta correção ajusta o tratamento de `StructRest::Base` (representado como `..X`) no Rust. Quando o termo `X` é uma expressão de intervalo (`ast::ExprKind::Range`) sem lado direito, o código gerado pode ficar ambíguo ou inválido. A mudança evita que `StructRest::Base` e o `Range` sejam colapsados sem separação, garantindo a inserção de um espaço quando não há RHS. Assim, a impressorão do código-fonte mantém a sintaxe correta e sem ambiguidades.",
+   "snippet": "fix: don't collapse StructRest::Base with ast::ExprKind::Range(None, _, _)",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix: don't collapse StructRest::Base with ast::ExprKind::Range(None, _, _)",
+   "kind": "release",
+   "section": "Rustfmt",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22758,
+   "url": "https://github.com/rust-lang/rustfmt/pull/7286",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "lint: run rustfmt for line in test",
+   "titlePt": "lint: executar rustfmt em linha de teste",
+   "summaryPt": "Este PR aplica o rustfmt em uma linha específica de um arquivo de teste que não estava devidamente formatada. A alteração inclui o uso da configuração `error_on_line_overflow=false` para permitir a formatação sem gerar erro de overflow de linha. O autor apenas executou o formatador e fez o commit da correção. Durante a revisão, um mantenedor questiona se o arquivo `tests/rustfmt/main.rs` está intencionalmente excluído da formatação dogfooding e como o rustfmt foi executado para gerar o diff. O autor reconhece que o diff em si está correto, mas que a exclusão é um sintoma de algo maior, e diz que pretende investigar a formatação do `tests/rustfmt/main.rs` separadamente.",
+   "snippet": "lint: run rustfmt for line in test",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "lint: run rustfmt for line in test",
+   "kind": "release",
+   "section": "Rustfmt",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "static-analysis",
+     "clean-code"
+    ],
+    "content-type": [
+     "tooling"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22759,
+   "url": "https://github.com/rust-lang/rustfmt/pull/7271",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "properly gate style edition 2027 config value",
+   "titlePt": "Corrigir o bloqueio do valor de configuração style edition 2027",
+   "summaryPt": "Esta mudança visa aplicar corretamente o controle (gate) sobre o valor de configuração `style_edition=2027`, seguindo o comportamento já existente para outros valores instáveis. O autor observa que, até onde se sabe, o uso de `--config style_edition=2027` não é bloqueado em versões nightly, e que isso é intencional. A alteração foi revisada, passou por ajustes e acabou sendo mesclada, com a branch correspondente sendo excluída em seguida.",
+   "snippet": "properly gate style edition 2027 config value",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "properly gate style edition 2027 config value",
+   "kind": "release",
+   "section": "Rustfmt",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "governance",
+     "compliance",
+     "validation"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22760,
+   "url": "https://github.com/rust-lang/rust-clippy/pull/18164",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "absolute_paths: do not lint paths in nested UseTrees",
+   "titlePt": "absolute_paths: não verificar caminhos em UseTrees aninhados",
+   "summaryPt": "Esta alteração corrige o comportamento do lint `absolute_paths` do Clippy, que passava a emitir avisos indevidamente para caminhos em árvores de uso aninhadas. A correção faz com que o lint ignore esses caminhos, evitando falsos positivos. Também foram incluídos ajustes nos testes e no changelog. A issue referenciada é a #18123.",
+   "snippet": "absolute_paths: do not lint paths in nested UseTrees",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "absolute_paths: do not lint paths in nested UseTrees",
+   "kind": "release",
+   "section": "Clippy",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "static-analysis"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22761,
+   "url": "https://github.com/rust-lang/rust-clippy/pull/17970",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "unused_async_trait_impl: don't lint inherent methods",
+   "titlePt": "unused_async_trait_impl: não lintar métodos inerentes",
+   "summaryPt": "A correção ajusta o lint `unused_async_trait_impl` do Clippy para que ele não sinalize métodos async em blocos `impl` inerentes (inherent impl blocks). Antes, o lint era disparado tanto para itens de trait quanto para métodos inerentes, gerando um falso positivo que já era coberto pelo lint `unused_async`. A solução adiciona uma guarda que verifica se o item do `impl` é de fato um trait, usando `ImplItemImplKind::Trait`. Também foi incluído um teste de regressão com um método async inerente que não deve ser lintado, e os testes de UI, formatação e dogfood passaram localmente.",
+   "snippet": "unused_async_trait_impl: don't lint inherent methods",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "unused_async_trait_impl: don't lint inherent methods",
+   "kind": "release",
+   "section": "Clippy",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "static-analysis",
+     "testing"
+    ],
+    "content-type": [
+     "tooling"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "async-await",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22762,
+   "url": "https://github.com/rust-lang/rust-clippy/pull/18192",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "vec_init_then_push: don't suggest mut in the assignment form",
+   "titlePt": "vec_init_then_push: não sugerir mut na forma de atribuição",
+   "summaryPt": "Esta mudança corrige um bug no lint `vec_init_then_push` do Clippy. Quando um `Vec` era criado por atribuição a uma variável já existente e depois usado de forma mutável após os pushes, a sugestão gerada era `mut v = vec![..];`, o que não é Rust válido. A mutabilidade pertence à ligação existente, então a correção garante que o `mut` só seja adicionado quando a sugestão envolve um `let`. Assim, sugestões para atribuições não recebem o prefixo `mut` incorreto. A alteração é pequena e focada: a verificação `needs_mut` agora é executada apenas ao construir uma sugestão com `let`. A revisão da comunidade aprovou a mudança.",
+   "snippet": "vec_init_then_push: don't suggest mut in the assignment form",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "vec_init_then_push: don't suggest mut in the assignment form",
+   "kind": "release",
+   "section": "Clippy",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "static-analysis"
+    ],
+    "content-type": [
+     "release-announcement"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22763,
+   "url": "https://github.com/rust-lang/rust-clippy/pull/18050",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "add an option to ignore single line closures for implicit_return",
+   "titlePt": "Adicionar opção para ignorar closures de linha única no implicit_return",
+   "summaryPt": "O artigo descreve uma solicitação de recurso para incluir uma opção que ignore closures de uma linha na verificação de retorno implícito (implicit_return). A mudança foi proposta como um pull request, cujo título foi ajustado ao longo do tempo para refletir melhor o objetivo. O autor passou por etapas de revisão, com o status alternando entre aguardando ação do autor e aguardando revisão, indicando que o recurso estava em análise pela comunidade.",
+   "snippet": "add an option to ignore single line closures for implicit_return",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "add an option to ignore single line closures for implicit_return",
+   "kind": "release",
+   "section": "Clippy",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "static-analysis",
+     "clean-code"
+    ],
+    "content-type": [
+     "tooling",
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22764,
+   "url": "https://github.com/rust-lang/rust-clippy/pull/18177",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix default_numeric_fallback for named enum variant fields",
+   "titlePt": "Corrige default_numeric_fallback para campos de variantes de enum nomeados",
+   "summaryPt": "O lint default_numeric_fallback do Clippy emitia falsos positivos ao analisar literais sem sufixo em campos de variantes de enum declarados com tipo inteiro explícito, como i32. O problema ocorria porque, no ramo ExprKind::Struct de visit_expr, o Clippy só verificava os tipos declarados dos campos quando adt_def.is_struct() retornava true, ignorando o caso de enums. A correção faz com que, para expressões de enum, o Clippy resolva o qpath para identificar a variante referenciada e use os tipos declarados dos campos dessa variante. Também foi adicionado um teste de regressão que garante que um literal 1 sem sufixo em um campo i32 da segunda variante do enum não dispare o lint. O changelog registra a mudança como correção de falsos positivos do default_numeric_fallback para literais em campos de variantes de enum nomeados.",
+   "snippet": "fix default_numeric_fallback for named enum variant fields",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix default_numeric_fallback for named enum variant fields",
+   "kind": "release",
+   "section": "Clippy",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "static-analysis",
+     "type-safety"
+    ],
+    "content-type": [
+     "release-announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22765,
+   "url": "https://github.com/rust-lang/rust-clippy/pull/17852",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix just_underscores_and_digits lint attribute handling",
+   "titlePt": "Correção no tratamento do lint just_underscores_and_digits",
+   "summaryPt": "Esta pull request, submetida ao repositório da linguagem Rust, corrige a forma como o lint `just_underscores_and_digits` lida com atributos e padrões de correspondência. O autor, arifd, identificou que a ligação (binding) `__` era considerada não utilizada, disparando o aviso do lint. A solução adotada foi substituir o uso de `__` pelo padrão curinga `_`, que expressa de forma explícita a intenção de ignorar o valor, evitando assim que o lint seja acionado de maneira indevida. O PR passou por ciclos de revisão e ajustes de status (draft e pronto para revisão) antes de ser finalizado.",
+   "snippet": "fix just_underscores_and_digits lint attribute handling",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix just_underscores_and_digits lint attribute handling",
+   "kind": "release",
+   "section": "Clippy",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "static-analysis",
+     "clean-code"
+    ],
+    "content-type": [
+     "tooling"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22766,
+   "url": "https://github.com/rust-lang/rust-analyzer/pull/22586",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "avoid panic in struct/tuple assists when macro expands usage twice",
+   "titlePt": "Evitar pânico em assists de struct/tuple quando macro expande uso duas vezes",
+   "summaryPt": "Este artigo descreve a correção de um bug que causava pânico em assists do rust-analyzer relacionados a structs e tuplas quando uma macro expandia o mesmo uso mais de uma vez. O problema ocorria porque o `FindUsages` desce em expansões de macro e emite um `FileReference` para cada ponto de expansão. Quando uma `macro_rules!` expandia `$e` duas vezes, assists como `destructure_tuple_binding`, `destructure_struct_binding`, `convert_named_struct_to_tuple_struct` e `convert_tuple_struct_to_named_struct` processavam cada referência de forma independente, registrando duas chamadas `replace_all` para o mesmo intervalo de código-fonte. Como o `edit_algo` exige alterações sem interseção, isso causava pânico em builds de debug/teste e falha silenciosa em builds de release. A solução aplicada foi deduplicar as referências pelo intervalo de código-fonte antes de processá-las, evitando o conflito e garantindo que cada intervalo seja tratado apenas uma vez. A correção resolve os problemas relatados nos bugs rust-lang#22555, rust-lang#22556, rust-lang#22557 e rust-lang#22558.",
+   "snippet": "avoid panic in struct/tuple assists when macro expands usage twice",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "avoid panic in struct/tuple assists when macro expands usage twice",
+   "kind": "release",
+   "section": "Rust-Analyzer",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "error-handling",
+     "refactoring",
+     "debugging",
+     "static-analysis"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "error-handling"
+    ]
+   }
+  },
+  {
+   "id": 22767,
+   "url": "https://github.com/rust-lang/rust-analyzer/pull/23692",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "do not exclude non-visible sub items",
+   "titlePt": "Não excluir subitens não visíveis",
+   "summaryPt": "Esta alteração no rust-analyzer ajusta o comportamento da configuração `rust-analyzer.completion.autoimport.exclude` para não excluir subitens que não são visíveis no escopo atual. O exemplo mostra que, antes, importar `mem` (de `std::mem`) era bloqueado porque existia uma importação privada (`use crate::{mem, ptr};`) dentro de `std::intrinsics`. Agora, após a mudança, é possível importar `std::mem` normalmente, mesmo com a existência dessa importação privada.",
+   "snippet": "do not exclude non-visible sub items",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "do not exclude non-visible sub items",
+   "kind": "release",
+   "section": "Rust-Analyzer",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "dev-experience"
+    ],
+    "content-type": [
+     "tooling",
+     "announcement"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22768,
+   "url": "https://github.com/rust-lang/rust-analyzer/pull/23774",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "don't offer unwrap_type_to_generic_arg on trait references",
+   "titlePt": "Não oferecer unwrap_type_to_generic_arg em referências a traits",
+   "summaryPt": "Este artigo descreve uma correção de bug no rust-analyzer: a assistência de código `unwrap_type_to_generic_arg` estava sendo oferecida em locais onde não deveria, como em type bounds e no trait de um `impl ... for`. A correção faz com que a assistência seja ocultada quando o tipo está diretamente dentro de um bound ou quando o tipo sob o cursor é o trait de um impl, mas continua sendo exibida para tipos dentro dos argumentos genéricos do trait, como `Wrapper<i32>` em `From<Wrapper<i32>>`. O autor também adiciona testes para garantir o comportamento esperado nos diferentes casos.",
+   "snippet": "don't offer unwrap_type_to_generic_arg on trait references",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "don't offer unwrap_type_to_generic_arg on trait references",
+   "kind": "release",
+   "section": "Rust-Analyzer",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "refactoring",
+     "dev-experience",
+     "developer-productivity"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22769,
+   "url": "https://github.com/rust-lang/rust-analyzer/pull/23728",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix event loop panic due to library files",
+   "titlePt": "Corrigir pânico no loop de eventos por arquivos de biblioteca",
+   "summaryPt": "O commit corrige um pânico (panic) no loop de eventos principal do rust-analyzer, que encerrava o processo inteiro. O problema ocorria por causa de chamadas a `vfs.file_id(path).unwrap()` em arquivos de biblioteca, que estão presentes em mem_docs (documentos em memória) mas não no VFS. Como o código apenas coletava itens do VFS para listar os arquivos aos quais se inscrever, é seguro ignorar caminhos que não estão no VFS. A correção evita o pânico ao lidar com esses arquivos. O bug aparecia quando clientes usavam o recurso update_tests (do VS Code) ou push diagnostics, comum em clientes LSP simples como Claude Code. O diagnóstico foi auxiliado por um LLM.",
+   "snippet": "fix event loop panic due to library files",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix event loop panic due to library files",
+   "kind": "release",
+   "section": "Rust-Analyzer",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "error-handling",
+     "reliability"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "event-loop",
+     "error-handling",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22770,
+   "url": "https://github.com/rust-lang/rust-analyzer/pull/23790",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix Find All References on private functions in include! files",
+   "titlePt": "Correção de 'Find All References' para funções privadas em arquivos include!",
+   "summaryPt": "Esta alteração corrige o recurso \"Find All References\" (Localizar Todas as Referências) para que ele encontre corretamente referências a funções privadas definidas em arquivos incluídos por meio da macro `include!`. Antes, referências presentes nesses arquivos podiam não ser localizadas. A implementação ajusta o processamento das invocações de macro, coletando os IDs dos arquivos incluídos e associando-os aos módulos correspondentes. Também é adicionado um teste que verifica o cenário de ir para uma referência de uma função privada em arquivos incluídos.",
+   "snippet": "fix Find All References on private functions in include! files",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix Find All References on private functions in include! files",
+   "kind": "release",
+   "section": "Rust-Analyzer",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "static-analysis"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22771,
+   "url": "https://github.com/rust-lang/rust-analyzer/pull/23775",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "resolve path to skip traits in unwrap_type_to_generic_arg",
+   "titlePt": "Resolver caminho para ignorar traits em unwrap_type_to_generic_arg",
+   "summaryPt": "Este artigo descreve uma correção para o problema #23770, que é um complemento ao PR #23774. A correção anterior verificava apenas a sintaxe do nome no código, mas agora a solução proposta resolve o caminho sob o cursor e pula a assistência quando o caminho resolve para um trait, conforme sugerido pelos mantenedores. Isso substitui as verificações de limite e implementação do PR anterior. Os testes existentes permanecem inalterados e continuam passando. O autor também menciona que usou Claude para aprender sobre o problema e sugerir a correção, que foi revisada e compreendida.",
+   "snippet": "resolve path to skip traits in unwrap_type_to_generic_arg",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "resolve path to skip traits in unwrap_type_to_generic_arg",
+   "kind": "release",
+   "section": "Rust-Analyzer",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "refactoring",
+     "static-analysis",
+     "dev-experience",
+     "developer-productivity"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22772,
+   "url": "https://github.com/rust-lang/rust-analyzer/pull/23760",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "macros: port to syn 3 and synstructure 0.14",
+   "titlePt": "macros: portar para syn 3 e synstructure 0.14",
+   "summaryPt": "Este pull request foi mesclado e realiza a migração das macros para as versões syn 3 e synstructure 0.14. A atualização exige ajustes no código para lidar com as mudanças introduzidas pela syn 3, como o novo campo `modifiers` nas structs de trait, a substituição de `Receiver::reference` por `Receiver::kind` e a remoção da conversão automática de `PatIdent` para `Pat` via `From`. O PR foi aprovado e incorporado ao branch master.",
+   "snippet": "macros: port to syn 3 and synstructure 0.14",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "macros: port to syn 3 and synstructure 0.14",
+   "kind": "release",
+   "section": "Rust-Analyzer",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "refactoring"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22773,
+   "url": "https://github.com/rust-lang/rust-analyzer/pull/23627",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "show outdated toolchain message as a non-modal notification",
+   "titlePt": "Notificação não modal para toolchain desatualizada",
+   "summaryPt": "O aviso de toolchain desatualizada no rust-analyzer, que antes aparecia como um diálogo modal para cada workspace a cada recarregamento, agora é exibido como uma notificação não modal. A nova notificação mantém o mesmo texto e inclui botões para abrir o arquivo rust-toolchain e para não mostrar o aviso novamente, seguindo o padrão já usado em outras notificações do cliente. Isso evita que o usuário precise fechar várias janelas bloqueantes ao longo do dia. Além disso, o handler personalizado de ShowMessageNotification foi removido, pois ele substituía o handler padrão do cliente de linguagem e fazia com que outras mensagens do servidor fossem silenciosamente descartadas. Em vez disso, a interceptação da mensagem de toolchain desatualizada agora é feita por meio da messageStrategy do vscode-jsonrpc, que vê todas as mensagens recebidas sem substituir o handler padrão, permitindo que as demais mensagens continuem sendo exibidas normalmente. A busca pelo arquivo rust-toolchain também foi corrigida: antes, apenas as pastas raiz dos workspaces do VS Code eram verificadas, o que não identificava corretamente o arquivo pertencente a cada workspace e podia abrir o arquivo errado. Agora, a busca percorre os diretórios a partir de cada workspace que possui toolchain desatualizada, de forma similar ao que o rustup faz, e workspaces sem esse arquivo recebem a mensagem original no nível de aviso correspondente. A correção também resolve o problema relatado no issue rust-lang#23626, com auxílio da Devin AI.",
+   "snippet": "show outdated toolchain message as a non-modal notification",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "show outdated toolchain message as a non-modal notification",
+   "kind": "release",
+   "section": "Rust-Analyzer",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "ux",
+     "dev-experience",
+     "error-handling",
+     "design-patterns"
+    ],
+    "content-type": [
+     "explainer",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "frontend",
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "error-handling"
+    ]
+   }
+  },
+  {
+   "id": 22774,
+   "url": "https://github.com/rust-lang/rust/pull/167295",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "std: Map ENOPROTOOPT and WSAENOPROTOOPT to Unsupported rather than Uncategorized",
+   "titlePt": "std: mapear ENOPROTOOPT e WSAENOPROTOOPT para Unsupported em vez de Uncategorized",
+   "summaryPt": "Este artigo propõe uma mudança na biblioteca padrão (std) para reclassificar os erros ENOPROTOOPT e WSAENOPROTOOPT, que atualmente são categorizados como Uncategorized, para a categoria Unsupported. A justificativa é que ambos os códigos indicam que uma opção de protocolo não é suportada, o que se alinha melhor com o significado de Unsupported, representando a falta de suporte do sistema operacional. A alteração está aguardando revisão do responsável e de outras partes interessadas.",
+   "snippet": "std: Map ENOPROTOOPT and WSAENOPROTOOPT to Unsupported rather than Uncategorized",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "std: Map ENOPROTOOPT and WSAENOPROTOOPT to Unsupported rather than Uncategorized",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "error-handling"
+    ],
+    "content-type": [
+     "explainer"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "error-handling",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22775,
+   "url": "https://github.com/rust-lang/rust/pull/163753",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "implement PartialEq<VecDeque<U>> for Vec<T>, &[T], &mut [T], [T; N], &[T; N] and &mut [T; N]",
+   "titlePt": "Implementar PartialEq<VecDeque<U>> para Vec, slices e arrays",
+   "summaryPt": "Esta pull request propõe a implementação do trait PartialEq para comparar VecDeque<U> diretamente com Vec<T>, slices (&[T] e &mut [T]), arrays [T; N] e referências a arrays (&[T; N] e &mut [T; N]). Isso permite usar o operador == entre esses tipos sem conversões manuais, facilitando a comparação de coleções de diferentes formatos na biblioteca padrão do Rust. A alteração está marcada como relevante para o time de bibliotecas (T-libs) e afeta a área de coleções (A-collections, A-vecdeque). O PR também reverte um commit anterior (df0599e), e está aguardando revisão dos responsáveis e de partes interessadas. A implementação amplia a consistência das comparações de igualdade entre tipos de coleções comuns no Rust.",
+   "snippet": "implement PartialEq<VecDeque<U>> for Vec<T>, &[T], &mut [T], [T; N], &[T; N] and &mut [T; N]",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "implement PartialEq<VecDeque<U>> for Vec<T>, &[T], &mut [T], [T; N], &[T; N] and &mut [T; N]",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "type-safety",
+     "api-design"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22776,
+   "url": "https://github.com/rust-lang/rust/pull/166789",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Document that SocketAddrV6 flowinfo is OS-dependent",
+   "titlePt": "Documentar que flowinfo de SocketAddrV6 é dependente do SO",
+   "summaryPt": "Este artigo aborda uma tarefa de documentação do Rust: esclarecer que o campo flowinfo da estrutura SocketAddrV6 é dependente do sistema operacional. O significado e a ordem dos bytes desse campo variam conforme o SO, e a biblioteca padrão do Rust apenas repassa o valor sem modificá-lo. Além disso, a RFC 3493, que substitui a RFC 2553, adia a definição completa de sin6_flowinfo para uma especificação futura. A issue recebeu os rótulos de documentação e de notas de lançamento, indicando que essa informação deve constar na documentação oficial e nas notas da próxima versão.",
+   "snippet": "Document that SocketAddrV6 flowinfo is OS-dependent",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Document that SocketAddrV6 flowinfo is OS-dependent",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "api-reference"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22777,
+   "url": "https://github.com/rust-lang/rust/pull/165447",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Fix Command::spawn, Command::status, and Command::exec returning InvalidInput error when env with interior nul byte was added and then removed/cleared out",
+   "titlePt": "Correção para erros InvalidInput em Command::spawn, status e exec com variável de ambiente removida",
+   "summaryPt": "Este artigo aborda uma correção no Rust para o problema de erro InvalidInput que ocorria ao remover ou limpar uma variável de ambiente contendo byte nulo interno. O código Unix do struct Command usa um campo chamado saw_nul para rastrear a presença de bytes nulos em argumentos, programa, diretório de trabalho ou variáveis de ambiente. Como esse flag é compartilhado, remover uma variável de ambiente problemática não limpava corretamente o flag, causando erros falsos posteriormente. A solução proposta é verificar a presença de bytes nulos diretamente durante a conversão das variáveis de ambiente para CStringArray, que é feita em Command::exec e Command::spawn, evitando a dependência do flag saw_nul para esse caso específico. Dessa forma, o erro é retornado apenas se realmente houver um byte nulo nas variáveis de ambiente em uso, corrigindo o problema para remoção e limpeza de variáveis.",
+   "snippet": "Fix Command::spawn, Command::status, and Command::exec returning InvalidInput error when env with interior nul byte was added and then removed/cleared out",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Fix Command::spawn, Command::status, and Command::exec returning InvalidInput error when env with interior nul byte was added and then removed/cleared out",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "error-handling",
+     "validation"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "child-processes",
+     "error-handling"
+    ]
+   }
+  },
+  {
+   "id": 22778,
+   "url": "https://github.com/rust-lang/rust/issues/121641",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Tracking Issue for OnceCell/Lock::get_mut_or_init",
+   "titlePt": "Issue de rastreamento para OnceCell/Lock::get_mut_or_init",
+   "summaryPt": "Esta é uma issue de rastreamento para a adição do método `get_mut_or_init` às estruturas `OnceCell` e `OnceLock` na biblioteca padrão do Rust. O método permite obter uma referência mutável ao valor interno, inicializando-o com uma closure caso ainda não tenha sido definido. A proposta está atrás do feature gate `#![feature(once_cell_get_mut)]` e inclui uma API pública específica para ambos os tipos. O histórico do recurso inclui um ACP (Acceptance Criteria Proposal), uma implementação inicial, a separação do método relacionado `get_mut_or_try_init` para outro feature gate, e está atualmente em período de comentários finais (FCP) antes da estabilização. Não há questões em aberto até o momento.",
+   "snippet": "Tracking Issue for OnceCell/Lock::get_mut_or_init",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Tracking Issue for OnceCell/Lock::get_mut_or_init",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "concurrency",
+     "api-design",
+     "state-management"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development",
+     "api-design",
+     "concurrency"
+    ]
+   }
+  },
+  {
+   "id": 22779,
+   "url": "https://github.com/rust-lang/rust/pull/166442",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Stabilize feature unix_kill_process_group",
+   "titlePt": "Estabilizar o recurso unix_kill_process_group",
+   "summaryPt": "O artigo apresenta uma proposta para estabilizar o recurso `unix_kill_process_group` na biblioteca padrão do Rust. O autor, @clarfonthey, já submeteu a mudança para revisão, e o próximo passo envolve a análise pelos membros da equipe marcados, como @ChrisDenton, @Mark-Simulacrum, @dtolnay, entre outros. Até o momento, não há preocupações listadas.",
+   "snippet": "Stabilize feature unix_kill_process_group",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Stabilize feature unix_kill_process_group",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "governance",
+     "open-source"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22780,
+   "url": "https://github.com/rust-lang/rust/pull/164200",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Guarantee that the global allocator never unwinds",
+   "titlePt": "Garantir que o alocador global nunca faça unwind",
+   "summaryPt": "A proposta apresentada busca garantir que o alocador global nunca realize unwind, ou seja, que não haja desenrolamento da pilha durante sua execução. Isso torna o comportamento do alocador mais previsível e seguro, evitando situações em que uma falha interna pudesse interromper o fluxo de forma inesperada. A mudança foi marcada como significativa o suficiente para passar por um processo de avaliação do time responsável (FCP), recebendo inicialmente o rótulo de necessidade de FCP e, posteriormente, a indicação de disposição para merge. O andamento reflete um cuidado adicional antes de a alteração ser estabilizada e incorporada ao projeto.",
+   "snippet": "Guarantee that the global allocator never unwinds",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Guarantee that the global allocator never unwinds",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "junk",
+   "tags": {
+    "concept-theme": [
+     "error-handling",
+     "reliability"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22781,
+   "url": "https://github.com/rust-lang/rust/pull/166245",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fmt: Implement Debug for Formatter",
+   "titlePt": "fmt: implementar Debug para Formatter",
+   "summaryPt": "Esta mudança adiciona a implementação da trait `Debug` para o tipo público `Formatter` no módulo `fmt`. Como o tipo não possuía essa implementação, o novo recurso facilita a inspeção dos especificadores de formato durante a depuração. Embora o uso de `.options()` possa ser mais adequado no futuro, quando estiver estável, a implementação adicionada é útil e não traz problemas. Por se tratar de uma nova implementação de trait, ela é inst-stable e fica disponível sob a nova feature `formatter_debug`.",
+   "snippet": "fmt: Implement Debug for Formatter",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fmt: Implement Debug for Formatter",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "debugging"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22782,
+   "url": "https://github.com/rust-lang/rust/pull/166148",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "stabilize Box::new_uninit_in and Box::new_zeroed_in",
+   "titlePt": "Estabilizar Box::new_uninit_in e Box::new_zeroed_in",
+   "summaryPt": "Esta proposta visa estabilizar as funções Box::new_uninit_in e Box::new_zeroed_in na biblioteca padrão do Rust. Essas APIs permitem alocar memória não inicializada ou zerada usando um alocador específico, oferecendo mais controle e eficiência em cenários de baixo nível. A mudança foi marcada como relevante para o time de bibliotecas (libs team) e passou pelo processo de FCP (Final Comment Period), com disposição para ser incorporada ao código. Isso indica que a estabilização está em fase avançada de revisão e deve seguir para aprovação oficial.",
+   "snippet": "stabilize Box::new_uninit_in and Box::new_zeroed_in",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "stabilize Box::new_uninit_in and Box::new_zeroed_in",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22783,
+   "url": "https://github.com/rust-lang/rust/pull/166184",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "std: map Haiku's B_UNSUPPORTED to ErrorKind::Unsupported",
+   "titlePt": "Mapear B_UNSUPPORTED do Haiku para ErrorKind::Unsupported no std",
+   "summaryPt": "Esta discussão em um PR do Rust propõe mapear o código de erro B_UNSUPPORTED do sistema operacional Haiku para a variante ErrorKind::Unsupported, em std::io. A mudança afeta apenas alvos de terceiro nível (tier 3) e, a princípio, um revisor considerou a alteração razoável, mas lembrou que modificar a categorização de códigos de erro normalmente exige um FCP (final comment period). Houve debate sobre se isso deveria passar pelo procedimento padrão: um participante argumentou que alvos tier 3 são como recursos nightly e não precisariam de revisão completa; outro contrapôs que mudanças de API mesmo para tier 3 devem seguir os trâmites normais, pois esses alvos podem subir para tier 2 ou tier 1 facilmente. A discussão termina sem consenso definitivo, com a sugestão de se aplicar o procedimento acordado.",
+   "snippet": "std: map Haiku's B_UNSUPPORTED to ErrorKind::Unsupported",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "std: map Haiku's B_UNSUPPORTED to ErrorKind::Unsupported",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "error-handling"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "error-handling",
+     "api-design",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22784,
+   "url": "https://github.com/rust-lang/rust/pull/165921",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Allocator: Document memory ownership, remove disjointness",
+   "titlePt": "Alocador: documentar posse de memória e remover disjointness",
+   "summaryPt": "O artigo descreve uma proposta de alteração na API de alocadores da linguagem Rust, atualmente em revisão pela equipe de bibliotecas. A mudança tem como foco documentar explicitamente a propriedade da memória gerenciada pelos alocadores e remover o requisito de 'disjointness' (não sobreposição) que existia anteriormente. A proposta é considerada insta-estável (insta-stable) e, por isso, passou por um processo de comentários finais (FCP) para decisão de integração. O PR é assinado por colaboradores como Max e Ralf Jung, além do autor principal.",
+   "snippet": "Allocator: Document memory ownership, remove disjointness",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Allocator: Document memory ownership, remove disjointness",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "api-reference",
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "api-design",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22785,
+   "url": "https://github.com/rust-lang/rust/issues/167074",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Add a volatile form of write_bytes to the language (opsem, lang)",
+   "titlePt": "Adicionar uma variante volátil de write_bytes à linguagem (opsem, lang)",
+   "summaryPt": "Este artigo propõe a adição de uma versão volátil da função write_bytes à linguagem Rust, discutida nos grupos de interesse de semântica operacional (opsem) e linguagem (lang). Atualmente, existe um espaço para essa operação no conjunto de operações voláteis, já suportada pelo LLVM e com um intrínseco interno, mas ainda não exposta publicamente. A especificação básica é que a operação compile para uma sequência não especificada de gravações voláteis que sobrescrevem a região de memória indicada, escrevendo em cada byte pelo menos uma vez. O compilador pode otimizar isso para uma chamada a memset, desde que trate essa chamada como uma operação primitiva fora do modelo abstrato (AM) e nunca a inline. Um caso de uso concreto é a limpeza de segredos em memória, zerando dados sensíveis. Hoje, os desenvolvedores precisam escolher entre abordagens especulativas (como memset seguido de um bloco asm vazio) ou opções com desempenho ou ergonomia ruins (como loops de operações voláteis ou asm inline). Uma versão volátil de write_bytes oferece uma alternativa segura e eficiente, e já há confirmação de que o intrínseco experimental gera código satisfatório. A proposta é adicionar essa operação de forma instável, com detalhes de nomenclatura e documentação a serem definidos posteriormente. Embora volatile seja tradicionalmente associado a MMIO, seu escopo foi ampliado para 'acessos fora do AM', onde um memset faz sentido. Não há indicação de que isso piore a geração de código, e mesmo que surjam alternativas melhores no futuro, a adição não seria um arrependimento.",
+   "snippet": "Add a volatile form of write_bytes to the language (opsem, lang)",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Add a volatile form of write_bytes to the language (opsem, lang)",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "opinion",
+     "analysis"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22786,
+   "url": "https://github.com/rust-lang/rust/pull/166351",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Error when #[export_name] is used on invalid targets",
+   "titlePt": "Erro ao usar #[export_name] em alvos inválidos",
+   "summaryPt": "Este artigo aborda um problema relacionado ao uso do atributo `#[export_name]` em alvos inválidos no Rust. O atributo, que permite controlar o nome exportado de um item, não deve ser aplicado a qualquer tipo de construção; quando usado indevidamente, o compilador deve emitir um erro adequado. A issue acompanha o processo de revisão e correção, incluindo atualizações de status e notas de versão, indicando que a correção foi aceita e integrada ao fluxo de testes do projeto.",
+   "snippet": "Error when #[export_name] is used on invalid targets",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Error when #[export_name] is used on invalid targets",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "junk",
+   "tags": {
+    "concept-theme": [
+     "validation"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22787,
+   "url": "https://github.com/rust-lang/rust/pull/166305",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "make repr_c_enums_larger_than_int deny-by-default and report-in-deps",
+   "titlePt": "Tornar `repr_c_enums_larger_than_int` negada por padrão e reportada em dependências",
+   "summaryPt": "A proposta altera o comportamento da lint `repr_c_enums_larger_than_int`, que atualmente é permitida por padrão, para que passe a ser negada por padrão (deny-by-default). Além disso, a lint também passará a ser reportada quando ocorrer em dependências, em vez de ser ignorada nesses casos. A mudança está sob revisão do time de linguagem da Rust (T-lang), com prioridade drag level 1, e faz parte do radar de itens que precisarão de discussão e eventual implementação pela equipe. O objetivo é endurecer as verificações relacionadas a enums com representação C que excedem o tamanho de `int`, incentivando código mais explícito e portável.",
+   "snippet": "make repr_c_enums_larger_than_int deny-by-default and report-in-deps",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "make repr_c_enums_larger_than_int deny-by-default and report-in-deps",
+   "kind": "news",
+   "section": "Final Comment Period - Rust",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "type-safety"
+    ],
+    "content-type": [
+     "announcement",
+     "roadmap"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22788,
+   "url": "https://github.com/rust-lang/cargo/issues/17858",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "min-publish-age: 1 yanked crate stales all unrelated crates",
+   "titlePt": "min-publish-age: um crate yanked invalida todos os crates não relacionados",
+   "summaryPt": "O artigo propõe uma nova regra para o cargo update quando uma versão em Cargo.lock foi yanked (marcada como obsoleta/retirada). A regra sugerida é: \"atualizar se alguma versão mais nova puder ser escolhida; caso contrário, manter a versão atual\". Hoje, se a versão yanked for destravada pelo cargo update, o cargo pode fazer downgrade ou falhar a resolução, o que é considerado contraintuitivo. Com a mudança, o cargo update manteria a versão yanked quando não houver uma mais nova disponível, e também quando nenhuma outra versão atender aos requisitos, em vez de gerar erro. A proposta não altera comandos que mantêm o lockfile, como cargo check ou cargo update para outras dependências, nem afeta resoluções sem lockfile (que nunca escolhem versões yanked) ou o uso de cargo update --precise. A motivação inclui o fato de que a documentação atual sugere que versões yanked permanecem no lockfile até ação explícita, e o comportamento de downgrade nunca foi claramente intencional. Além disso, o recurso min-publish-age herda esse problema, tornando o cargo update praticamente inutilizável após fixar uma versão muito recente. A principal desvantagem aceita é que cargo update foo não fará mais downgrade automático para uma versão mais antiga; o usuário precisaria usar cargo update foo --precise <versão>. O autor menciona que uma alternativa seria manter a versão yanked somente quando a resolução falhasse, mas a proposta central é evitar downgrades e erros inesperados, mantendo o lockfile estável.",
+   "snippet": "min-publish-age: 1 yanked crate stales all unrelated crates",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "min-publish-age: 1 yanked crate stales all unrelated crates",
+   "kind": "news",
+   "section": "Final Comment Period - Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "reliability",
+     "error-handling",
+     "dev-experience"
+    ],
+    "content-type": [
+     "opinion",
+     "analysis"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "dependency-management",
+     "package-management",
+     "supply-chain-security"
+    ]
+   }
+  },
+  {
+   "id": 22789,
+   "url": "https://github.com/rust-lang/cargo/pull/17784",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix(install)!: install.root is now always config relative",
+   "titlePt": "Correção no install: install.root agora é sempre relativo à configuração",
+   "summaryPt": "Este PR altera o comportamento de `install.root` no Cargo. Antes, quando o caminho informado em `install.root` era um caminho simples, sem separador de diretórios, ele era resolvido em relação ao diretório de trabalho atual (CWD). Caminhos contendo separadores já eram resolvidos em relação ao arquivo de configuração. Desde a versão 1.93 (lançada em 22/01/2026), um aviso de incompatibilidade futura foi emitido, indicando que o comportamento relativo ao CWD seria removido. Com esta mudança, `install.root` passa a ser sempre resolvido em relação ao arquivo de configuração, unificando o comportamento e eliminando a ambiguidade.",
+   "snippet": "fix(install)!: install.root is now always config relative",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix(install)!: install.root is now always config relative",
+   "kind": "news",
+   "section": "Final Comment Period - Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "deprecation-notice"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "package-management",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22790,
+   "url": "https://github.com/rust-lang/cargo/pull/17844",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "fix(config)!: Don't merge alias between layers",
+   "titlePt": "fix(config)!: Não mesclar aliases entre camadas",
+   "summaryPt": "Este PR corrige um comportamento indesejado na mesclagem de aliases entre diferentes camadas de configuração. A mudança foi discutida e considerada um bug, tornando a busca por aliases mais consistente e facilitando a documentação. Os testes foram prototipados com auxílio de LLM.",
+   "snippet": "fix(config)!: Don't merge alias between layers",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "fix(config)!: Don't merge alias between layers",
+   "kind": "news",
+   "section": "Final Comment Period - Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "architecture",
+     "testing"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22791,
+   "url": "https://github.com/rust-lang/cargo/pull/17533",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "feat: stabilize -Cembed-metadata=no as rlib default behavior",
+   "titlePt": "Estabilizar -Cembed-metadata=no como comportamento padrão para rlib",
+   "summaryPt": "Esta pull request propõe estabilizar a flag -Cembed-metadata=no do compilador Rust, que evita a duplicação de metadados de crates nos arquivos .rlib e .rmeta. A mudança visa reduzir o tamanho do diretório target em 5% a 35% em projetos reais, dependendo do perfil de compilação, além de diminuir o tamanho das dylibs. A estabilização é um passo para que o Cargo passe a usar essa flag por padrão no canal estável. A flag funciona escrevendo apenas um stub de metadados no .rlib, que contém informações básicas, e exige que o .rmeta correspondente seja passado via --extern. O compilador continuará com o comportamento padrão de embutir metadados, mas permitirá que sistemas de build optem por não fazê-lo. O artigo também discute o impacto no ecossistema, o histórico da implementação e questões pendentes, como o limite de tamanho da linha de comando e a estratégia para integrar a mudança sem quebrar usuários do nightly.",
+   "snippet": "feat: stabilize -Cembed-metadata=no as rlib default behavior",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "feat: stabilize -Cembed-metadata=no as rlib default behavior",
+   "kind": "news",
+   "section": "Final Comment Period - Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "optimization",
+     "performance",
+     "developer-productivity"
+    ],
+    "content-type": [
+     "release-announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22792,
+   "url": "https://github.com/rust-lang/cargo/pull/17524",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "gc: track and clean whole workspace output directories",
+   "titlePt": "gc: rastrear e limpar diretórios de saída do workspace",
+   "summaryPt": "Este pull request adiciona um comando `gc` para rastrear e limpar diretórios de saída de todo o workspace. A mudança introduz novas opções de linha de comando, como `--max-crate-size`, `--max-git-size`, `--max-download-size` e `--max-target-age`, que permitem remover arquivos de cache antigos e diretórios de build não utilizados até que os limites de tamanho ou idade sejam atingidos. Além disso, o PR inclui uma migração básica para criar a tabela `workspace_build`, usada para armazenar informações sobre os diretórios de build monitorados. A implementação visa automatizar a limpeza de artefatos gerados durante o desenvolvimento, ajudando a liberar espaço no disco de forma controlada e segura.",
+   "snippet": "gc: track and clean whole workspace output directories",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "gc: track and clean whole workspace output directories",
+   "kind": "news",
+   "section": "Final Comment Period - Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "caching",
+     "optimization",
+     "developer-productivity"
+    ],
+    "content-type": [
+     "tooling"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "cache-invalidation",
+     "caching",
+     "package-management",
+     "database-migrations",
+     "cli-tools"
+    ]
+   }
+  },
+  {
+   "id": 22793,
+   "url": "https://github.com/rust-lang/cargo/pull/17830",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "feat(cli): Add --debug CLI flag",
+   "titlePt": "feat(cli): adicionar flag --debug à CLI",
+   "summaryPt": "Este commit adiciona a flag `--debug` à CLI. Na prática, ela é equivalente a usar `--profile debug`, e a decisão de incluí-la foi tomada com cautela, já que a equipe prefere não sobrecarregar a ajuda da CLI com muitas opções — quanto mais conteúdo em `--help`, mais difícil é encontrar algo e menor a chance de as pessoas usarem qualquer recurso. Mesmo assim, a flag foi adicionada porque há um problema de educação dos usuários na transição para os perfis separados `dev` e `debug`. A nova opção ajuda a conscientizar sobre essa divisão e sobre a diferença entre os perfis.",
+   "snippet": "feat(cli): Add --debug CLI flag",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "feat(cli): Add --debug CLI flag",
+   "kind": "news",
+   "section": "Final Comment Period - Cargo",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "dev-experience"
+    ],
+    "content-type": [
+     "tooling",
+     "announcement"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "topic-technology": [
+     "cli-tools",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22794,
+   "url": "https://github.com/rust-lang/compiler-team/issues/1052",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Tier 3 Alpha Linux with the GCC backend",
+   "titlePt": "Alpha Linux Tier 3 com o backend GCC",
+   "summaryPt": "O artigo propõe adicionar o alvo alpha-unknown-linux-gnu como um target Tier 3 para Linux, usando o backend GCC do rustc (rustc_codegen_gcc), com EV56 (21164A) como CPU mínima suportada. O autor, mantenedor do port Alpha do kernel Linux, baseou-se nos trabalhos anteriores de m68k feitos por John Paul Adrian Glaubitz e Antoni Boucher. Testes iniciais foram realizados em um AlphaServer ES40 usando um alvo alphaev6 e geração de código EV6, validando tanto a ABI Rust quanto a ABI C para uma função simples que recebe e retorna um u64. A proposta também discute como os usuários podem descobrir quais backends funcionam para cada alvo, sugerindo registrar backends verificados nos metadados do target e exibi-los em uma coluna na tabela de plataformas suportadas. O escopo inicial do patch inclui o alvo com linha de base EV56, a convenção de chamada C para Alpha Linux e as definições de registradores para assembly inline. Assembly inline e suporte a std podem ser adicionados separadamente. O autor se oferece para manter o código específico de Alpha e testá-lo em hardware real, pedindo revisão da equipe T-compiler e coordenação com o mantenedor do backend GCC para a ordem de integração.",
+   "snippet": "Tier 3 Alpha Linux with the GCC backend",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Tier 3 Alpha Linux with the GCC backend",
+   "kind": "news",
+   "section": "Final Comment Period - Compiler Team",
+   "date": "2026-12-09",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "integration-testing",
+     "testing"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22795,
+   "url": "https://github.com/rust-lang/compiler-team/issues/1053",
+   "sourceId": 8,
+   "sourceName": "This Week in Rust",
+   "title": "Remove code for debuginfo-gdb tests on Android",
+   "titlePt": "Remoção do código para testes debuginfo-gdb no Android",
+   "summaryPt": "Esta proposta, baseada no PR rust-lang/rust#167094, sugere remover o código antigo no bootstrap e no compiletest que tentava executar testes debuginfo-gdb em alvos Android usando uma ponte adb. Esses testes não são executados no job de CI de teste ARM para Android (tier 2) e, conforme discussões anteriores, ninguém os executa fora da árvore de código. Como o Android migrou de gdb para lldb há anos, é provável que esses testes nem sejam tentados atualmente. O código adiciona complexidade desnecessária a várias partes do bootstrap e do compiletest, incluindo áreas não específicas de debuginfo, como execução de testes em múltiplas threads. A remoção afeta apenas código relacionado a testes, não alterando o funcionamento real de debug nos alvos Android. A proposta segue o processo de Major Change Proposal (MCP), com período de comentários finais de 10 dias após a resolução de preocupações. A ideia é que, se alguém quiser implementar uma versão mais atualizada de testes debuginfo para Android, isso seja feito separadamente.",
+   "snippet": "Remove code for debuginfo-gdb tests on Android",
+   "issueUrl": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+   "blurb": "Remove code for debuginfo-gdb tests on Android",
+   "kind": "news",
+   "section": "Final Comment Period - Compiler Team",
+   "date": "2026-12-09",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "technical-debt",
+     "refactoring",
+     "clean-code"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "ecosystem-language": [
+     "rust"
+    ],
+    "topic-technology": [
+     "ci-cd",
+     "automation",
+     "software-development"
     ]
    }
   }

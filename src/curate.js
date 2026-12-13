@@ -39,6 +39,28 @@ export function coverageLeftoverCeiling(emitted) {
 }
 
 /**
+ * A curadoria ATRAVESSOU a edição e não registrou NADA? (puro/testável)
+ *
+ * `saved === 0 && dup === 0` = a edição não deixou UM único item no banco: nem novo, nem já
+ * conhecido. É o sinal de que os itens reais foram rotulados com um kind NÃO-salvável (`other` é
+ * permitido no prompt p/ nav/social — o modelo pode jogar uma edição inteira ali quando o 1º
+ * passe degenera) e/ou de que o passe de cobertura, que os recuperaria, caiu (`JSON inválido`).
+ *
+ * Medido no This Week in Rust #681 (09/12/2026): 16 itens reais → `other`, cobertura inválida,
+ * `itemsTotal:0` — e o chamador (`processRoundup`) tratava o resumo como SUCESSO e retornava,
+ * engolindo a edição. Como `frontier.state='done'` + `isUrlKnown` impedem que a URL volte, a perda
+ * era PERMANENTE e silenciosa (o site ficou 11 dias sem nada novo do TWR).
+ *
+ * Não é perda: curadoria ausente (null/falha total — o chamador já cai no fluxo de links),
+ * `belowFloor` (issue antiga, descartada de propósito), e qualquer caso com item salvo ou já
+ * conhecido (dup) — aí a edição está representada no acervo.
+ */
+export function curationLost(cur) {
+  if (!cur || cur.belowFloor) return false;
+  return (cur.saved || 0) === 0 && (cur.dup || 0) === 0;
+}
+
+/**
  * Item recuperado pelo passe de cobertura só entra com TÍTULO próprio e não-genérico. Régua:
  * - Título genérico (âncora de link secundário — demo, docs, "release notes", github…) → fora SEMPRE.
  * - Com blurb real (>= 30 chars, o comentário do agregador — padrão do item de destaque): entra.

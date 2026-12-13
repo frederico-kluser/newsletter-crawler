@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T08:06:00.460Z",
+ "generatedAt": "2026-12-13T08:06:50.740Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 22334,
-  "summaries": 22334,
-  "classified": 22334,
+  "articles": 22348,
+  "summaries": 22348,
+  "classified": 22348,
   "byKind": {
-   "news": 13361,
-   "tool": 5070,
-   "release": 3244,
+   "news": 13373,
+   "tool": 5071,
+   "release": 3245,
    "unknown": 659
   }
  },
  "dates": {
   "min": "2022-10-06",
-  "max": "2026-12-11"
+  "max": "2026-12-12"
  },
  "sources": [
   {
@@ -27,7 +27,7 @@
   {
    "id": 9,
    "name": "Superhuman",
-   "count": 5232
+   "count": 5243
   },
   {
    "id": 8,
@@ -42,7 +42,7 @@
   {
    "id": 10,
    "name": "llmnews.ai",
-   "count": 1581
+   "count": 1583
   },
   {
    "id": 3,
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 439
+   "count": 440
   },
   {
    "id": 11,
@@ -85,7 +85,7 @@
     },
     {
      "tag": "ai-general",
-     "count": 6560
+     "count": 6574
     },
     {
      "tag": "frontend",
@@ -93,7 +93,7 @@
     },
     {
      "tag": "llm-models",
-     "count": 2625
+     "count": 2626
     },
     {
      "tag": "nodejs",
@@ -118,7 +118,7 @@
    "tags": [
     {
      "tag": "news",
-     "count": 2647
+     "count": 2656
     },
     {
      "tag": "tutorial",
@@ -126,19 +126,19 @@
     },
     {
      "tag": "release-announcement",
-     "count": 2232
+     "count": 2233
     },
     {
      "tag": "deep-dive",
-     "count": 2196
+     "count": 2197
     },
     {
      "tag": "product-launch",
-     "count": 2131
+     "count": 2133
     },
     {
      "tag": "announcement",
-     "count": 2068
+     "count": 2070
     },
     {
      "tag": "version-release",
@@ -154,7 +154,7 @@
     },
     {
      "tag": "tool-release",
-     "count": 1215
+     "count": 1216
     },
     {
      "tag": "guide",
@@ -182,7 +182,7 @@
     },
     {
      "tag": "project-spotlight",
-     "count": 525
+     "count": 526
     },
     {
      "tag": "case-study",
@@ -214,7 +214,7 @@
     },
     {
      "tag": "newsletter-roundup",
-     "count": 295
+     "count": 296
     },
     {
      "tag": "tips-and-tricks",
@@ -233,12 +233,12 @@
      "count": 191
     },
     {
-     "tag": "paper-summary",
+     "tag": "funding-news",
      "count": 190
     },
     {
-     "tag": "funding-news",
-     "count": 189
+     "tag": "paper-summary",
+     "count": 190
     },
     {
      "tag": "performance-report",
@@ -419,7 +419,7 @@
     },
     {
      "tag": "ai-agents",
-     "count": 2025
+     "count": 2027
     },
     {
      "tag": "javascript",
@@ -431,7 +431,7 @@
     },
     {
      "tag": "agentic-ai",
-     "count": 1299
+     "count": 1300
     },
     {
      "tag": "web-development",
@@ -462,12 +462,12 @@
      "count": 878
     },
     {
-     "tag": "relational-databases",
-     "count": 849
+     "tag": "robotics",
+     "count": 851
     },
     {
-     "tag": "robotics",
-     "count": 841
+     "tag": "relational-databases",
+     "count": 849
     },
     {
      "tag": "sql",
@@ -487,7 +487,7 @@
     },
     {
      "tag": "ai-safety",
-     "count": 609
+     "count": 610
     },
     {
      "tag": "tool-calling",
@@ -506,11 +506,11 @@
      "count": 528
     },
     {
-     "tag": "ai-ethics",
-     "count": 495
+     "tag": "ai-research",
+     "count": 496
     },
     {
-     "tag": "ai-research",
+     "tag": "ai-ethics",
      "count": 495
     },
     {
@@ -559,7 +559,7 @@
     },
     {
      "tag": "ai-regulation",
-     "count": 353
+     "count": 354
     },
     {
      "tag": "mcp",
@@ -575,7 +575,7 @@
     },
     {
      "tag": "ai-hardware",
-     "count": 341
+     "count": 342
     },
     {
      "tag": "accessibility",
@@ -606,12 +606,12 @@
      "count": 290
     },
     {
-     "tag": "edge-ai",
-     "count": 281
+     "tag": "autonomous-vehicles",
+     "count": 283
     },
     {
-     "tag": "autonomous-vehicles",
-     "count": 279
+     "tag": "edge-ai",
+     "count": 282
     },
     {
      "tag": "ai-funding",
@@ -635,11 +635,11 @@
     },
     {
      "tag": "multi-agent-systems",
-     "count": 252
+     "count": 254
     },
     {
      "tag": "gpu",
-     "count": 249
+     "count": 250
     },
     {
      "tag": "model-capabilities",
@@ -647,7 +647,7 @@
     },
     {
      "tag": "agent-orchestration",
-     "count": 247
+     "count": 248
     },
     {
      "tag": "ai-benchmarks",
@@ -659,7 +659,7 @@
     },
     {
      "tag": "code-models",
-     "count": 237
+     "count": 238
     },
     {
      "tag": "database-access",
@@ -710,11 +710,11 @@
      "count": 181
     },
     {
-     "tag": "foundation-models",
-     "count": 177
+     "tag": "local-inference",
+     "count": 178
     },
     {
-     "tag": "local-inference",
+     "tag": "foundation-models",
      "count": 177
     },
     {
@@ -735,7 +735,7 @@
     },
     {
      "tag": "on-device-inference",
-     "count": 153
+     "count": 154
     },
     {
      "tag": "serverless",
@@ -770,16 +770,16 @@
      "count": 144
     },
     {
+     "tag": "ai-chips",
+     "count": 143
+    },
+    {
      "tag": "inference-optimization",
      "count": 143
     },
     {
      "tag": "privacy-first-ai",
      "count": 143
-    },
-    {
-     "tag": "ai-chips",
-     "count": 142
     },
     {
      "tag": "design-systems",
@@ -791,7 +791,7 @@
     },
     {
      "tag": "speech-to-text",
-     "count": 141
+     "count": 142
     },
     {
      "tag": "caching",
@@ -979,7 +979,7 @@
     },
     {
      "tag": "transformers",
-     "count": 82
+     "count": 83
     },
     {
      "tag": "self-hosting",
@@ -1682,6 +1682,10 @@
      "count": 19
     },
     {
+     "tag": "cuda",
+     "count": 18
+    },
+    {
      "tag": "hybrid-search",
      "count": 18
     },
@@ -1715,10 +1719,6 @@
     },
     {
      "tag": "clean-architecture",
-     "count": 17
-    },
-    {
-     "tag": "cuda",
      "count": 17
     },
     {
@@ -2022,6 +2022,10 @@
      "count": 6
     },
     {
+     "tag": "metal",
+     "count": 6
+    },
+    {
      "tag": "model-loading",
      "count": 6
     },
@@ -2055,10 +2059,6 @@
     },
     {
      "tag": "json-mode",
-     "count": 5
-    },
-    {
-     "tag": "metal",
      "count": 5
     },
     {
@@ -2174,6 +2174,10 @@
      "count": 3
     },
     {
+     "tag": "safetensors",
+     "count": 3
+    },
+    {
      "tag": "selective-hydration",
      "count": 3
     },
@@ -2270,7 +2274,7 @@
      "count": 2
     },
     {
-     "tag": "safetensors",
+     "tag": "rocm",
      "count": 2
     },
     {
@@ -2362,10 +2366,6 @@
      "count": 1
     },
     {
-     "tag": "rocm",
-     "count": 1
-    },
-    {
      "tag": "slo",
      "count": 1
     },
@@ -2392,7 +2392,7 @@
    "tags": [
     {
      "tag": "intermediate",
-     "count": 7780
+     "count": 7781
     },
     {
      "tag": "advanced",
@@ -2400,19 +2400,19 @@
     },
     {
      "tag": "all-levels",
-     "count": 3081
+     "count": 3089
     },
     {
      "tag": "beginner",
-     "count": 2634
+     "count": 2635
     },
     {
      "tag": "for-practitioners",
-     "count": 1292
+     "count": 1293
     },
     {
      "tag": "expert",
-     "count": 1138
+     "count": 1139
     },
     {
      "tag": "for-beginners",
@@ -2485,7 +2485,7 @@
     },
     {
      "tag": "c",
-     "count": 200
+     "count": 201
     },
     {
      "tag": "cpp",
@@ -2602,11 +2602,11 @@
    "tags": [
     {
      "tag": "anthropic",
-     "count": 1258
+     "count": 1260
     },
     {
      "tag": "openai",
-     "count": 1198
+     "count": 1199
     },
     {
      "tag": "claude",
@@ -2614,7 +2614,7 @@
     },
     {
      "tag": "google",
-     "count": 870
+     "count": 872
     },
     {
      "tag": "gpt",
@@ -2622,7 +2622,7 @@
     },
     {
      "tag": "gemini",
-     "count": 351
+     "count": 352
     },
     {
      "tag": "microsoft",
@@ -2630,7 +2630,7 @@
     },
     {
      "tag": "nvidia",
-     "count": 300
+     "count": 301
     },
     {
      "tag": "github",
@@ -2642,7 +2642,7 @@
     },
     {
      "tag": "apple",
-     "count": 202
+     "count": 203
     },
     {
      "tag": "codex",
@@ -2650,7 +2650,7 @@
     },
     {
      "tag": "aws",
-     "count": 186
+     "count": 187
     },
     {
      "tag": "claude-opus",
@@ -2658,7 +2658,7 @@
     },
     {
      "tag": "amazon",
-     "count": 169
+     "count": 170
     },
     {
      "tag": "xai",
@@ -2805,12 +2805,12 @@
      "count": 9
     },
     {
-     "tag": "scale-ai",
+     "tag": "cohere",
      "count": 8
     },
     {
-     "tag": "cohere",
-     "count": 7
+     "tag": "scale-ai",
+     "count": 8
     },
     {
      "tag": "minimax-m",
@@ -2911,7 +2911,7 @@
     },
     {
      "tag": "claude",
-     "count": 562
+     "count": 563
     },
     {
      "tag": "gpt",
@@ -2939,7 +2939,7 @@
     },
     {
      "tag": "aws",
-     "count": 122
+     "count": 123
     },
     {
      "tag": "vue",
@@ -2987,7 +2987,7 @@
     },
     {
      "tag": "nvidia-cuda",
-     "count": 70
+     "count": 71
     },
     {
      "tag": "pytorch",
@@ -4016,7 +4016,7 @@
    "tags": [
     {
      "tag": "performance",
-     "count": 4797
+     "count": 4798
     },
     {
      "tag": "dev-experience",
@@ -4024,11 +4024,11 @@
     },
     {
      "tag": "optimization",
-     "count": 2258
+     "count": 2259
     },
     {
      "tag": "security",
-     "count": 2145
+     "count": 2147
     },
     {
      "tag": "open-source",
@@ -4040,7 +4040,7 @@
     },
     {
      "tag": "reliability",
-     "count": 1601
+     "count": 1602
     },
     {
      "tag": "developer-productivity",
@@ -4064,11 +4064,11 @@
     },
     {
      "tag": "ux",
-     "count": 894
+     "count": 895
     },
     {
      "tag": "static-analysis",
-     "count": 822
+     "count": 823
     },
     {
      "tag": "community",
@@ -4088,11 +4088,11 @@
     },
     {
      "tag": "productivity",
-     "count": 603
+     "count": 604
     },
     {
      "tag": "governance",
-     "count": 536
+     "count": 537
     },
     {
      "tag": "design-patterns",
@@ -4144,7 +4144,7 @@
     },
     {
      "tag": "evaluation",
-     "count": 349
+     "count": 350
     },
     {
      "tag": "ai-ethics",
@@ -4196,7 +4196,7 @@
     },
     {
      "tag": "validation",
-     "count": 255
+     "count": 256
     },
     {
      "tag": "availability",
@@ -4228,7 +4228,7 @@
     },
     {
      "tag": "compliance",
-     "count": 224
+     "count": 225
     },
     {
      "tag": "design-systems",
@@ -4248,7 +4248,7 @@
     },
     {
      "tag": "edge-computing",
-     "count": 188
+     "count": 190
     },
     {
      "tag": "authorization",
@@ -4316,7 +4316,7 @@
     },
     {
      "tag": "leadership",
-     "count": 117
+     "count": 118
     },
     {
      "tag": "sustainability",
@@ -4340,7 +4340,7 @@
     },
     {
      "tag": "ethics",
-     "count": 88
+     "count": 89
     },
     {
      "tag": "localization",
@@ -4453,15 +4453,15 @@
    "tags": [
     {
      "tag": "ai-agents",
-     "count": 2193
+     "count": 2195
     },
     {
      "tag": "agentic-ai",
-     "count": 1614
+     "count": 1615
     },
     {
      "tag": "ai-coding-agents",
-     "count": 947
+     "count": 948
     },
     {
      "tag": "frontier-models",
@@ -4473,11 +4473,11 @@
     },
     {
      "tag": "multimodal",
-     "count": 674
+     "count": 675
     },
     {
      "tag": "on-device-ai",
-     "count": 499
+     "count": 501
     },
     {
      "tag": "tool-calling",
@@ -4493,15 +4493,15 @@
     },
     {
      "tag": "mcp",
-     "count": 373
+     "count": 374
     },
     {
      "tag": "multi-agent",
-     "count": 308
+     "count": 311
     },
     {
      "tag": "voice-ai",
-     "count": 299
+     "count": 300
     },
     {
      "tag": "coding-agents",
@@ -4509,11 +4509,11 @@
     },
     {
      "tag": "agent-orchestration",
-     "count": 288
+     "count": 290
     },
     {
      "tag": "open-weights",
-     "count": 284
+     "count": 285
     },
     {
      "tag": "local-llm",
@@ -4521,11 +4521,11 @@
     },
     {
      "tag": "ai-data-centers",
-     "count": 253
+     "count": 254
     },
     {
      "tag": "edge-ai",
-     "count": 253
+     "count": 254
     },
     {
      "tag": "computer-use",
@@ -4533,11 +4533,11 @@
     },
     {
      "tag": "gpu-economics",
-     "count": 232
+     "count": 233
     },
     {
      "tag": "vision-language-models",
-     "count": 207
+     "count": 208
     },
     {
      "tag": "vibe-coding",
@@ -4568,11 +4568,11 @@
      "count": 128
     },
     {
-     "tag": "rag",
-     "count": 124
+     "tag": "voice-agents",
+     "count": 125
     },
     {
-     "tag": "voice-agents",
+     "tag": "rag",
      "count": 124
     },
     {
@@ -898719,6 +898719,549 @@
      "agentic-ai",
      "agent-orchestration",
      "ai-search"
+    ]
+   }
+  },
+  {
+   "id": 22677,
+   "url": "https://github.com/antirez/cohere-asr.c",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal",
+   "titlePt": "Cohere Transcribe 2 e Nano com inferência nativa em C",
+   "summaryPt": "O artigo apresenta uma implementação de inferência nativa em C para os modelos de transcrição Cohere Transcribe 2 (2B) e Nano, executando localmente sem a necessidade de runtime Python, conversão de modelo, servidor ou chave de API. O mesmo grafo de inferência é compilado para quatro backends: OpenBLAS (CPU), CUDA (NVIDIA), ROCm (AMD) e Metal (Apple silicon). Os pesos são carregados diretamente dos arquivos safetensors em BF16, e o tokenizer original é lido sem conversão. O download é feito via script Python/curl com hashes e revisões fixadas (4,29 GB para o modelo 2B e 912 MB para o Nano). A construção é feita com Makefile, gerando executáveis específicos por backend (cohere_asr, cohere_asr_cuda, cohere_asr_rocm, cohere_asr_metal). Recursos como captura de grafo no CUDA/ROCm, atenção com SGEMMs em FP32, paralelismo OpenMP e aceleração Metal via SIMD groups são detalhados. A ferramenta oferece transcrição offline e em streaming, seleção automática de idioma (14 opções), modo verbatim ou limpo, timestamps de palavras, batch via stdin e suporte a áudio longo com corte em trechos silenciosos. Também é fornecida uma biblioteca C (libcohere_asr) com API para integração. Os testes cobrem regressões, comparação entre modos eager e captura de grafo, e validação de precisão em clipes públicos. O artigo ainda explica a arquitetura interna (encoder FastConformer, decoder, atenção, normalização Unicode, alinhamento de palavras com CTC) e limitações, como o limite de 512 tokens por geração e a necessidade de contexto para streaming ao vivo.",
+   "snippet": "Native C inference for Cohere Transcribe 2 and Nano. One inference graph runs on OpenBLAS, CUDA, ROCm or Metal. It reads the original BF16 safetensors and tokenizer directly. Inference is local and needs no Python runtime, model conversion, server or API key. Quick start On a machine with a C11 compiler, Make, OpenBLAS development files and pkg-config, run make -j blas ./download_model.py nano",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": "release",
+   "section": null,
+   "date": "2026-09-10",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "cohere"
+    ],
+    "concept-theme": [
+     "performance",
+     "optimization",
+     "edge-computing"
+    ],
+    "content-type": [
+     "tool-release",
+     "release-announcement"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "ecosystem-language": [
+     "c"
+    ],
+    "framework-library-tool": [
+     "nvidia-cuda"
+    ],
+    "topic-technology": [
+     "speech-to-text",
+     "local-inference",
+     "cuda",
+     "rocm",
+     "metal",
+     "safetensors"
+    ],
+    "trending-emerging": [
+     "on-device-ai",
+     "voice-ai",
+     "open-weights"
+    ]
+   }
+  },
+  {
+   "id": 22678,
+   "url": "https://www.therundown.ai/articles/nvidia-cuts-huang-salary-to-1",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Nvidia cuts Huang’s salary to $1",
+   "titlePt": "Nvidia corta salário de Huang para US$ 1",
+   "summaryPt": "O conselho da Nvidia reduziu o salário-base de Jensen Huang para US$ 1 e o excluiu de bônus em dinheiro e novas ações até o ano fiscal de 2028. A medida ocorre semanas após Huang renunciar por violações de conduta e retornar como CEO 11 dias depois, abrindo mão de US$ 189 milhões em ações não adquiridas. Além disso, a empresa está reforçando o controle sobre seus chips de IA: passa a ser dona dos sistemas fornecidos a provedores regionais de nuvem, monitora onde são executados e faz inspeções presenciais. Outros destaques: Google e Samsung colocaram à venda óculos inteligentes com Gemini em parceria com Warby Parker e Gentle Monster, com avaliações positivas de design, mas ressalvas ao software. Cientistas conseguiram, pela primeira vez, cultivar embriões de camundongo até o início da formação de órgãos fora do útero, em estudos ainda não revisados por pares. E o Google Quantum AI fechou seu primeiro cliente comercial on-site: o MIT terá um computador quântico construído e operado pelo Google em 2028. Entre as notícias rápidas, há alerta de vulnerabilidade crítica no IIS da Microsoft, corte de 5% do quadro na Spotify, planos da Amazon para gadgets de IA, investigações e preparativos de IPO da Plaid, ataque cibernético à Nestlé, revival de microfilme pela Kodak, hub de livros no YouTube, acordo sobre euro digital e ChatGPT liderando downloads de apps gratuitos no iPhone nos EUA.",
+   "snippet": "Good morning, tech enthusiasts. Jensen Huang is back at the helm of Nvidia — on a $1 salary. After resigning over conduct violations and returning 11 days later, the AI chip king has lost his cash bonuses through fiscal 2028. As for keeping chips out of the wrong hands, the new plan is simple — Nvidia holds on to them itself. In today’s tech rundown: Jensen Huang is now Nvidia’s $1 man Goog",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": "news",
+   "section": null,
+   "date": "2026-12-11",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "nvidia",
+     "google",
+     "gemini"
+    ],
+    "concept-theme": [
+     "security",
+     "compliance"
+    ],
+    "content-type": [
+     "newsletter-roundup"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "ai-chips",
+     "gpu",
+     "ai-safety",
+     "ai-regulation"
+    ],
+    "trending-emerging": [
+     "gpu-economics",
+     "vision-language-models",
+     "mcp",
+     "ai-data-centers"
+    ]
+   }
+  },
+  {
+   "id": 22679,
+   "url": "https://math.mit.edu/~drew/erh",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "The extended Riemann hypothesis: verification status",
+   "titlePt": "Hipótese de Riemann estendida: status da verificação",
+   "summaryPt": "O artigo, de Andrew Sutherland (MIT), documenta a verificação formal, no assistente de provas Lean, da hipótese de Riemann estendida (ERH), da hipótese de Riemann generalizada (GRH) e de resultados sobre funções L de Hecke e Artin. Todas as verificações foram executadas com Claude Code e, segundo a página, todos os checks passaram. A solução usa o repositório openai/math com Lean v4.34.1 e Mathlib, totalizando 1.081 módulos e 199.784 linhas de código Lean. As execuções ocorreram em uma máquina AWS de 192 núcleos, em sandbox sem acesso à rede. Entre os checks estão a compilação dos arquivos de desafio da OpenAI, a identidade byte a byte do Mathlib, a reexecução de todos os módulos no kernel Lean (leanchecker e lean4lean) e comparadores independentes como con-leche, con-ron e nanoda. Todos os resultados passaram. O texto ressalva que os enunciados verificados são os dos arquivos de desafio da OpenAI; se eles correspondem ao que os artigos originais afirmam é uma questão separada, não resolvida por essas verificações.",
+   "snippet": "Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 21:00 UTC. All checks have finished. Source: openai/math at commit 0a7d702ba75d, Lean v4.34.1, Mathlib d13f23b7. The solution modules for these challenges and everything they import from the repository come to 1,081 modules and 199,784 lines of Lean, on top of Mathlib and nothing else. Scope document docs/384.md. T",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": "tool",
+   "section": null,
+   "date": "2026-09-10",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "openai",
+     "anthropic",
+     "aws"
+    ],
+    "concept-theme": [
+     "validation",
+     "evaluation",
+     "static-analysis",
+     "reliability"
+    ],
+    "content-type": [
+     "project-spotlight",
+     "deep-dive"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "framework-library-tool": [
+     "claude",
+     "aws"
+    ],
+    "topic-technology": [
+     "ai-agents",
+     "code-models",
+     "ai-research"
+    ],
+    "trending-emerging": [
+     "ai-coding-agents"
+    ]
+   }
+  },
+  {
+   "id": 22680,
+   "url": "https://neuralink.com/updates/robotic-arm-embodiment",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Neuralink brings brain-controlled robotic arm into the home:",
+   "titlePt": "Neuralink leva braço robótico controlado pela mente para dentro de casa",
+   "summaryPt": "A Neuralink recebeu a primeira aprovação da FDA para estudar o uso independente de um braço robótico controlado pelo cérebro. A empresa está utilizando dados de testes realizados em casa para melhorar o sistema, que teve sua velocidade máxima aumentada em 10 vezes, chegando a cerca de 2 m/s. Com isso, um participante com paralisia conseguiu se alimentar sozinho no Thanksgiving pela primeira vez em nove anos.",
+   "snippet": "Following the first FDA approval to study the independent use of a brain-controlled robotic arm, Neuralink is using data from at-home trials to improve the system. The approach has increased the arm's top speed by 10x to roughly 2 m/s, allowing one trial participant suffering from paralysis to feed himself at Thanksgiving for the first time in nine years. Watch the wholesome moment here.",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Following the first FDA approval to study the independent use of a brain-controlled robotic arm, Neuralink is using data from at-home trials to improve the system. The approach has increased the arm's top speed by 10x to roughly 2 m/s, allowing one trial participant suffering from paralysis to feed himself at Thanksgiving for the first time in nine years. Watch the wholesome moment here.",
+   "kind": "news",
+   "section": "The most important news in robotics this week",
+   "date": "2026-12-12",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "robotics"
+    ]
+   }
+  },
+  {
+   "id": 22681,
+   "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Eric Trump-backed robot startup implodes over CEO's $4.6M loan:",
+   "titlePt": "Startup de robôs apoiada por Eric Trump implode por empréstimo de US$ 4,6 mi do CEO",
+   "summaryPt": "A Foundation Future Industries, startup de robôs humanoides apoiada por Eric Trump, está em crise após o CEO Sankaet Pathak demitir o cofundador Mike LeBlanc. A demissão ocorreu em meio a uma disputa sobre um empréstimo de US$ 4,6 milhões que a empresa concedeu a Pathak em 2025, usado para comprar uma casa em Sausalito, Califórnia. LeBlanc, que pressionava pela devolução do valor e por documentação, entrou com um processo por demissão injusta, acusando Pathak de ser um \"fraudador em série\" e de ter feito declarações falsas a investidores. A empresa enfrenta graves problemas financeiros: perdeu ciclos de pagamento, perdeu o plano de saúde dos funcionários e busca financiamento emergencial. Além disso, Pathak já havia fundado a Synapse, fintech que faliu em 2024, deixando mais de 100 mil clientes sem acesso a US$ 265 milhões. O CEO tenta obter um empréstimo-ponte e um investimento de US$ 150 milhões do grupo sul-coreano Base Group, ligado à família Trump, enquanto defende o empréstimo pessoal como não relacionado à crise atual. O terceiro cofundador, Arjun Sethi, da Tribe Capital (investidora líder), também deixou a empresa.",
+   "snippet": "Humanoid robot startup Foundation is facing a major leadership and cash crisis after CEO Sankaet Pathak fired co-founder Mike LeBlanc. According to CNBC, the dismissal followed LeBlanc's push for Pathak to repay a $4.6m company loan which was allegedly used to buy a home. LeBlanc has sued for wrongful termination, while Foundation has missed payroll, lost employee health coverage, and sought emerg",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Humanoid robot startup Foundation is facing a major leadership and cash crisis after CEO Sankaet Pathak fired co-founder Mike LeBlanc. According to CNBC, the dismissal followed LeBlanc's push for Pathak to repay a $4.6m company loan which was allegedly used to buy a home. LeBlanc has sued for wrongful termination, while Foundation has missed payroll, lost employee health coverage, and sought emergency financing.",
+   "kind": "news",
+   "section": "The most important news in robotics this week",
+   "date": "2026-12-12",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "governance",
+     "leadership",
+     "ethics"
+    ],
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "robotics"
+    ]
+   }
+  },
+  {
+   "id": 22682,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Apple is reportedly eying 2027 for its next home robot:",
+   "titlePt": "Apple mira 2027 para seu próximo robô doméstico",
+   "summaryPt": "De acordo com Mark Gurman, a Apple está planejando lançar em 2027 um robô doméstico chamado HomeView. O dispositivo teria uma tela de nove polegadas montada em um braço robótico silencioso, capaz de girar 360 graus, seguir os usuários pelo ambiente e melhorar o enquadramento em chamadas FaceTime. Além disso, funcionaria como um assistente de IA que participa de conversas, dando à Siri uma presença física em casa. A Apple já teria superado os principais desafios de hardware e software para o projeto, que representa a primeira tentativa da empresa de dar corpo físico à sua assistente virtual. O produto ainda está em desenvolvimento, mas a previsão é que chegue ao mercado em 2027.",
+   "snippet": "According to Mark Gurman, Apple is targeting a 2027 launch for a robotic HomeView. Its nine-inch screen would sit on a silent robotic arm, rotate 360 degrees, follow users, improve FaceTime framing, and act as an AI companion that joins conversations. Apple has reportedly cleared hardware and software hurdles — a first attempt to give Siri a physical presence at home. Get more details on the produ",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "According to Mark Gurman, Apple is targeting a 2027 launch for a robotic HomeView. Its nine-inch screen would sit on a silent robotic arm, rotate 360 degrees, follow users, improve FaceTime framing, and act as an AI companion that joins conversations. Apple has reportedly cleared hardware and software hurdles — a first attempt to give Siri a physical presence at home. Get more details on the product here.",
+   "kind": "news",
+   "section": "The most important news in robotics this week",
+   "date": "2026-12-12",
+   "verifyStatus": "suspect",
+   "tags": {
+    "company-vendor-model": [
+     "apple"
+    ],
+    "concept-theme": [
+     "ux"
+    ],
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "robotics"
+    ],
+    "trending-emerging": [
+     "ai-agents",
+     "voice-agents",
+     "multimodal"
+    ]
+   }
+  },
+  {
+   "id": 22683,
+   "url": "https://interestingengineering.com/ai-robotics/chinese-humanoid-robots-fight-at-starbase",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Fight Night",
+   "titlePt": "Noite de Luta: Robôs Humanoides se Enfrentam na SpaceX",
+   "summaryPt": "Milhares de funcionários da SpaceX, cerca de 7.000, acompanharam uma luta de robôs humanoides em um ringue com paredes de vidro na base Starbase, no Texas, em dezembro. O evento foi organizado pela liga de combate de robôs REK (Robot Entertainment Kombat), sediada na Califórnia, e contou com dois robôs T800 da empresa chinesa EngineAI. As imagens, divulgadas no dia 7 de dezembro, mostram os robôs trocando socos e chutes voadores, enquanto o público registrava a ação. A REK já promoveu lutas ao vivo em outros locais, como um evento no Vale do Silício em novembro com mais de 200 espectadores. Os robôs T800 são humanoides de porte completo, com cerca de 1,73 m de altura e 80 kg, capazes de gerar até 450 N·m de torque nas articulações. Eles são controlados remotamente por operadores humanos, usando equipamentos de realidade virtual, controles de videogame ou interfaces em tempo real. Embora os humanos dirijam os movimentos, softwares de IA auxiliam no equilíbrio, na execução de golpes e na recuperação de estabilidade após impactos, permitindo que o operador foque na estratégia da luta. A REK também utiliza um simulador para treinar pilotos antes das competições reais. A EngineAI, fabricante dos robôs, também realiza uma competição própria chamada Ultimate Robot Knock-out Legend (URKL), com robôs T800, onde equipes podem competir por controle remoto, teleoperação ou estratégias autônomas. O evento na SpaceX destaca como os robôs humanoides estão se tornando uma nova forma de entretenimento ao vivo, misturando tecnologia, esporte e espetáculo.",
+   "snippet": "Thousands of SpaceX employees tuned in to watch two Chinese-made humanoid robots trade punches and flying kicks inside a cage at Starbase, Texas. The modified EngineAI T800 machines were operated remotely by trained human pilots, while onboard software handled balance, movement execution, and recovery. Organized by Robot Entertainment Kombat, the spectacle shows humanoids becoming a new form of li",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Thousands of SpaceX employees tuned in to watch two Chinese-made humanoid robots trade punches and flying kicks inside a cage at Starbase, Texas. The modified EngineAI T800 machines were operated remotely by trained human pilots, while onboard software handled balance, movement execution, and recovery. Organized by Robot Entertainment Kombat, the spectacle shows humanoids becoming a new form of live entertainment. Watch the best moments from the fight here.",
+   "kind": "news",
+   "section": "How robots are transforming the world around us",
+   "date": "2026-12-12",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "robotics"
+    ]
+   }
+  },
+  {
+   "id": 22684,
+   "url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "The Last Mile",
+   "titlePt": "A Última Milha: Amazon testa robôs de entrega em Austin",
+   "summaryPt": "A Amazon anunciou testes em pequena escala, em Austin (Texas), de novos robôs colaborativos de entrega desenvolvidos para auxiliar os entregadores (Delivery Associates) na etapa final do processo — conhecida como \"última milha\". A tecnologia, criada pela startup suíça RIVR (adquirida pela Amazon neste ano), é capaz de carregar pacotes do veículo até a porta do cliente, navegando por calçadas, escadas e condições climáticas variadas, sempre sob supervisão próxima de embaixadores de segurança da empresa. A proposta é que o robô trabalhe lado a lado com os entregadores: enquanto o robô realiza uma entrega, o profissional pode cuidar de outra ou organizar os pacotes para o próximo destino. Durante os testes, os clientes recebem o mesmo serviço de sempre e podem optar por não participar, caso não queiram receber entregas feitas com robôs. A Amazon afirma que levará o tempo necessário para avaliar os resultados e que a segurança é a prioridade máxima nessa fase exploratória.",
+   "snippet": "Amazon is testing four-legged delivery robots in Austin that can leave a van, carry packages across yards, climb stairs, and return — all under the supervision of a human. Built by Swiss robotics startup RIVR, the robots could deliver one package while drivers handle another or prepare the next stop. Early footage suggests remote control remains involved, and customers can opt out. Watch the viral",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Amazon is testing four-legged delivery robots in Austin that can leave a van, carry packages across yards, climb stairs, and return — all under the supervision of a human. Built by Swiss robotics startup RIVR, the robots could deliver one package while drivers handle another or prepare the next stop. Early footage suggests remote control remains involved, and customers can opt out. Watch the viral footage here.",
+   "kind": "news",
+   "section": "How robots are transforming the world around us",
+   "date": "2026-12-12",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "amazon"
+    ],
+    "concept-theme": [
+     "productivity"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "robotics",
+     "autonomous-vehicles"
+    ]
+   }
+  },
+  {
+   "id": 22685,
+   "url": "https://interestingengineering.com/ai-robotics/galbot-humanoids-dance-with-robot-dj",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Break a Leg",
+   "titlePt": "Quebre a Perna",
+   "summaryPt": "Na conferência Galbot Global Ecosystem Conference, realizada em Pequim, seis robôs humanoides ET1 da Galbot fizeram uma apresentação de dança sincronizada, enquanto um sétimo robô atuava como DJ. O evento, ocorrido em 9 de dezembro, também serviu para a empresa anunciar uma grande atualização de seu modelo de IA corporificada, o AstraBrain. O CEO da Galbot afirmou que a IA corporificada atingirá seu 'momento ChatGPT' em 2028, quando a empresa espera ter 10 mil robôs em operação autônoma, número que pode chegar a centenas de milhares até 2030. O ET1 é um robô humanóide bípede de 1,25 metro e 32 kg, projetado para entretenimento, recepção comercial e performances interativas. Ele usa o AstraBrain, um modelo de movimento baseado em Transformer com 100 milhões de parâmetros, capaz de executar movimentos complexos como saltos mortais, equilíbrios em uma mão e danças que imitam ações humanas. O sistema também permite que o robô aprenda movimentos observando pessoas, sem depender de motion capture ou vídeos pré-gravados. A atualização do AstraBrain integra percepção ambiental, compreensão de tarefas e controle de movimento para diferentes tipos de robôs, e um novo sistema de aprendizado por reforço reduziu o tempo de ajuste de coreografias de semanas para menos de 10 minutos em testes internos.",
+   "snippet": "Six humanoid robots turned a Beijing technology conference into a synchronized dance floor, while a seventh worked as the DJ. Galbot’s ET1 robots can reportedly learn human movements and reproduce complex movements like dances, somersaults, balances, and tennis swings — another signal of how quickly humanoids are moving from stiff demos toward coordinated, crowd-ready entertainment. Watch highligh",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Six humanoid robots turned a Beijing technology conference into a synchronized dance floor, while a seventh worked as the DJ. Galbot’s ET1 robots can reportedly learn human movements and reproduce complex movements like dances, somersaults, balances, and tennis swings — another signal of how quickly humanoids are moving from stiff demos toward coordinated, crowd-ready entertainment. Watch highlights from the performance here.",
+   "kind": "news",
+   "section": "How robots are transforming the world around us",
+   "date": "2026-12-12",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "news",
+     "product-launch"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "robotics",
+     "transformers"
+    ],
+    "trending-emerging": [
+     "ai-agents",
+     "multi-agent"
+    ]
+   }
+  },
+  {
+   "id": 22686,
+   "url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Anthropic may be developing robots in-house",
+   "titlePt": "Anthropic pode estar desenvolvendo robôs internamente",
+   "summaryPt": "A Anthropic, laboratório de IA responsável pelo modelo Claude, sinalizou que pode estar construindo robôs internamente. A informação veio de uma vaga de emprego publicada pela empresa, que oferecia mais de US$ 400 mil para um pesquisador de segurança cibernética. O anúncio mencionava a proteção de hardware de robôs de fornecedores externos e também das chamadas \"construções internas de robôs\" da companhia. A vaga foi removida depois que o Business Insider entrou em contato para pedir esclarecimentos. A publicação indicava que os modelos de IA da empresa estão \"começando a sair dos data centers\" e passariam a operar em robôs, aceleradores embarcados e dispositivos de borda. O pesquisador contratado seria responsável por encontrar falhas de segurança e projetar proteções para essa infraestrutura, incluindo plataformas robóticas de terceiros e os robôs desenvolvidos internamente. O trabalho público da Anthropic com robótica até então se concentrava no uso de máquinas já existentes, mas a vaga sugere um esforço menos visível de desenvolvimento de hardware próprio. A iniciativa ocorre em um momento em que grandes empresas de tecnologia investem bilhões em robótica. A OpenAI, rival da Anthropic, já anunciou planos de construir robôs humanoides, enquanto Meta, Google e Amazon também têm projetos na área. A Anthropic, por sua vez, já testou o uso de IA generalista para controlar robôs em tarefas básicas e, segundo a Reuters, montou um laboratório de biologia para que seus modelos executem experimentos com intervenção humana limitada. No documento de abertura de IPO, a empresa citou a expansão da IA para robótica e trabalho físico como parte de sua estratégia de crescimento.",
+   "snippet": "Anthropic may be developing robots in-house, according to a since-deleted job listing, signaling a potential expansion beyond AI software into physical robotics.",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Anthropic may be developing robots in-house, according to a since-deleted job listing, signaling a potential expansion beyond AI software into physical robotics.",
+   "kind": "news",
+   "section": "Everything else you need to know this week",
+   "date": "2026-12-12",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "anthropic"
+    ],
+    "concept-theme": [
+     "security",
+     "edge-computing"
+    ],
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general",
+     "llm-models"
+    ],
+    "topic-technology": [
+     "robotics",
+     "ai-hardware",
+     "edge-ai",
+     "on-device-inference"
+    ],
+    "trending-emerging": [
+     "edge-ai",
+     "on-device-ai"
+    ]
+   }
+  },
+  {
+   "id": 22687,
+   "url": "https://archive.superhuman.ai/2129902416082641245",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Wing and DoorDash plan to expand drone deliveries to seven more US cities in 2027",
+   "titlePt": "Wing e DoorDash expandem entregas por drone para sete cidades dos EUA em 2027",
+   "summaryPt": "A Wing, do grupo Alphabet, e a DoorDash planejam ampliar seu serviço de entregas por drone para mais sete cidades americanas a partir de 2027. A expansão promete tornar o delivery de refeições mais rápido, com operações de logística autônoma em escala crescente. As cidades contempladas são Houston, Detroit, Kansas City, Filadélfia, Cincinnati, Orlando e Phoenix. A parceria já vinha sendo testada em outras localidades e agora busca consolidar o uso de drones como alternativa viável ao transporte terrestre convencional.",
+   "snippet": "Wing and DoorDash plan to expand drone deliveries to seven more US cities in 2027, promising faster takeout as autonomous delivery scales.",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Wing and DoorDash plan to expand drone deliveries to seven more US cities in 2027, promising faster takeout as autonomous delivery scales.",
+   "kind": "news",
+   "section": "Everything else you need to know this week",
+   "date": "2026-12-12",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "announcement",
+     "news"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "autonomous-vehicles",
+     "robotics"
+    ]
+   }
+  },
+  {
+   "id": 22688,
+   "url": "https://interestingengineering.com/ai-robotics/us-air-force-digit-humanoid-robot-aircraft-inspections",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Asylon Robotics has won a multi-million-dollar US Air Force contract",
+   "titlePt": "Asylon Robotics ganha contrato milionário com a Força Aérea dos EUA",
+   "summaryPt": "A Asylon Robotics, da Pensilvânia, garantiu um contrato de vários milhões de dólares com a Força Aérea dos EUA para integrar o robô humanoide Digit, da Agility Robotics, às operações de manutenção de aeronaves na Base Aérea de Robins, na Geórgia. O programa de 18 meses, via SBIR Direct-to-Phase II, testará o uso do humanoide em inspeções de aeronaves, ao lado de drones Guardian e robôs quadrúpedes DroneDog. A iniciativa conecta o Digit à plataforma DroneIQ, permitindo que um único operador coordene vários robôs autônomos em tarefas aéreas, terrestres e de manipulação física. O objetivo é reduzir drasticamente o tempo de inspeção — que hoje pode levar dias ou semanas — para apenas algumas horas, com meta de corte de até 50% no tempo de conclusão das tarefas. A Agility Robotics já acumula mais de 65 mil horas de operação real do Digit em ambientes industriais, como fábricas da GXO, Toyota e Schaeffler. A parceria surgiu no Summit de Defesa e Inovação da Pensilvânia de 2026, com a apresentação das empresas pelo escritório do senador Dave McCormick. A Asylon já opera seus robôs na base há algum tempo, somando mais de 450 mil missões concluídas em instalações comerciais e militares.",
+   "snippet": "Asylon Robotics has won a multi-million-dollar US Air Force contract to deploy Agility’s Digit humanoid alongside drones and robot dogs.",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Asylon Robotics has won a multi-million-dollar US Air Force contract to deploy Agility’s Digit humanoid alongside drones and robot dogs.",
+   "kind": "news",
+   "section": "Everything else you need to know this week",
+   "date": "2026-12-12",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "robotics",
+     "multi-agent-systems",
+     "agentic-ai",
+     "ai-agents",
+     "agent-orchestration"
+    ],
+    "trending-emerging": [
+     "agentic-ai",
+     "agent-orchestration",
+     "multi-agent"
+    ]
+   }
+  },
+  {
+   "id": 22689,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Waymo is reportedly in talks for a $500M employee share sale at a $140B valuation",
+   "titlePt": "Waymo negocia venda de ações de US$ 500 mi com avaliação de US$ 140 bi",
+   "summaryPt": "A Waymo, empresa de robotáxis da Alphabet, está em negociações para realizar uma venda de ações de funcionários no valor de US$ 500 milhões, com uma avaliação estimada em US$ 140 bilhões. A medida reflete a crescente confiança dos investidores no mercado de veículos autônomos e fortalece a posição da companhia nesse segmento. A transação, se concretizada, pode oferecer liquidez aos funcionários e indicar um momento positivo para o setor de robotáxis.",
+   "snippet": "Waymo is reportedly in talks for a $500M employee share sale at a $140B valuation, highlighting growing investor confidence in the robotaxi market.",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Waymo is reportedly in talks for a $500M employee share sale at a $140B valuation, highlighting growing investor confidence in the robotaxi market.",
+   "kind": "news",
+   "section": "Everything else you need to know this week",
+   "date": "2026-12-12",
+   "verifyStatus": "suspect",
+   "tags": {
+    "company-vendor-model": [
+     "google"
+    ],
+    "content-type": [
+     "funding-news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "autonomous-vehicles"
+    ]
+   }
+  },
+  {
+   "id": 22690,
+   "url": "https://interestingengineering.com/innovation/seneca-ax1-autonomous-aircraft-wildfire-response",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Seneca has unveiled its AX-1 autonomous firefighting drone",
+   "titlePt": "Seneca apresenta drone autônomo de combate a incêndios AX-1",
+   "summaryPt": "A empresa aeroespacial norte-americana Seneca revelou o AX-1, um drone autônomo projetado para apoiar o combate a incêndios florestais e outras missões aéreas. O sistema opera como um time coordenado de cinco aeronaves, chamado Strike Team, capaz de lançar mais de 500 galões de espuma pronta (equivalente em água) sob alta pressão, com orientação autônoma para direcionar a supressão. Os drones podem decolar em segundos, operar à noite e reduzir o tempo de resposta a incêndios para menos de cinco minutos. Apesar da autonomia, bombeiros mantêm controle sobre alvos, rotas e autoridade de pilotagem, garantindo supervisão humana em decisões críticas. O AX-1 foi desenvolvido ao longo de três anos em parceria com líderes de diversos departamentos de bombeiros dos EUA, incluindo CAL FIRE e outras entidades. Além do combate inicial a incêndios, a aeronave pode ser usada para transporte de carga, mapeamento, queimas prescritas, operações de rescaldo e inspeção de infraestrutura. O sistema já está entrando em serviço no Colorado e na Califórnia, com previsão de operação antes da temporada de incêndios de 2027. A empresa não divulgou especificações detalhadas, como capacidade de carga individual, autonomia de voo ou mecanismo exato de lançamento de espuma, o que será importante para avaliar seu desempenho em condições reais.",
+   "snippet": "Seneca has unveiled its AX-1 autonomous firefighting drone, designed to battle fires in five-drone teams, with California and Colorado deployments planned in 2027.",
+   "issueUrl": "https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes",
+   "blurb": "Seneca has unveiled its AX-1 autonomous firefighting drone, designed to battle fires in five-drone teams, with California and Colorado deployments planned in 2027.",
+   "kind": "news",
+   "section": "Everything else you need to know this week",
+   "date": "2026-12-12",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "product-launch",
+     "news"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "autonomous-vehicles",
+     "multi-agent-systems",
+     "robotics"
+    ],
+    "trending-emerging": [
+     "multi-agent",
+     "agent-orchestration"
     ]
    }
   }

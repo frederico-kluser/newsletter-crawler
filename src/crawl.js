@@ -16,7 +16,7 @@ import {
   deriveLinkSelector, deriveContentSelector, deriveNextLink, deriveDateSelector,
   extractLinksItemByItem, extractArticleViaLLM, extractRoundupLinks, cleanArticleContent,
 } from './llm.js';
-import { curateRoundup } from './curate.js';
+import { curateRoundup, curationLost } from './curate.js';
 import { logEvent } from './events.js';
 import { emitRunEvent } from './run-events.js';
 import { devTrace } from './devtrace.js';
@@ -567,9 +567,27 @@ async function processRoundup(job, source, opts = {}) {
             `${skipped ? `, fora: ${skipped}` : ''} em ${url.slice(0, 80)}`,
         );
         emitRunEvent({ phase: 'curation', kind: 'issue-curated', level: 'success', source: source?.name, detail: `${cur.saved} itens` });
-        return;
+        // EDIÇÃO PERDIDA: a curadoria pode degenerar sem falhar — o modelo rotula itens REAIS com
+        // um kind não-salvável (só news|tool|release entram; `other` é o balde do nav/social) e o
+        // passe de cobertura, que os recuperaria, pode cair por JSON inválido. Medido no TWIR #681
+        // (09/12/2026): 16 itens reais viraram `other` + cobertura inválida = itemsTotal 0. Antes,
+        // o `return` daqui engolia a edição INTEIRA em silêncio e sem retomada (frontier `done` +
+        // o ramo de frontier do isUrlKnown nunca a trazem de volta) — o site ficou 11 dias sem
+        // nada novo do TWIR. Aqui a edição SEMPRE sobrevive: cai no fluxo determinístico de links
+        // logo abaixo (Readability já sem nav/sponsor), que é o caminho anterior à curadoria.
+        if (!curationLost(cur)) return;
+        warn(
+          `curadoria não registrou nenhum item em ${url} (${cur.skipped.other || 0} rótulo(s) "other") ` +
+            '— caindo p/ extração de links p/ não perder a edição',
+        );
+        logEvent({ ...ev, stage: 'curate', status: 'lost', detail: { ...cur, issueDate: cur.issueDate } });
+        emitRunEvent({
+          phase: 'curation', kind: 'issue-lost', level: 'warn', source: source?.name,
+          detail: `${cur.itemsTotal} itens, 0 salvos`,
+        });
       }
-      // cur == null: página sem corpo curável -> fluxo antigo de links abaixo
+      // Sem curadoria (cur == null: página sem corpo curável) OU curadoria que não registrou nada
+      // (issue-lost acima): cai no fluxo determinístico de links abaixo — a edição nunca é engolida.
     } catch (e) {
       if (e?.code === 'BUDGET_EXCEEDED') throw e; // job volta a pending (retomável)
       warn(`curadoria falhou (${url}): ${e.message} — caindo p/ extração de links`);

@@ -38,6 +38,7 @@ const KIND_ICON = {
   'source-done': '◆',
   'floor-hit': '✓',
   'issue-curated': '▤',
+  'issue-lost': '⚠',
   'roundup-links': '▤',
   'kept-blurb': '≈',
   split: '⑂',

@@ -256,6 +256,10 @@ export function buildAuditReport({ runId = null, source = null, now = new Date()
       dup,
       skipped: pick('item', 'skipped'),
       belowSince: pick('curate', 'skip').filter((r) => r.reason === 'below-since'),
+      // Edições que a curadoria atravessou SEM registrar um único item (kind não-salvável +
+      // cobertura inválida). O crawl cai no fluxo de links p/ não perder a edição, mas a
+      // degradação tem de aparecer aqui — foi silenciosa no TWIR #681 (09/12/2026).
+      lostIssues: pick('curate', 'lost'),
       listingSkips: skips,
     },
     errors: {
@@ -324,6 +328,11 @@ export function renderAudit(rep, { verbose = false, maxLines = 25 } = {}) {
   }
   for (const s of d.skipped) line(`  fora do cadastro (${s.reason}): ${s.n} item(ns) em ${s.events} evento(s)`);
   for (const s of d.belowSince) line(`  curadoria abaixo do piso: ${s.n}`);
+  if (d.lostIssues.length) {
+    const n = d.lostIssues.reduce((t, r) => t + r.n, 0);
+    line(`  ⚠ EDIÇÕES PERDIDAS pela curadoria (0 itens registrados): ${n} — a edição caiu no fluxo de links`);
+    line('      (URLs no log do crawl: "curadoria não registrou nenhum item")');
+  }
   line();
 
   const e = rep.errors;

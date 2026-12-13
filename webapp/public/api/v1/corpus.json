@@ -1,14 +1,14 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T08:06:50.740Z",
+ "generatedAt": "2026-12-13T15:24:59.769Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 22348,
-  "summaries": 22348,
-  "classified": 22348,
+  "articles": 22360,
+  "summaries": 22360,
+  "classified": 22360,
   "byKind": {
-   "news": 13373,
+   "news": 13385,
    "tool": 5071,
    "release": 3245,
    "unknown": 659
@@ -16,7 +16,7 @@
  },
  "dates": {
   "min": "2022-10-06",
-  "max": "2026-12-12"
+  "max": "2026-12-13"
  },
  "sources": [
   {
@@ -27,7 +27,7 @@
   {
    "id": 9,
    "name": "Superhuman",
-   "count": 5243
+   "count": 5255
   },
   {
    "id": 8,
@@ -85,7 +85,7 @@
     },
     {
      "tag": "ai-general",
-     "count": 6574
+     "count": 6582
     },
     {
      "tag": "frontend",
@@ -118,7 +118,7 @@
    "tags": [
     {
      "tag": "news",
-     "count": 2656
+     "count": 2663
     },
     {
      "tag": "tutorial",
@@ -126,7 +126,7 @@
     },
     {
      "tag": "release-announcement",
-     "count": 2233
+     "count": 2234
     },
     {
      "tag": "deep-dive",
@@ -134,11 +134,11 @@
     },
     {
      "tag": "product-launch",
-     "count": 2133
+     "count": 2135
     },
     {
      "tag": "announcement",
-     "count": 2070
+     "count": 2073
     },
     {
      "tag": "version-release",
@@ -174,11 +174,11 @@
     },
     {
      "tag": "explainer",
-     "count": 844
+     "count": 845
     },
     {
      "tag": "showcase",
-     "count": 765
+     "count": 766
     },
     {
      "tag": "project-spotlight",
@@ -229,15 +229,15 @@
      "count": 198
     },
     {
+     "tag": "paper-summary",
+     "count": 191
+    },
+    {
      "tag": "security-advisory",
      "count": 191
     },
     {
      "tag": "funding-news",
-     "count": 190
-    },
-    {
-     "tag": "paper-summary",
      "count": 190
     },
     {
@@ -463,7 +463,7 @@
     },
     {
      "tag": "robotics",
-     "count": 851
+     "count": 853
     },
     {
      "tag": "relational-databases",
@@ -499,7 +499,7 @@
     },
     {
      "tag": "computer-vision",
-     "count": 529
+     "count": 532
     },
     {
      "tag": "multimodal-ai",
@@ -507,7 +507,7 @@
     },
     {
      "tag": "ai-research",
-     "count": 496
+     "count": 498
     },
     {
      "tag": "ai-ethics",
@@ -519,7 +519,7 @@
     },
     {
      "tag": "automation",
-     "count": 436
+     "count": 437
     },
     {
      "tag": "ai-infrastructure",
@@ -547,7 +547,7 @@
     },
     {
      "tag": "machine-learning",
-     "count": 389
+     "count": 390
     },
     {
      "tag": "html",
@@ -607,7 +607,7 @@
     },
     {
      "tag": "autonomous-vehicles",
-     "count": 283
+     "count": 284
     },
     {
      "tag": "edge-ai",
@@ -750,12 +750,12 @@
      "count": 152
     },
     {
-     "tag": "reasoning-models",
+     "tag": "datasets",
      "count": 148
     },
     {
-     "tag": "datasets",
-     "count": 147
+     "tag": "reasoning-models",
+     "count": 148
     },
     {
      "tag": "text-to-speech",
@@ -782,15 +782,15 @@
      "count": 143
     },
     {
+     "tag": "speech-to-text",
+     "count": 143
+    },
+    {
      "tag": "design-systems",
      "count": 142
     },
     {
      "tag": "profiling",
-     "count": 142
-    },
-    {
-     "tag": "speech-to-text",
      "count": 142
     },
     {
@@ -814,11 +814,11 @@
      "count": 132
     },
     {
-     "tag": "bundling",
-     "count": 130
+     "tag": "speech-recognition",
+     "count": 131
     },
     {
-     "tag": "speech-recognition",
+     "tag": "bundling",
      "count": 130
     },
     {
@@ -1082,6 +1082,10 @@
      "count": 63
     },
     {
+     "tag": "scientific-computing",
+     "count": 63
+    },
+    {
      "tag": "token-economics",
      "count": 63
     },
@@ -1091,10 +1095,6 @@
     },
     {
      "tag": "internationalization",
-     "count": 62
-    },
-    {
-     "tag": "scientific-computing",
      "count": 62
     },
     {
@@ -1126,16 +1126,16 @@
      "count": 60
     },
     {
+     "tag": "anomaly-detection",
+     "count": 59
+    },
+    {
      "tag": "object-detection",
      "count": 59
     },
     {
      "tag": "semantic-search",
      "count": 59
-    },
-    {
-     "tag": "anomaly-detection",
-     "count": 58
     },
     {
      "tag": "connection-pooling",
@@ -1822,6 +1822,10 @@
      "count": 13
     },
     {
+     "tag": "data-labeling",
+     "count": 12
+    },
+    {
      "tag": "media-queries",
      "count": 12
     },
@@ -1847,10 +1851,6 @@
     },
     {
      "tag": "concurrent-rendering",
-     "count": 11
-    },
-    {
-     "tag": "data-labeling",
      "count": 11
     },
     {
@@ -2392,7 +2392,7 @@
    "tags": [
     {
      "tag": "intermediate",
-     "count": 7781
+     "count": 7782
     },
     {
      "tag": "advanced",
@@ -2400,11 +2400,11 @@
     },
     {
      "tag": "all-levels",
-     "count": 3089
+     "count": 3093
     },
     {
      "tag": "beginner",
-     "count": 2635
+     "count": 2638
     },
     {
      "tag": "for-practitioners",
@@ -4024,7 +4024,7 @@
     },
     {
      "tag": "optimization",
-     "count": 2259
+     "count": 2260
     },
     {
      "tag": "security",
@@ -4320,7 +4320,7 @@
     },
     {
      "tag": "sustainability",
-     "count": 98
+     "count": 99
     },
     {
      "tag": "metrics",
@@ -4347,12 +4347,12 @@
      "count": 85
     },
     {
-     "tag": "hallucination",
+     "tag": "energy-efficiency",
      "count": 84
     },
     {
-     "tag": "energy-efficiency",
-     "count": 83
+     "tag": "hallucination",
+     "count": 84
     },
     {
      "tag": "team-management",
@@ -899262,6 +899262,355 @@
     "trending-emerging": [
      "multi-agent",
      "agent-orchestration"
+    ]
+   }
+  },
+  {
+   "id": 22691,
+   "url": "https://interestingengineering.com/science/anglerfish-caught-feeding-camera-first-time",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Deep-sea predator’s gruesome feeding secret caught on camera in world-first",
+   "titlePt": "Segredo macabro da alimentação de predador das profundezas é capturado em vídeo pela primeira vez",
+   "summaryPt": "Pela primeira vez, cientistas registraram em vídeo um peixe-diabo-negro (Melanocetus johnsonii) se alimentando no ambiente natural. A gravação rara, feita durante uma expedição na Namíbia, revelou que essa espécie usa um mecanismo de sucção e expansão rápida da boca para engolir presas, confirmando hipóteses baseadas apenas em anatomia. O estudo, publicado na Marine Biodiversity, detalha a sequência de movimentos envolvidos na captura e ingestão do alimento. No experimento, os pesquisadores coletaram uma fêmea viva e a colocaram em um aquário refrigerado, oferecendo um peixe-lanterna morto como presa. Ao tocar o interior da boca do animal com a presa, o reflexo de alimentação foi disparado imediatamente. As imagens mostram o peixe projetando a mandíbula para frente, expandindo a cavidade bucal e gerando pressão negativa para sugar a presa, além de usar um segundo par de mandíbulas (faríngeas) para conduzir o alimento ao esôfago. Os dentes, que se dobram para dentro, ajudam a impedir a fuga da presa. Apesar de o evento ter sido induzido artificialmente e apenas um episódio ter sido documentado, a filmagem oferece evidência direta inédita do comportamento alimentar desses predadores das profundezas. Os pesquisadores também sugerem que o reflexo observado pode explicar por que esses peixes frequentemente são encontrados com estômagos cheios após serem capturados em redes de arrasto: o contato com outros organismos dentro da rede pode disparar a resposta de alimentação, fazendo com que engulam presas antes de serem trazidos à superfície. A descoberta lança luz sobre como essas criaturas enigmáticas sobrevivem em um dos ambientes mais extremos da Terra.",
+   "snippet": "Scientists have finally recorded a deep-sea anglerfish, known as the ‘black sea devil,’ feeding for the first known time after contact with a lanternfish triggered its reflex aboard a research vessel. Although the study captured only one artificially prompted feeding event, it reveals how these elusive predators eat in one of the harshest conditions on Earth. See the footage here.",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "Scientists have finally recorded a deep-sea anglerfish, known as the ‘black sea devil,’ feeding for the first known time after contact with a lanternfish triggered its reflex aboard a research vessel. Although the study captured only one artificially prompted feeding event, it reveals how these elusive predators eat in one of the harshest conditions on Earth. See the footage here.",
+   "kind": "news",
+   "section": "SCIENCE SUNDAY",
+   "date": "2026-12-13",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "topic-technology": [
+     "computer-vision"
+    ]
+   }
+  },
+  {
+   "id": 22692,
+   "url": "https://archive.superhuman.ai/2130037478379663637",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "You’ve never seen the universe like this before",
+   "titlePt": "Você nunca viu o universo assim antes",
+   "summaryPt": "O Telescópio Espacial Nancy Grace Roman, da NASA, divulgou suas primeiras imagens do cosmos, revelando o centro lotado da Via Láctea, berçários de estrelas e galáxias distantes com uma nitidez impressionante. As fotos mostram detalhes nunca antes capturados em uma única observação, marcando um novo marco na exploração espacial. As imagens rapidamente se tornaram virais, acumulando quase 9 milhões de visualizações, mais de 100 mil curtidas e até um comentário de Elon Musk. O material está disponível no site da NASA, oferecendo uma visão inédita e deslumbrante do universo.",
+   "snippet": "Never has so much of the known universe been captured in such stunning detail. NASA’s Nancy Grace Roman Space Telescope just returned its first pictures, revealing the Milky Way’s crowded center, stellar nurseries, and distant galaxies in extraordinary, granular precision. The images have broken the internet, racking up nearly 9M views, 100K likes, and even a mention from Elon Musk. You can see th",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "Never has so much of the known universe been captured in such stunning detail. NASA’s Nancy Grace Roman Space Telescope just returned its first pictures, revealing the Milky Way’s crowded center, stellar nurseries, and distant galaxies in extraordinary, granular precision. The images have broken the internet, racking up nearly 9M views, 100K likes, and even a mention from Elon Musk. You can see the mind-bending images here.",
+   "kind": "news",
+   "section": "SCIENCE SUNDAY",
+   "date": "2026-12-13",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "showcase",
+     "release-announcement"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "topic-technology": [
+     "computer-vision"
+    ]
+   }
+  },
+  {
+   "id": 22693,
+   "url": "https://interestingengineering.com/transportation/china-unveils-futuristic-mini-ekranoplan",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "China revives Soviet-era “Sea Monster” vehicle with futuristic design",
+   "titlePt": "China revive 'Monstro do Mar' soviético com design futurista",
+   "summaryPt": "A China apresentou na Airshow China um novo veículo de efeito solo (WIG), chamado Haiyan (Petrel), que combina características de avião e barco. Inspirado nos ekranoplans soviéticos, o Haiyan voa a poucos metros acima da água, aproveitando o efeito solo para reduzir o arrasto aerodinâmico e aumentar a eficiência de combustível. Com velocidade máxima de cruzeiro de 180 km/h e capacidade de carga de 1 tonelada, o veículo opera entre 1 e 3 metros de altura e é destinado a logística offshore, evacuação médica, busca e resgate e patrulha marítima. Ainda não foram divulgados detalhes sobre sua autonomia. O efeito solo, bem conhecido na aviação, permite que a aeronave voe mais perto da superfície com menor resistência, o que teoricamente possibilita cargas maiores e menor consumo em comparação a aeronaves convencionais. No entanto, o Haiyan enfrenta desafios como mar agitado, obstáculos e condições climáticas adversas, além da dificuldade de manter altitude estável sobre ondas em alta velocidade. O evento também revelou um helicóptero autônomo não tripulado, projetado para transportar robôs terrestres, como cães robóticos e veículos rastreados, com alcance reportado de 500 km, voltado para missões de socorro e entrega remota.",
+   "snippet": "China has unveiled Haiyan, a compact ground-effect craft that skims three feet above the ocean at 112 mph in a vehicle that is neither quite a boat nor a plane. Scientists propose to use it for rescue, medical evacuation, offshore logistics, and patrols. Its range remains undisclosed, and rough seas pose major challenges, but Haiyan could offer aircraft-like speed without airports or conventional",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "China has unveiled Haiyan, a compact ground-effect craft that skims three feet above the ocean at 112 mph in a vehicle that is neither quite a boat nor a plane. Scientists propose to use it for rescue, medical evacuation, offshore logistics, and patrols. Its range remains undisclosed, and rough seas pose major challenges, but Haiyan could offer aircraft-like speed without airports or conventional runways.",
+   "kind": "news",
+   "section": "SCIENCE SUNDAY",
+   "date": "2026-12-13",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "energy-efficiency",
+     "optimization"
+    ],
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "autonomous-vehicles"
+    ]
+   }
+  },
+  {
+   "id": 22694,
+   "url": "https://archive.superhuman.ai/2130695117954535564",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Biotech startup unveils world's first way to print new stem cells",
+   "titlePt": "Startup de biotecnologia revela primeira forma de 'imprimir' células-tronco",
+   "summaryPt": "A startup Cellino Bio apresentou o Nebula, descrito como o primeiro sistema do mundo capaz de 'imprimir' células-tronco a partir do próprio paciente. A tecnologia automatiza um processo que antes levava quatro meses de trabalho manual em sala limpa, feito por especialistas, e custava centenas de milhares de dólares. Com o Nebula, as células crescem em cassetes selados, são analisadas diariamente por inteligência artificial para identificar as saudáveis, e um laser elimina as demais, permitindo que uma pequena equipe cuide de células de vários pacientes ao mesmo tempo. O desenvolvimento levou 10 anos e mais de US$ 100 milhões em investimento, resultando em 11 patentes essenciais em robótica, óptica e automação. O sistema tem apoio da ARPA-H, recebeu a designação de Tecnologia Avançada de Manufatura da FDA e já está em colaboração clínica com o Mass General Brigham. A Cellino se posiciona como a camada de infraestrutura para a próxima era da medicina personalizada, comparando-se à NVIDIA no campo da IA. A empresa promete mais avanços a partir de 2027, com o objetivo de tornar tratamentos regenerativos personalizados mais rápidos, baratos e acessíveis.",
+   "snippet": "Imagine giving a blood sample and receiving stem cells made specifically from your own body. Cellino Bio’s new Nebula system is designed to automate that process. It grows a patient’s cells inside sealed containers, uses AI to find the healthiest ones, and removes the rest with lasers. If approved, this could potentially help doctors create treatments tailored to each patient and make such persona",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "Imagine giving a blood sample and receiving stem cells made specifically from your own body. Cellino Bio’s new Nebula system is designed to automate that process. It grows a patient’s cells inside sealed containers, uses AI to find the healthiest ones, and removes the rest with lasers. If approved, this could potentially help doctors create treatments tailored to each patient and make such personalized treatments faster and cheaper to produce.",
+   "kind": "news",
+   "section": "SCIENCE SUNDAY",
+   "date": "2026-12-13",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "product-launch"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "robotics",
+     "computer-vision",
+     "automation",
+     "machine-learning"
+    ]
+   }
+  },
+  {
+   "id": 22695,
+   "url": "https://archive.superhuman.ai/2131071944472608815",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Silent Speech",
+   "titlePt": "Fala silenciosa",
+   "summaryPt": "O Telepath é um novo wearable que permite “falar” com o computador sem emitir som. Basta encaixá-lo nos óculos e mexer os lábios: o dispositivo converte essa fala silenciosa em texto. Uma solução surpreendente, que parece ficção científica até vermos funcionando de perto. A edição dos fundadores está aberta por 48 horas, com o Telepath custando US$ 350 e um depósito reembolsável de US$ 99. Quem pedir primeiro recebe o produto antes, e os 100 primeiros compradores ganham um número de fundador. O canal com a equipe é direto e sem formalidades; se você mudar de ideia antes do pagamento final, basta avisar e o depósito é devolvido.",
+   "snippet": "A new wearable called Telepath lets you “talk” to your computer without making a sound. Clip it onto your glasses, move your lips, and the device turns that silent speech into text. We almost didn’t believe this could be true, until we saw it for ourselves.",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "A new wearable called Telepath lets you “talk” to your computer without making a sound. Clip it onto your glasses, move your lips, and the device turns that silent speech into text. We almost didn’t believe this could be true, until we saw it for ourselves.",
+   "kind": "news",
+   "section": "What’s trending on socials and headlines this week",
+   "date": "2026-12-13",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "product-launch",
+     "announcement"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "speech-recognition",
+     "speech-to-text"
+    ]
+   }
+  },
+  {
+   "id": 22696,
+   "url": "https://archive.superhuman.ai/2130905031989936139",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Late Check-In",
+   "titlePt": "Check-in atrasado",
+   "summaryPt": "Em 2021, foi anunciado que o primeiro hotel espacial do mundo entraria em operação até 2027. Agora que 2027 está chegando, um usuário das redes sociais resolveu cobrar a promessa, lembrando o público de que o prazo está quase batendo à porta. A publicação gerou reação por destacar a proximidade da data prometida para o ambicioso projeto.",
+   "snippet": "In 2021, the internet was told the world’s first space hotel would be open by 2027. Well, 2027 is almost here — and this one social media user hasn’t forgotten about it.",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "In 2021, the internet was told the world’s first space hotel would be open by 2027. Well, 2027 is almost here — and this one social media user hasn’t forgotten about it.",
+   "kind": "news",
+   "section": "What’s trending on socials and headlines this week",
+   "date": "2026-12-13",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "news",
+     "announcement"
+    ],
+    "topic-technology": [
+     "robotics"
+    ]
+   }
+  },
+  {
+   "id": 22697,
+   "url": "https://archive.superhuman.ai/2130472573372891195",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Bee Alarm",
+   "titlePt": "Alerta das Abelhas",
+   "summaryPt": "Um post viral nas redes sociais afirma que as abelhas estão oficialmente ameaçadas de extinção, gerando mais de 1,2 milhão de visualizações. No entanto, a informação está incompleta. A lista vermelha da IUCN classifica apenas as abelhas melíferas ocidentais selvagens da União Europeia como espécie ameaçada, e não a população global de abelhas. Portanto, o alerta se aplica a um grupo específico, não a todas as abelhas do mundo.",
+   "snippet": "Social media is freaking out over claims that “honeybees are now endangered,” with one viral post generating up over 1.2M views. We dove into the claims and found that they’re missing one important caveat: the ‘endangered’ listing applies only to wild western honeybees in the EU, and not to the global honeybee population.",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "Social media is freaking out over claims that “honeybees are now endangered,” with one viral post generating up over 1.2M views. We dove into the claims and found that they’re missing one important caveat: the ‘endangered’ listing applies only to wild western honeybees in the EU, and not to the global honeybee population.",
+   "kind": "news",
+   "section": "What’s trending on socials and headlines this week",
+   "date": "2026-12-13",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "sustainability"
+    ],
+    "content-type": [
+     "news",
+     "announcement"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "datasets",
+     "data-labeling"
+    ]
+   }
+  },
+  {
+   "id": 22698,
+   "url": "https://www.reddit.com/r/Damnthatsinteresting/comments/1yfb7nt/a_cemetery_in_florida_vanished_100_years_ago_in",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Buried Below",
+   "titlePt": "Cemitério Soterrado",
+   "summaryPt": "Um cemitério na Flórida desapareceu dos mapas há cerca de 100 anos. Em 2019, jornalistas locais usaram tecnologia avançada de radar para localizá-lo e encontraram indícios de mais de 120 sepultamentos em um local inesperado.",
+   "snippet": "A cemetery in Florida effectively disappeared from the map 100 years ago. When local journalists used advanced radar technology to look for it in 2019, they found evidence of more than 120 burials in a place no one expected.",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "A cemetery in Florida effectively disappeared from the map 100 years ago. When local journalists used advanced radar technology to look for it in 2019, they found evidence of more than 120 burials in a place no one expected.",
+   "kind": "news",
+   "section": "What’s trending on socials and headlines this week",
+   "date": "2026-12-13",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "news"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "anomaly-detection"
+    ]
+   }
+  },
+  {
+   "id": 22699,
+   "url": "https://www.reddit.com/r/Damnthatsinteresting/comments/1ydy5ai/the_oxford_electric_bell_has_rung_nearly_nonstop",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Still Ringing",
+   "titlePt": "Ainda Tocando",
+   "summaryPt": "Um dos experimentos mais estranhos e duradouros da ciência é um sino que vem soando há quase dois séculos, alimentado por uma fonte de energia misteriosa. A imagem desse sino lendário viralizou no Reddit esta semana, reacendendo o interesse pelo fenômeno. O artigo mostra como é o dispositivo e destaca o mistério por trás de seu funcionamento contínuo.",
+   "snippet": "One of the strangest long-running experiments in science is a bell that has kept going for nearly two centuries on the same mysterious power source. Images of the legendary bell went viral on Reddit this week. See what it looks like here.",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "One of the strangest long-running experiments in science is a bell that has kept going for nearly two centuries on the same mysterious power source. Images of the legendary bell went viral on Reddit this week. See what it looks like here.",
+   "kind": "news",
+   "section": "What’s trending on socials and headlines this week",
+   "date": "2026-12-13",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "news"
+    ],
+    "topic-technology": [
+     "scientific-computing"
+    ]
+   }
+  },
+  {
+   "id": 22700,
+   "url": "https://www.sciencefocus.com/wellbeing/why-hair-greying-science-reverse-2",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Stop the Grey",
+   "titlePt": "Pare o Grisalho",
+   "summaryPt": "O cabelo grisalho é um dos sinais mais visíveis do envelhecimento, mas também um campo de estudo promissor para entender como o corpo envelhece. A ciência explica que os fios perdem a cor quando as células chamadas melanócitos, responsáveis pela produção de pigmento, deixam de funcionar ou se esgotam. Esse processo está ligado ao envelhecimento natural, ao estresse intenso e a fatores genéticos — pessoas de ascendência europeia tendem a ficar grisalhas mais cedo, enquanto as de ascendência africana apresentam menor frequência. A perda prematura de cor antes dos 30 anos pode ainda indicar deficiências nutricionais ou doenças raras. Pesquisas com cientistas como Melissa Harris e Martin Picard mostram que o cabelo pode servir como um registro não invasivo do estresse e do envelhecimento celular, abrindo caminho para entender melhor a deterioração de outros tecidos do corpo. Um dos achados mais surpreendentes é que o grisalho pode ser reversível: estudos documentaram fios que recuperaram a pigmentação após períodos de estresse, e medicamentos como imunoterapias para câncer ou anti-inflamatórios para psoríase provocaram repigmentação em alguns pacientes. Em 2025, uma pesquisa no Japão mostrou que o antioxidante luteolina, encontrado em vegetais como aipo e brócolis, reverteu o grisalho em camundongos. No entanto, ainda não existe um tratamento comprovado e seguro para humanos: os medicamentos citados são terapias pesadas com efeitos sistêmicos, e a reversão parece funcionar apenas em certos tipos de grisalho. Apesar disso, os cientistas acreditam que uma solução definitiva está cada vez mais próxima, provavelmente direcionada às células-tronco dos melanócitos, capazes de reativar a produção de pigmento de forma permanente.",
+   "snippet": "Grey hair may not be as permanent as we’ve been led to believe. Scientists have found that some strands can regain their colour when stress eases, while certain medicines have unexpectedly triggered repigmentation in a small number of patients. The leading theory points to pigment-making cells switching off or becoming depleted. There is still no proven anti-greying treatment, but understanding th",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "Grey hair may not be as permanent as we’ve been led to believe. Scientists have found that some strands can regain their colour when stress eases, while certain medicines have unexpectedly triggered repigmentation in a small number of patients. The leading theory points to pigment-making cells switching off or becoming depleted. There is still no proven anti-greying treatment, but understanding this reversal could reveal how ageing might be slowed in tissues.",
+   "kind": "news",
+   "section": "A healthy dose of optimism to kickstart your week",
+   "date": "2026-12-13",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "explainer"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "ai-research"
+    ]
+   }
+  },
+  {
+   "id": 22701,
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Fungus Fight",
+   "titlePt": "Combate a fungos",
+   "summaryPt": "Pesquisadores da Universidade Monash e da Universidade de Warwick descobriram uma nova abordagem promissora para combater infecções fúngicas graves: em vez de matar o fungo diretamente, a estratégia consiste em desarmá-lo. O estudo, publicado na Current Biology, mostrou que a gladiolina, um antibiótico natural produzido por bactérias, é capaz de fazer com que a Candida albicans abandone sua forma invasiva e danosa aos tecidos (as hifas) e retorne ao estado de levedura menos agressivo. Esse efeito acontece porque a substância induz o fungo a consumir glicose mais rapidamente, privando-o do açúcar necessário para manter sua forma patogênica. A pesquisa também revelou que a gladiolina potencializa a ação da anfotericina B, um dos antifúngicos mais importantes disponíveis, inclusive contra biofilmes resistentes a medicamentos que se formam em dispositivos médicos. Isso pode permitir o uso de doses menores e menos tóxicas no futuro. Os cientistas destacam que a descoberta, ainda em fase laboratorial, abre caminho para tratamentos mais seguros e eficazes contra infecções fúngicas, que matam cerca de dois milhões de pessoas por ano no mundo. O trabalho é fruto da colaboração entre as duas universidades por meio da Monash Warwick Alliance, voltada para o combate à resistência antimicrobiana.",
+   "snippet": "Scientists may have found a smarter way to fight a deadly fungus called ‘Candida albicans’. A natural bacterial antibiotic called gladiolin tricks the fungus into burning through its glucose, forcing it from its invasive, tissue-damaging form back into a less harmful yeast state. It also makes amphotericin B, a powerful but toxic antifungal, work better. The research is still at the laboratory sta",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "Scientists may have found a smarter way to fight a deadly fungus called ‘Candida albicans’. A natural bacterial antibiotic called gladiolin tricks the fungus into burning through its glucose, forcing it from its invasive, tissue-damaging form back into a less harmful yeast state. It also makes amphotericin B, a powerful but toxic antifungal, work better. The research is still at the laboratory stage, but it could lead to safer treatments using lower drug doses down the line.",
+   "kind": "news",
+   "section": "A healthy dose of optimism to kickstart your week",
+   "date": "2026-12-13",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "paper-summary"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "ai-general"
+    ]
+   }
+  },
+  {
+   "id": 22702,
+   "url": "https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Brain Code",
+   "titlePt": "Código Cerebral",
+   "summaryPt": "Pesquisadores chineses da Universidade de Zhejiang e outras instituições desenvolveram um implante cerebral chamado DeepAxtiv para tratar pacientes com depressão grave que não respondem aos tratamentos convencionais. O sistema monitora a atividade neural e aplica estimulação elétrica personalizada, ajustando o tratamento conforme as mudanças no quadro do paciente. Segundo os pesquisadores, os efeitos terapêuticos apareceram entre uma e oito semanas. A tecnologia usa três sistemas principais: o iTarget, que identifica alvos terapêuticos individuais; o iSense, que mede a atividade cerebral relacionada à depressão; e o iAdapt, que otimiza os parâmetros de estimulação com base nas respostas do paciente. Isso supera limitações da estimulação cerebral profunda convencional, que usa alvos fixos e não se adapta às diferenças individuais. Nos testes, todos os seis pacientes tratados tiveram redução superior a 50% nos escores de depressão, e cinco entraram em remissão. No entanto, os efeitos de longo prazo ainda são desconhecidos. Dois produtos DeepAxtiv passaram por testes de segurança de dispositivos médicos, e os pesquisadores planejam ampliar os ensaios clínicos para avaliar eficácia e segurança em longo prazo.",
+   "snippet": "Scientists are testing a personalized brain implant that has reportedly helped six patients with severe, treatment-resistant depression. The implant monitors brain activity, chooses stimulation targets for each patient, and adjusts electrical pulses as their condition changes. Every participant’s depression score fell by more than half within eight weeks, with five patients even entering remission",
+   "issueUrl": "https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images",
+   "blurb": "Scientists are testing a personalized brain implant that has reportedly helped six patients with severe, treatment-resistant depression. The implant monitors brain activity, chooses stimulation targets for each patient, and adjusts electrical pulses as their condition changes. Every participant’s depression score fell by more than half within eight weeks, with five patients even entering remission. However, long-term safety still remains unknown and is subject to further tests.",
+   "kind": "news",
+   "section": "A healthy dose of optimism to kickstart your week",
+   "date": "2026-12-13",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "ai-research"
     ]
    }
   }

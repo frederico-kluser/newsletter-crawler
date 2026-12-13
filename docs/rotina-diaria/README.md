@@ -135,7 +135,7 @@ chega pelo canal local/e-mail.
 | --- | --- | --- |
 | `NC_SINCE` | `2026-01-01` | piso da janela do crawl |
 | `NC_FRESH_HOURS` | `12` | guarda de frescura: não repete a run se a última deu OK há menos disso |
-| `NC_DEPLOY_WAIT` | `900` | limite (s) do polling do site depois do dispatch |
+| `NC_DEPLOY_WAIT` | `1800` | limite (s) do polling do site depois do dispatch (a propagação do Pages varia: ~50 s no normal, 538 s medido em 2026-12-13) |
 | `NC_NET_WAIT` | `600` | **espera de rede** antes do preflight de `run` (`0` desliga). Existe porque o job de boot pode acordar a máquina antes da rede: em 2026-12-04 05:01 o preflight falhou com “gh não autenticado” + “site não respondeu” (o `gh auth status` valida o token contra a API — sem rede ele reporta não autenticado) |
 | `NC_MIN_OPENROUTER_USD` | `3` | abaixo disso o relatório avisa do saldo |
 | `NC_SITE_URL` | `https://frederico-kluser.github.io` | site conferido no polling |

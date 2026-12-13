@@ -54,7 +54,11 @@ SITE_META="${SITE_URL%/}/data/meta.json"
 PAGES_REPO="${NC_PAGES_REPO:-frederico-kluser/frederico-kluser.github.io}"
 PAGES_WORKFLOW="${NC_PAGES_WORKFLOW:-deploy.yml}"
 FRESH_HOURS="${NC_FRESH_HOURS:-12}"
-DEPLOY_WAIT="${NC_DEPLOY_WAIT:-${NC_DEPLOY_TIMEOUT:-900}}"
+# Teto do polling do site: a propagação do GitHub Pages é VARIÁVEL (medido: ~50 s no normal,
+# 538 s em 2026-12-13 com o deploy a demorar a assentar). Com 900 s um dia lento virava
+# "timeout à espera do site" + exit 1 — falso negativo que parece falha da rotina. 1800 s dá
+# margem de 3x o pior caso medido sem atrasar o caminho normal (sai no primeiro poll que casa).
+DEPLOY_WAIT="${NC_DEPLOY_WAIT:-${NC_DEPLOY_TIMEOUT:-1800}}"
 MIN_OPENROUTER_USD="${NC_MIN_OPENROUTER_USD:-3}"
 NET_WAIT="${NC_NET_WAIT:-600}"
 LOG_ROTATE_BYTES="${NC_LOG_ROTATE_BYTES:-5242880}"
@@ -449,12 +453,23 @@ run_deploy() {
 
 dispatch_pages() {
     log "4/4 disparar o workflow de publicação no GitHub Pages"
+    # Marca temporal ANTES do dispatch: o `gh run list` pode ainda devolver a run ANTERIOR por
+    # alguns segundos (o GitHub indexa a run nova com atraso). Com um `sleep 5` fixo o log, o
+    # relatório e o e-mail de alerta levavam o link ERRADO (medido 2026-12-13: apontou para a run
+    # das 15:28 em vez da das 19:59). Aqui espera-se até 60 s por uma run criada DEPOIS do marco.
+    local before i
+    before=$(date -u '+%Y-%m-%dT%H:%M:%SZ')
     if ! "$GH" api "repos/$PAGES_REPO/dispatches" -X POST -f event_type=nc-deploy >/dev/null 2>&1; then
         log "falha ao disparar o workflow do Pages ($PAGES_REPO)"
         return 1
     fi
-    sleep 5
-    PAGES_RUN_URL=$("$GH" run list -R "$PAGES_REPO" --workflow "$PAGES_WORKFLOW" --limit 1 --json url --jq '.[0].url' 2>/dev/null || true)
+    PAGES_RUN_URL=""
+    for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
+        sleep 5
+        PAGES_RUN_URL=$("$GH" run list -R "$PAGES_REPO" --workflow "$PAGES_WORKFLOW" --limit 10 \
+            --json url,createdAt --jq "[.[] | select(.createdAt >= \"$before\")][0].url" 2>/dev/null || true)
+        [ -n "$PAGES_RUN_URL" ] && break
+    done
     log "Pages run: ${PAGES_RUN_URL:-aguardando}"
     return 0
 }
@@ -492,7 +507,10 @@ cmd_run() {
     rotate_log
 
     if [ "$force" = 0 ] && fresh_enough; then
-        log "guarda de frescura: última run OK há menos de ${FRESH_HOURS}h — saltando"
+        # A guarda existe para as retentativas das 09:00/15:00 não repetirem o trabalho depois de
+        # uma run boa das 05:00. Mas quem dispara à mão (`launchctl kickstart`) cai AQUI e não vê
+        # nada acontecer — sem a dica, o silêncio parece falha. O caminho forçado é o npm run atualizar.
+        log "guarda de frescura: última run OK há menos de ${FRESH_HOURS}h — saltando (p/ forçar agora: npm run atualizar)"
         exit 0
     fi
 

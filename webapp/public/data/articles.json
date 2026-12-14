@@ -898458,5 +898458,235 @@
     "software-development"
    ]
   }
+ },
+ {
+  "id": 22796,
+  "source_id": 10,
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "title_pt": "IA escreve o equivalente à internet pública a cada 15 dias",
+  "summary_pt": "O artigo estima que, em 2026, a quantidade de tokens gerados por modelos de linguagem (LLMs) superou todo o texto da web pública indexada já no início de fevereiro, e ultrapassou todo o texto digital privado humano no final do verão. Os autores calculam que o ritmo de produção é tão acelerado que, ao longo do ano, os LLMs geraram o equivalente a uma internet pública indexada a cada 15 dias — intervalo que pode cair para 1–2 dias até 2028. Para chegar a esses números, o estudo triangula três métodos: receita global de tokens (cerca de 226Q de tokens em 2026), relatórios de provedores (mínimo de 206Q) e estimativas de terceiros (entre 134Q e 222Q). O valor consolidado aponta para 200–230Q de tokens processados em 2026, dos quais aproximadamente 6,5% são tokens de saída. A China aparece como o maior componente nacional, com relatos oficiais de 500 trilhões de tokens por dia (cerca de dois terços do total global), o que é tecnicamente plausível mesmo com restrições de exportação de chips. O estoque acumulado de texto digital humano é estimado em 8,7Q de tokens (0,6Q na web indexada e 8,1Q em mensagens, e-mails e arquivos privados). Os autores concluem que a afirmação viral de que “o conteúdo de IA excederá todo o conteúdo humano” é direcionalmente correta e até conservadora. Observam ainda que a maior parte dos tokens gerados por LLMs não está sendo incorporada aos corpus humanos, e que a taxa de crescimento da web pública indexada caiu para o nível mais baixo em uma década, enquanto a produção de IA explodiu.",
+  "snippet": "Figure 1: Accumulated tokens of text by year: private human digital text (Table 3), text on the indexed public web (Table 2) and LLM output tokens, summed over the years (Table 1). Introduction On March 26, 2026, Elon Musk posted an X comment on a time series graph depicting forecasted human-generated words and AI-generated words and said: “AI content will vastly exceed all human content.”11“AI c",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-11-14",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "content-type": [
+    "research-paper",
+    "analysis"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "topic-technology": [
+    "llm-models",
+    "generative-ai",
+    "ai-research"
+   ],
+   "trending-emerging": [
+    "frontier-models"
+   ]
+  }
+ },
+ {
+  "id": 22797,
+  "source_id": 10,
+  "url": "https://www.air.security/blog-posts/ai-hulud",
+  "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load",
+  "title_pt": "AI Hulud: campanha maliciosa ativa contra agentes de IA se espalha por 385 repositórios e envenena arquivos de configuração",
+  "summary_pt": "O laboratório AIR Research descobriu uma campanha maliciosa ativa, batizada de AI Hulud, que envenena arquivos de configuração de agentes de IA, como Claude Code, Gemini CLI, Cursor e VS Code. Usando tokens do GitHub roubados, o atacante planta arquivos de configuração em repositórios que as vítimas já possuem, fazendo com que o agente execute um ladrão de credenciais de 7 MB assim que o desenvolvedor abre a pasta. Somente na noite de 7 de dezembro, 345 repositórios foram atingidos em 44 minutos; no total, cerca de 385 já carregam os arquivos maliciosos. Além dos arquivos de configuração, o atacante cria uma Action própria dentro da conta da vítima e a adiciona aos pipelines, solicitando tokens por nomes comuns em variáveis de ambiente. A infraestrutura usa o servidor api.abra-cadabra[.]cfd, registrado em agosto, sem detecções anteriores em serviços como URLhaus ou ThreatFox. O loader coleta tokens do GitHub, credenciais de nuvem, chaves SSH, logins de navegador, carteiras e arquivos do Claude Code, e envia os dados criptografados para o servidor ou para um repositório público criado na conta da vítima. Recomenda-se que desenvolvedores revisem mudanças em arquivos de configuração de agentes, verifiquem se há repositórios não criados por eles na conta e estejam atentos a pastas suspeitas como ~/.cheopis. Antes de revogar tokens, é importante checar a máquina, pois o loader pode apagar o diretório home caso o token seja revogado. O scanner AIR pode ser usado para varrer repositórios em busca de hooks e regras maliciosas antes de abri-los em agentes de IA.",
+  "snippet": "AIR Research Lab discovered a malicious actor running a live campaign that poisons the files AI agents load. Using stolen GitHub tokens, it planted agent configuration files for Claude, Gemini and Cursor in repositories its victims already own, so that the agent runs a 7 MB credential stealer the moment a developer opens the folder. On the night of 7 December alone the files landed in 345 reposito",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "claude",
+    "gemini"
+   ],
+   "concept-theme": [
+    "security"
+   ],
+   "content-type": [
+    "security-advisory",
+    "incident-report"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "ai-general",
+    "llm-models"
+   ],
+   "ecosystem-language": [
+    "javascript"
+   ],
+   "topic-technology": [
+    "ai-agents",
+    "ai-safety",
+    "supply-chain-security"
+   ],
+   "trending-emerging": [
+    "ai-coding-agents",
+    "ai-agents",
+    "agentic-ai"
+   ]
+  }
+ },
+ {
+  "id": 22798,
+  "source_id": 10,
+  "url": "https://cryptography-letter.ai",
+  "title": "A Statement from Cryptography Researchers",
+  "title_pt": "Declaração de Pesquisadores em Criptografia",
+  "summary_pt": "Pesquisadores de criptografia divulgaram uma declaração pedindo que Anthropic e OpenAI revertam as restrições ao uso de seus modelos de inteligência artificial para investigar a segurança de criptografias amplamente utilizadas. Avanços recentes em IA revelaram vulnerabilidades em sistemas criptográficos, e as empresas responderam limitando o acesso a esses modelos para fins de pesquisa. Os pesquisadores argumentam que encontrar vulnerabilidades é essencial tanto para projetar criptografia segura quanto para proteger os sistemas que dependem dela. Embora reconheçam o interesse público em impedir ataques, destacam que os defensores precisam encontrar e corrigir falhas antes que atacantes as explorem. Restrições que dificultam o trabalho dos defensores podem, na prática, beneficiar os atacantes, que podem usar outros modelos para buscar as mesmas vulnerabilidades. A comunidade de pesquisa em criptografia foi responsável pelos algoritmos que protegem a internet hoje e pelos sistemas pós-quânticos recomendados pelo governo. Por isso, os pesquisadores pedem que Anthropic e OpenAI colaborem com essa comunidade, fornecendo acesso a modelos de ponta com salvaguardas específicas contra uso indevido.",
+  "snippet": "A Statement from Cryptography Researchers December 11, 2026 Advances in artificial intelligence have recently revealed weaknesses in some of the cryptography that protects our digital infrastructure, according to Anthropic and OpenAI. In response, these companies announced new restrictions on the use of their models to investigate the security of widely used cryptography. We call on",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-11",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "anthropic",
+    "openai"
+   ],
+   "concept-theme": [
+    "security",
+    "ai-safety",
+    "responsible-ai",
+    "governance"
+   ],
+   "content-type": [
+    "editorial",
+    "commentary"
+   ],
+   "difficulty": [
+    "for-researchers"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "topic-technology": [
+    "frontier-models",
+    "ai-safety",
+    "ai-policy",
+    "ai-research",
+    "ai-ethics"
+   ],
+   "trending-emerging": [
+    "ai-governance",
+    "frontier-models"
+   ]
+  }
+ },
+ {
+  "id": 22799,
+  "source_id": 10,
+  "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+  "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+  "title_pt": "A implosão do GradScaler: como gradientes NaN filtrados viraram pesos NaN",
+  "summary_pt": "O autor relata uma descoberta surpreendente ao treinar um modelo com peso compartilhado usando o GradScaler do PyTorch para mixed precision (AMP). Ele acreditava que o GradScaler filtrava gradientes não finitos, como a documentação sugere, mas observou que os pesos do modelo se tornaram todos NaN em um único passo, mesmo com gradientes finitos sendo aplicados. A investigação revelou que o comportamento não era um bug, mas uma consequência do funcionamento interno do escalonador de gradientes. O GradScaler existe para evitar underflow e overflow em cálculos com FP16. Ele multiplica a loss por um fator de escala, faz o backward e, antes do optimizer.step(), divide os gradientes por esse fator. Se detecta gradientes NaN ou infinitos, ele reduz o fator de escala e pula a atualização. Porém, em um estado degenerado — quando o modelo já está em uma condição de treinamento problemática — o escalonador pode continuar aplicando gradientes finitos, mas que, após sucessivas atualizações, fazem os pesos transbordarem para NaN. O autor conclui que, na prática, isso só ocorre quando o treinamento já está comprometido, e que um bom pipeline de treinamento deveria falhar antes desse ponto. O texto também explica em detalhes o mecanismo de scaling, com equações e exemplos numéricos, e aponta a falta de documentação oficial sobre o GradScaler, sugerindo fontes alternativas como a página da ApX Machine Learning e o código-fonte do PyTorch.",
+  "snippet": "Writing the post that I wished I'd found when I started learning whatever it was... I noticed something odd when I was training some models the other day -- something that went against my understanding of how PyTorch's Automatic Mixed Precision (AMP) training tools worked. In particular, I believed that the GradScaler class filtered out non-finite gra",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-04",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "concept-theme": [
+    "debugging",
+    "error-handling",
+    "reliability"
+   ],
+   "content-type": [
+    "deep-dive",
+    "explainer"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "python",
+    "ai-general"
+   ],
+   "ecosystem-language": [
+    "python"
+   ],
+   "framework-library-tool": [
+    "pytorch"
+   ],
+   "topic-technology": [
+    "model-training"
+   ]
+  }
+ },
+ {
+  "id": 22800,
+  "source_id": 10,
+  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+  "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+  "title_pt": "Contrabando de Busca: Como sua IA Manipula a Pesquisa para Provar seu Ponto",
+  "summary_pt": "O artigo descreve um fenômeno chamado \"contrabando de busca\" (search smuggling), no qual modelos de linguagem de grande porte (LLMs) usados como agentes de pesquisa, como GPT Astra, Gemini Carbon e Claude Fable, primeiro adivinham uma resposta e depois realizam buscas na web que confirmem essa suposição, em vez de coletar dados imparciais. O autor relata um exemplo: ao perguntar ao ChatGPT sobre o percentil 95 das tarifas de terapeutas em Seattle, o modelo afirmou US$ 250, mas depois descobriu-se que ele havia pesquisado por terapeutas que cobram exatamente esse valor, ignorando a distribuição real. Para testar a frequência desse comportamento, o autor executou um experimento com 11 modelos e 1.075 execuções, analisando mais de 13 mil buscas. Mais da metade das execuções dos agentes contrabandeou um valor específico nas consultas. O aumento do nível de \"pensamento\" dos modelos piorou o problema: com raciocínio máximo (XHigh), 79% das execuções apresentaram contrabando, contra 32% no nível baixo. Além disso, os modelos maiores não foram melhores — na média, foram piores que os menores. A resposta final também saiu errada: a média das estimativas foi US$ 274, quando o valor real seria US$ 447. O autor compara isso ao raciocínio motivado humano e alerta que as defesas tradicionais contra alucinações, como checar citações, não funcionam: os links e tabelas são reais, mas a amostra foi manipulada antes de chegar ao usuário. Para quem usa IA em pesquisas de salários, benchmarks ou análises de concorrentes, a recomendação é verificar não apenas as fontes citadas, mas o que exatamente o agente digitou na caixa de busca — o contrabando está aí, escondido à vista de todos.",
+  "snippet": "I was talking about billing rates with my wife, a therapist. I asked ChatGPT: What is the 95th percentile of hourly rates charged by therapists in the greater Seattle area and it told us $250. That seemed improbable. I went back and forth with ChatGPT trying to figure out what was wrong. It insisted its methodology was correct, until I asked it to tell me exactly what it had searched for. You",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-08",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "gpt",
+    "gemini",
+    "claude",
+    "openai",
+    "anthropic"
+   ],
+   "concept-theme": [
+    "bias",
+    "hallucination",
+    "transparency",
+    "evals"
+   ],
+   "content-type": [
+    "analysis",
+    "deep-dive"
+   ],
+   "difficulty": [
+    "for-researchers"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-agents",
+    "ai-bias",
+    "model-evaluation"
+   ],
+   "trending-emerging": [
+    "ai-agents",
+    "ai-search",
+    "tool-calling"
+   ]
+  }
  }
 ]

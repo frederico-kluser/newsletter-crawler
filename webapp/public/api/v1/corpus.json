@@ -1,33 +1,33 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T05:20:29.521Z",
+ "generatedAt": "2026-12-18T18:10:45.431Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 22610,
-  "summaries": 22610,
-  "classified": 22610,
+  "articles": 22632,
+  "summaries": 22632,
+  "classified": 22632,
   "byKind": {
-   "news": 13517,
-   "tool": 5114,
-   "release": 3320,
+   "news": 13532,
+   "tool": 5119,
+   "release": 3322,
    "unknown": 659
   }
  },
  "dates": {
   "min": "2022-10-06",
-  "max": "2026-12-17"
+  "max": "2026-12-18"
  },
  "sources": [
   {
    "id": 6,
    "name": "Golang Weekly",
-   "count": 5445
+   "count": 5453
   },
   {
    "id": 9,
    "name": "Superhuman",
-   "count": 5291
+   "count": 5302
   },
   {
    "id": 8,
@@ -57,7 +57,7 @@
   {
    "id": 4,
    "name": "React Status",
-   "count": 878
+   "count": 879
   },
   {
    "id": 1,
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 446
+   "count": 448
   },
   {
    "id": 11,
@@ -81,11 +81,11 @@
    "tags": [
     {
      "tag": "backend",
-     "count": 8134
+     "count": 8142
     },
     {
      "tag": "ai-general",
-     "count": 6664
+     "count": 6673
     },
     {
      "tag": "frontend",
@@ -93,7 +93,7 @@
     },
     {
      "tag": "llm-models",
-     "count": 2684
+     "count": 2693
     },
     {
      "tag": "nodejs",
@@ -105,11 +105,11 @@
     },
     {
      "tag": "local-llm",
-     "count": 347
+     "count": 348
     },
     {
      "tag": "python",
-     "count": 289
+     "count": 290
     }
    ]
   },
@@ -118,7 +118,7 @@
    "tags": [
     {
      "tag": "news",
-     "count": 2677
+     "count": 2678
     },
     {
      "tag": "tutorial",
@@ -126,27 +126,27 @@
     },
     {
      "tag": "release-announcement",
-     "count": 2262
+     "count": 2264
     },
     {
      "tag": "deep-dive",
-     "count": 2226
+     "count": 2229
     },
     {
      "tag": "product-launch",
-     "count": 2160
+     "count": 2163
     },
     {
      "tag": "announcement",
-     "count": 2118
+     "count": 2119
     },
     {
      "tag": "version-release",
-     "count": 1813
+     "count": 1816
     },
     {
      "tag": "analysis",
-     "count": 1799
+     "count": 1800
     },
     {
      "tag": "how-to",
@@ -154,11 +154,11 @@
     },
     {
      "tag": "tool-release",
-     "count": 1229
+     "count": 1231
     },
     {
      "tag": "guide",
-     "count": 1182
+     "count": 1183
     },
     {
      "tag": "tooling",
@@ -166,7 +166,7 @@
     },
     {
      "tag": "opinion",
-     "count": 1133
+     "count": 1134
     },
     {
      "tag": "library-release",
@@ -174,11 +174,11 @@
     },
     {
      "tag": "explainer",
-     "count": 854
+     "count": 855
     },
     {
      "tag": "showcase",
-     "count": 771
+     "count": 774
     },
     {
      "tag": "project-spotlight",
@@ -190,15 +190,19 @@
     },
     {
      "tag": "getting-started",
-     "count": 338
+     "count": 339
     },
     {
      "tag": "best-practices",
-     "count": 329
+     "count": 330
     },
     {
      "tag": "commentary",
-     "count": 322
+     "count": 323
+    },
+    {
+     "tag": "demo",
+     "count": 306
     },
     {
      "tag": "benchmark",
@@ -207,10 +211,6 @@
     {
      "tag": "reference",
      "count": 305
-    },
-    {
-     "tag": "demo",
-     "count": 304
     },
     {
      "tag": "newsletter-roundup",
@@ -230,7 +230,7 @@
     },
     {
      "tag": "security-advisory",
-     "count": 194
+     "count": 195
     },
     {
      "tag": "paper-summary",
@@ -238,7 +238,7 @@
     },
     {
      "tag": "funding-news",
-     "count": 190
+     "count": 191
     },
     {
      "tag": "video",
@@ -278,7 +278,7 @@
     },
     {
      "tag": "conference-talk",
-     "count": 105
+     "count": 106
     },
     {
      "tag": "hot-take",
@@ -286,7 +286,7 @@
     },
     {
      "tag": "research-paper",
-     "count": 94
+     "count": 95
     },
     {
      "tag": "migration-guide",
@@ -354,7 +354,7 @@
     },
     {
      "tag": "anti-patterns",
-     "count": 30
+     "count": 31
     },
     {
      "tag": "cve",
@@ -411,15 +411,15 @@
    "tags": [
     {
      "tag": "software-development",
-     "count": 8486
+     "count": 8496
     },
     {
      "tag": "ai-agents",
-     "count": 2074
+     "count": 2078
     },
     {
      "tag": "generative-ai",
-     "count": 2048
+     "count": 2052
     },
     {
      "tag": "javascript",
@@ -427,11 +427,11 @@
     },
     {
      "tag": "system-design",
-     "count": 1410
+     "count": 1414
     },
     {
      "tag": "agentic-ai",
-     "count": 1330
+     "count": 1333
     },
     {
      "tag": "web-development",
@@ -439,15 +439,15 @@
     },
     {
      "tag": "llm-models",
-     "count": 1274
+     "count": 1278
     },
     {
      "tag": "ai-in-business",
-     "count": 1177
+     "count": 1178
     },
     {
      "tag": "performance-optimization",
-     "count": 1154
+     "count": 1159
     },
     {
      "tag": "nodejs",
@@ -459,11 +459,11 @@
     },
     {
      "tag": "ai-adoption",
-     "count": 886
+     "count": 887
     },
     {
      "tag": "robotics",
-     "count": 854
+     "count": 855
     },
     {
      "tag": "relational-databases",
@@ -483,35 +483,35 @@
     },
     {
      "tag": "databases",
-     "count": 657
+     "count": 658
     },
     {
      "tag": "ai-safety",
-     "count": 626
+     "count": 627
     },
     {
      "tag": "tool-calling",
-     "count": 624
+     "count": 625
     },
     {
      "tag": "frontier-models",
-     "count": 602
+     "count": 604
     },
     {
      "tag": "multimodal-ai",
-     "count": 540
+     "count": 542
     },
     {
      "tag": "computer-vision",
-     "count": 539
+     "count": 540
     },
     {
      "tag": "ai-research",
-     "count": 504
+     "count": 507
     },
     {
      "tag": "ai-ethics",
-     "count": 502
+     "count": 503
     },
     {
      "tag": "performance-tuning",
@@ -519,7 +519,7 @@
     },
     {
      "tag": "automation",
-     "count": 446
+     "count": 447
     },
     {
      "tag": "ai-infrastructure",
@@ -527,11 +527,11 @@
     },
     {
      "tag": "image-generation",
-     "count": 430
+     "count": 431
     },
     {
      "tag": "cli-tools",
-     "count": 425
+     "count": 426
     },
     {
      "tag": "package-management",
@@ -543,7 +543,7 @@
     },
     {
      "tag": "prompt-engineering",
-     "count": 411
+     "count": 412
     },
     {
      "tag": "machine-learning",
@@ -567,7 +567,7 @@
     },
     {
      "tag": "concurrency",
-     "count": 358
+     "count": 361
     },
     {
      "tag": "web-standards",
@@ -578,12 +578,12 @@
      "count": 344
     },
     {
-     "tag": "accessibility",
-     "count": 340
+     "tag": "model-release",
+     "count": 341
     },
     {
-     "tag": "model-release",
-     "count": 339
+     "tag": "accessibility",
+     "count": 340
     },
     {
      "tag": "ai-video",
@@ -631,7 +631,7 @@
     },
     {
      "tag": "model-capabilities",
-     "count": 259
+     "count": 263
     },
     {
      "tag": "model-comparison",
@@ -639,7 +639,7 @@
     },
     {
      "tag": "multi-agent-systems",
-     "count": 257
+     "count": 258
     },
     {
      "tag": "gpu",
@@ -659,11 +659,11 @@
     },
     {
      "tag": "code-models",
-     "count": 239
+     "count": 240
     },
     {
      "tag": "supply-chain-security",
-     "count": 239
+     "count": 240
     },
     {
      "tag": "model-evaluation",
@@ -687,11 +687,11 @@
     },
     {
      "tag": "authentication",
-     "count": 200
+     "count": 201
     },
     {
      "tag": "natural-language-processing",
-     "count": 200
+     "count": 201
     },
     {
      "tag": "observability",
@@ -707,19 +707,19 @@
     },
     {
      "tag": "open-weights",
-     "count": 183
+     "count": 184
     },
     {
      "tag": "local-inference",
-     "count": 182
+     "count": 183
     },
     {
      "tag": "foundation-models",
-     "count": 179
+     "count": 180
     },
     {
      "tag": "webassembly",
-     "count": 176
+     "count": 177
     },
     {
      "tag": "query-optimization",
@@ -770,15 +770,15 @@
      "count": 146
     },
     {
+     "tag": "speech-to-text",
+     "count": 146
+    },
+    {
      "tag": "profiling",
      "count": 145
     },
     {
      "tag": "rag",
-     "count": 145
-    },
-    {
-     "tag": "speech-to-text",
      "count": 145
     },
     {
@@ -834,15 +834,15 @@
      "count": 127
     },
     {
+     "tag": "model-pricing",
+     "count": 127
+    },
+    {
      "tag": "docker",
      "count": 126
     },
     {
      "tag": "microservices",
-     "count": 126
-    },
-    {
-     "tag": "model-pricing",
      "count": 126
     },
     {
@@ -874,15 +874,15 @@
      "count": 117
     },
     {
+     "tag": "deployment",
+     "count": 115
+    },
+    {
      "tag": "data-modeling",
      "count": 114
     },
     {
      "tag": "database-migrations",
-     "count": 114
-    },
-    {
-     "tag": "deployment",
      "count": 114
     },
     {
@@ -907,7 +907,7 @@
     },
     {
      "tag": "encryption",
-     "count": 106
+     "count": 107
     },
     {
      "tag": "indexing",
@@ -1162,12 +1162,12 @@
      "count": 57
     },
     {
-     "tag": "diffusion-models",
+     "tag": "ai-careers",
      "count": 56
     },
     {
-     "tag": "ai-careers",
-     "count": 55
+     "tag": "diffusion-models",
+     "count": 56
     },
     {
      "tag": "ai-music",
@@ -1254,6 +1254,10 @@
      "count": 45
     },
     {
+     "tag": "apple-silicon",
+     "count": 44
+    },
+    {
      "tag": "attention-mechanism",
      "count": 44
     },
@@ -1264,10 +1268,6 @@
     {
      "tag": "orm",
      "count": 44
-    },
-    {
-     "tag": "apple-silicon",
-     "count": 43
     },
     {
      "tag": "event-loop",
@@ -1318,6 +1318,10 @@
      "count": 40
     },
     {
+     "tag": "pretraining",
+     "count": 40
+    },
+    {
      "tag": "seo",
      "count": 40
     },
@@ -1335,10 +1339,6 @@
     },
     {
      "tag": "numerical-computing",
-     "count": 39
-    },
-    {
-     "tag": "pretraining",
      "count": 39
     },
     {
@@ -1678,6 +1678,10 @@
      "count": 19
     },
     {
+     "tag": "offline-inference",
+     "count": 19
+    },
+    {
      "tag": "service-workers",
      "count": 19
     },
@@ -1691,10 +1695,6 @@
     },
     {
      "tag": "model-provenance",
-     "count": 18
-    },
-    {
-     "tag": "offline-inference",
      "count": 18
     },
     {
@@ -2170,6 +2170,10 @@
      "count": 3
     },
     {
+     "tag": "knowledge-cutoff",
+     "count": 3
+    },
+    {
      "tag": "outbox-pattern",
      "count": 3
     },
@@ -2251,10 +2255,6 @@
     },
     {
      "tag": "int8",
-     "count": 2
-    },
-    {
-     "tag": "knowledge-cutoff",
      "count": 2
     },
     {
@@ -2392,27 +2392,27 @@
    "tags": [
     {
      "tag": "intermediate",
-     "count": 7848
+     "count": 7854
     },
     {
      "tag": "advanced",
-     "count": 3411
+     "count": 3416
     },
     {
      "tag": "all-levels",
-     "count": 3122
+     "count": 3128
     },
     {
      "tag": "beginner",
-     "count": 2651
+     "count": 2653
     },
     {
      "tag": "for-practitioners",
-     "count": 1320
+     "count": 1321
     },
     {
      "tag": "expert",
-     "count": 1173
+     "count": 1174
     },
     {
      "tag": "for-beginners",
@@ -2420,7 +2420,7 @@
     },
     {
      "tag": "for-researchers",
-     "count": 160
+     "count": 161
     },
     {
      "tag": "for-leaders",
@@ -2441,7 +2441,7 @@
    "tags": [
     {
      "tag": "go",
-     "count": 4379
+     "count": 4386
     },
     {
      "tag": "rust",
@@ -2473,11 +2473,11 @@
     },
     {
      "tag": "python",
-     "count": 459
+     "count": 460
     },
     {
      "tag": "wasm",
-     "count": 280
+     "count": 281
     },
     {
      "tag": "json",
@@ -2493,7 +2493,7 @@
     },
     {
      "tag": "markdown",
-     "count": 133
+     "count": 134
     },
     {
      "tag": "bash",
@@ -2517,7 +2517,7 @@
     },
     {
      "tag": "protobuf",
-     "count": 53
+     "count": 54
     },
     {
      "tag": "graphql-lang",
@@ -2602,15 +2602,15 @@
    "tags": [
     {
      "tag": "anthropic",
-     "count": 1287
+     "count": 1292
     },
     {
      "tag": "openai",
-     "count": 1230
+     "count": 1233
     },
     {
      "tag": "claude",
-     "count": 938
+     "count": 942
     },
     {
      "tag": "google",
@@ -2618,7 +2618,7 @@
     },
     {
      "tag": "gpt",
-     "count": 527
+     "count": 530
     },
     {
      "tag": "gemini",
@@ -2634,7 +2634,7 @@
     },
     {
      "tag": "github",
-     "count": 272
+     "count": 273
     },
     {
      "tag": "meta-ai",
@@ -2646,7 +2646,7 @@
     },
     {
      "tag": "codex",
-     "count": 208
+     "count": 209
     },
     {
      "tag": "aws",
@@ -2654,15 +2654,15 @@
     },
     {
      "tag": "claude-opus",
-     "count": 174
+     "count": 175
     },
     {
      "tag": "amazon",
-     "count": 172
+     "count": 173
     },
     {
      "tag": "xai",
-     "count": 141
+     "count": 142
     },
     {
      "tag": "cloudflare",
@@ -2677,20 +2677,20 @@
      "count": 124
     },
     {
+     "tag": "grok",
+     "count": 111
+    },
+    {
      "tag": "google-deepmind",
      "count": 110
     },
     {
-     "tag": "grok",
-     "count": 110
+     "tag": "hugging-face",
+     "count": 109
     },
     {
      "tag": "vercel",
      "count": 109
-    },
-    {
-     "tag": "hugging-face",
-     "count": 108
     },
     {
      "tag": "alibaba",
@@ -2911,7 +2911,7 @@
     },
     {
      "tag": "claude",
-     "count": 575
+     "count": 576
     },
     {
      "tag": "gpt",
@@ -2939,7 +2939,7 @@
     },
     {
      "tag": "aws",
-     "count": 123
+     "count": 124
     },
     {
      "tag": "vue",
@@ -2995,7 +2995,7 @@
     },
     {
      "tag": "grok",
-     "count": 57
+     "count": 58
     },
     {
      "tag": "grpc",
@@ -3114,6 +3114,10 @@
      "count": 28
     },
     {
+     "tag": "opentelemetry",
+     "count": 28
+    },
+    {
      "tag": "oxc",
      "count": 28
     },
@@ -3123,10 +3127,6 @@
     },
     {
      "tag": "openrouter",
-     "count": 27
-    },
-    {
-     "tag": "opentelemetry",
      "count": 27
     },
     {
@@ -4016,19 +4016,19 @@
    "tags": [
     {
      "tag": "performance",
-     "count": 4868
+     "count": 4873
     },
     {
      "tag": "dev-experience",
-     "count": 2434
+     "count": 2435
     },
     {
      "tag": "optimization",
-     "count": 2301
+     "count": 2305
     },
     {
      "tag": "security",
-     "count": 2173
+     "count": 2177
     },
     {
      "tag": "open-source",
@@ -4036,7 +4036,7 @@
     },
     {
      "tag": "architecture",
-     "count": 1839
+     "count": 1840
     },
     {
      "tag": "reliability",
@@ -4044,11 +4044,11 @@
     },
     {
      "tag": "developer-productivity",
-     "count": 1490
+     "count": 1491
     },
     {
      "tag": "api-design",
-     "count": 1152
+     "count": 1153
     },
     {
      "tag": "testing",
@@ -4056,7 +4056,7 @@
     },
     {
      "tag": "type-safety",
-     "count": 938
+     "count": 939
     },
     {
      "tag": "ui",
@@ -4068,7 +4068,7 @@
     },
     {
      "tag": "static-analysis",
-     "count": 841
+     "count": 843
     },
     {
      "tag": "community",
@@ -4076,7 +4076,7 @@
     },
     {
      "tag": "concurrency",
-     "count": 721
+     "count": 723
     },
     {
      "tag": "error-handling",
@@ -4096,7 +4096,7 @@
     },
     {
      "tag": "debugging",
-     "count": 535
+     "count": 536
     },
     {
      "tag": "design-patterns",
@@ -4115,11 +4115,11 @@
      "count": 463
     },
     {
-     "tag": "cost-optimization",
-     "count": 449
+     "tag": "data-privacy",
+     "count": 450
     },
     {
-     "tag": "data-privacy",
+     "tag": "cost-optimization",
      "count": 449
     },
     {
@@ -4140,23 +4140,23 @@
     },
     {
      "tag": "evaluation",
-     "count": 359
+     "count": 360
     },
     {
      "tag": "ci-cd",
-     "count": 356
+     "count": 357
     },
     {
      "tag": "ai-ethics",
-     "count": 353
+     "count": 355
     },
     {
      "tag": "data-engineering",
-     "count": 339
+     "count": 340
     },
     {
      "tag": "cloud",
-     "count": 337
+     "count": 338
     },
     {
      "tag": "caching",
@@ -4168,39 +4168,39 @@
     },
     {
      "tag": "latency",
-     "count": 320
+     "count": 321
     },
     {
      "tag": "privacy",
-     "count": 320
+     "count": 321
     },
     {
      "tag": "agentops",
-     "count": 305
+     "count": 307
     },
     {
      "tag": "transparency",
-     "count": 303
+     "count": 305
     },
     {
      "tag": "responsible-ai",
-     "count": 288
+     "count": 289
     },
     {
      "tag": "authentication",
-     "count": 281
+     "count": 282
     },
     {
      "tag": "guardrails",
-     "count": 279
+     "count": 280
     },
     {
      "tag": "validation",
-     "count": 262
+     "count": 263
     },
     {
      "tag": "context-engineering",
-     "count": 248
+     "count": 249
     },
     {
      "tag": "availability",
@@ -4212,7 +4212,7 @@
     },
     {
      "tag": "profiling",
-     "count": 234
+     "count": 235
     },
     {
      "tag": "state-management",
@@ -4236,7 +4236,7 @@
     },
     {
      "tag": "parallelism",
-     "count": 218
+     "count": 219
     },
     {
      "tag": "data-fetching",
@@ -4244,7 +4244,7 @@
     },
     {
      "tag": "encryption",
-     "count": 202
+     "count": 203
     },
     {
      "tag": "edge-computing",
@@ -4276,7 +4276,7 @@
     },
     {
      "tag": "evals",
-     "count": 158
+     "count": 159
     },
     {
      "tag": "serverless",
@@ -4303,16 +4303,16 @@
      "count": 132
     },
     {
+     "tag": "careers",
+     "count": 124
+    },
+    {
      "tag": "internationalization",
      "count": 124
     },
     {
      "tag": "throughput",
      "count": 124
-    },
-    {
-     "tag": "careers",
-     "count": 123
     },
     {
      "tag": "leadership",
@@ -4384,7 +4384,7 @@
     },
     {
      "tag": "hiring-trends",
-     "count": 58
+     "count": 59
     },
     {
      "tag": "web-vitals",
@@ -4400,7 +4400,7 @@
     },
     {
      "tag": "explainability",
-     "count": 40
+     "count": 41
     },
     {
      "tag": "mlops",
@@ -4453,31 +4453,31 @@
    "tags": [
     {
      "tag": "ai-agents",
-     "count": 2232
+     "count": 2237
     },
     {
      "tag": "agentic-ai",
-     "count": 1651
+     "count": 1654
     },
     {
      "tag": "ai-coding-agents",
-     "count": 963
+     "count": 966
     },
     {
      "tag": "frontier-models",
-     "count": 741
+     "count": 742
     },
     {
      "tag": "ai-governance",
-     "count": 717
+     "count": 718
     },
     {
      "tag": "multimodal",
-     "count": 693
+     "count": 695
     },
     {
      "tag": "on-device-ai",
-     "count": 508
+     "count": 509
     },
     {
      "tag": "tool-calling",
@@ -4489,7 +4489,7 @@
     },
     {
      "tag": "reasoning-models",
-     "count": 385
+     "count": 386
     },
     {
      "tag": "mcp",
@@ -4497,7 +4497,7 @@
     },
     {
      "tag": "multi-agent",
-     "count": 316
+     "count": 318
     },
     {
      "tag": "voice-ai",
@@ -4509,15 +4509,19 @@
     },
     {
      "tag": "agent-orchestration",
-     "count": 295
+     "count": 296
     },
     {
      "tag": "open-weights",
-     "count": 290
+     "count": 291
     },
     {
      "tag": "local-llm",
-     "count": 279
+     "count": 280
+    },
+    {
+     "tag": "computer-use",
+     "count": 258
     },
     {
      "tag": "edge-ai",
@@ -4528,20 +4532,16 @@
      "count": 257
     },
     {
-     "tag": "computer-use",
-     "count": 257
-    },
-    {
      "tag": "gpu-economics",
      "count": 239
     },
     {
      "tag": "vision-language-models",
-     "count": 214
+     "count": 216
     },
     {
      "tag": "vibe-coding",
-     "count": 201
+     "count": 202
     },
     {
      "tag": "copilots",
@@ -4557,7 +4557,7 @@
     },
     {
      "tag": "generative-ui",
-     "count": 135
+     "count": 136
     },
     {
      "tag": "small-language-models",
@@ -4620,11 +4620,11 @@
      "count": 47
     },
     {
-     "tag": "context-windows",
-     "count": 43
+     "tag": "test-time-compute",
+     "count": 44
     },
     {
-     "tag": "test-time-compute",
+     "tag": "context-windows",
      "count": 43
     },
     {
@@ -910442,6 +910442,955 @@
      "agent-orchestration",
      "ai-coding-agents",
      "multi-agent"
+    ]
+   }
+  },
+  {
+   "id": 22953,
+   "url": "https://www.therundown.ai/articles/new-post-78cbba98e1a3148f",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "The $20.6B startup giving robots a brain",
+   "titlePt": "Startup de US$ 20,6 bi que dá cérebro a robôs",
+   "summaryPt": "A startup Physical Intelligence, de São Francisco, apresentou o modelo π1, que orienta robôs em tarefas de até 30 minutos. O sistema interpreta instruções em linguagem comum, planeja os passos, converte em comandos motores e tenta novamente quando algo falha. Em demonstrações, os robôs soldaram fios, calibraram moedores de café e empacotaram kits de hardware por cinco horas seguidas; com treino adicional, também fizeram tarefas domésticas, como guardar compras e dobrar roupas. A rodada de investimento de US$ 1,5 bilhão avalia a empresa em US$ 20,6 bilhões. Segundo o cofundador Sergey Levine, modelos de uso geral ainda carecem de noção sobre os limites do corpo do robô, algo que exige experiência física. O boletim também destaca outros avanços: a Amazon revelou o robô humanoide FAR-Draco, capaz de processar 514 itens por hora, com IA própria para manipulação; a Boston Dynamics iniciou um piloto de entregas com o robô-cachorro Spot em Boston, em parceria com a Veho; e a Kodiak AI passou a operar caminhões autônomos sem motorista na rodovia I-45, entre Dallas e Houston, transportando carga da Ikea. Também são citados investimentos em infraestrutura de dados para IA física (LatentWorlds), novos robôs da Pudu e testes do Atlas na Hyundai, além de avanços em drones e materiais flexíveis para robótica.",
+   "snippet": "Good morning, robotics enthusiasts . Physical Intelligence’s new robot brain can solder wires, dial in an espresso grinder, and put away your laundry. But π1’s best trick may be recovering from its own screwups — and investors are reportedly putting $1.5B behind it. Also: Amazon unveils a humanoid that works at warp speed, and Boston Dynamics’ robot dog lands a delivery gig. PHYSICAL INTE",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": "tool",
+   "section": null,
+   "date": "2026-12-17",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "openai",
+     "gpt",
+     "amazon"
+    ],
+    "concept-theme": [
+     "data-engineering"
+    ],
+    "content-type": [
+     "product-launch",
+     "funding-news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general",
+     "llm-models",
+     "backend"
+    ],
+    "topic-technology": [
+     "robotics",
+     "foundation-models",
+     "multimodal-ai",
+     "ai-research"
+    ],
+    "trending-emerging": [
+     "ai-agents",
+     "vision-language-models",
+     "reasoning-models",
+     "test-time-compute"
+    ]
+   }
+  },
+  {
+   "id": 22954,
+   "url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Claude digs up biology’s hidden secrets",
+   "titlePt": "Claude desenterra segredos ocultos da biologia",
+   "summaryPt": "A Anthropic divulgou um catálogo aberto com 270 descobertas candidatas em biologia molecular, geradas pelo modelo Claude. A IA vasculhou dados públicos e produziu cerca de 2,3 milhões de pistas, que passaram por revisão crítica e checagem contra a literatura, até chegar às 270 conjecturas finais — incluindo a família de enzimas de corte de DNA chamada FRIDGE, que pode ajudar na edição genética, e hipóteses sobre conexões entre RNA, autoimunidade e até a edição de DNA de mariposas por bactérias. A empresa já encontrou suporte inicial para quatro dessas ideias e oferece até US$ 100 milhões em bolsas para pesquisadores testarem as demais em experimentos reais. A expectativa é que, se ao menos uma fração dessas conjecturas se confirmar, a IA passe a revelar segredos que mudem nossa compreensão sobre doenças, o corpo humano e a própria vida — um avanço que muitos consideram o próximo grande teste para a inteligência artificial após os sucessos recentes em matemática.",
+   "snippet": "In today’s AI rundown: Anthropic shares Claude’s biology discoveries Rowan’s Corner: Connect your apps Get better AI drafts with five questions U.S. plans ‘kill switch’ for AI chips smuggled to China LATEST DEVELOPMENTS ANTHROPIC 🧬 Anthropic shares Claude’s biology discoveries The Rundown: Anthropic just published an open catalog of 270 candidate discoveries surfaced by Claude in",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": "tool",
+   "section": null,
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "claude",
+     "anthropic"
+    ],
+    "concept-theme": [
+     "agentops"
+    ],
+    "content-type": [
+     "news"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "llm-models",
+     "ai-general"
+    ],
+    "framework-library-tool": [
+     "claude"
+    ],
+    "topic-technology": [
+     "ai-research",
+     "ai-agents",
+     "agentic-ai",
+     "generative-ai",
+     "llm-models"
+    ],
+    "trending-emerging": [
+     "ai-agents"
+    ]
+   }
+  },
+  {
+   "id": 22955,
+   "url": "https://www.anthropic.com/conjectures",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Anthropic says Claude has uncovered tens of thousands of potential scientific discoveries",
+   "titlePt": "Claude revela milhares de descobertas científicas potenciais",
+   "summaryPt": "A Anthropic anunciou que, nos últimos dois meses, sua equipe de biologia molecular trabalhou com agentes do Claude para analisar dados genômicos públicos e gerar dezenas de milhares de descobertas candidatas. Dessa curadoria, a empresa publicou um catálogo aberto chamado Claude Conjectures, com várias centenas de hipóteses refinadas por cientistas humanos, acompanhadas de evidências e sugestões para pesquisas futuras. Para estimular a verificação experimental, a Anthropic oferece até US$ 100 milhões em bolsas para cientistas que quiserem investigar essas conjecturas. As conjecturas abrangem desde a leitura do código genético em blocos de oito letras (em vez de três), até genes inéditos ativos no cérebro humano, editores genéticos naturais, novas famílias de receptores olfativos em tubarões e possíveis ligações entre splicing de RNA e doenças autoimunes pós-virais. O processo envolveu milhares de agentes autônomos, que se organizaram para analisar sequências de DNA, comparar estruturas de proteínas e revisar literatura científica, com a supervisão de especialistas da Anthropic. Algumas dessas hipóteses já têm evidências preliminares em testes de laboratório, descritas em um preprint publicado junto com o catálogo. Entre as ferramentas desenvolvidas estão o 'genome gazing' (leitura direta de sequências de DNA) e o VIA-align, um algoritmo open-source que compara formas de proteínas com alta precisão e rapidez. A empresa também disponibilizou uma versão pública do banco de dados mgdb para conectar o Claude a dados genômicos. Segundo a Anthropic, essa é a primeira amostra de uma nova era em que ideias científicas se tornam abundantes, e a expectativa é que a comunidade científica valide ou refute as conjecturas nos próximos meses.",
+   "snippet": "The lab published the most promising ideas Claude has discovered across biology, which they call Claude Conjectures. These are potential starting points that require additional research, and the lab is offering $100M in total to researchers who want to pursue them. Separately, Claude now lets you dictate speech into almost any app instead of writing. Learn how to set that up here. The update lands",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "The lab published the most promising ideas Claude has discovered across biology, which they call Claude Conjectures. These are potential starting points that require additional research, and the lab is offering $100M in total to researchers who want to pursue them. Separately, Claude now lets you dictate speech into almost any app instead of writing. Learn how to set that up here. The update lands just days after OpenAI launched its own voice-activated computer control tool, Skydive.",
+   "kind": "news",
+   "section": "TODAY IN AI",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "anthropic",
+     "claude"
+    ],
+    "content-type": [
+     "announcement"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "agentic-ai",
+     "ai-agents",
+     "ai-research",
+     "multi-agent-systems",
+     "llm-models",
+     "model-capabilities"
+    ],
+    "trending-emerging": [
+     "ai-agents",
+     "agentic-ai",
+     "multi-agent"
+    ]
+   }
+  },
+  {
+   "id": 22956,
+   "url": "https://www.gr.inc/releases/relic",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "OpenAI pushes back the release of its first hardware device",
+   "titlePt": "OpenAI adia o lançamento de seu primeiro dispositivo de hardware",
+   "summaryPt": "Já se passou cerca de um ano e meio desde que a OpenAI contratou o lendário designer da Apple, Jony Ive, para desenvolver seu primeiro produto, supostamente uma caixa de som inteligente — mas o dispositivo ainda não está pronto. O momento não é ideal: a empresa quer atrair interesse antes de sua esperada abertura de capital (IPO) no início de 2027, e o laboratório já foi superado no mercado de IPO pela Anthropic e no de dispositivos de IA pela Meta, que lançou recentemente o Muse Charm.",
+   "snippet": "It's been about a year and a half since OpenAI brought on legendary Apple designer Jony Ive to build its first product, rumored to be a smart speaker, but the product still isn't ready. The timing isn't ideal. OpenAI is looking to drum up interest ahead of its expected IPO in early 2027, and the lab has now been beaten to the IPO market by Anthropic and to the AI device market by Meta, which recen",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "It's been about a year and a half since OpenAI brought on legendary Apple designer Jony Ive to build its first product, rumored to be a smart speaker, but the product still isn't ready. The timing isn't ideal. OpenAI is looking to drum up interest ahead of its expected IPO in early 2027, and the lab has now been beaten to the IPO market by Anthropic and to the AI device market by Meta, which recently launched Muse Charm.",
+   "kind": "news",
+   "section": "TODAY IN AI",
+   "date": "2026-12-18",
+   "verifyStatus": "suspect",
+   "tags": {
+    "company-vendor-model": [
+     "openai",
+     "hugging-face"
+    ],
+    "concept-theme": [
+     "evals"
+    ],
+    "content-type": [
+     "release-announcement",
+     "research-paper"
+    ],
+    "difficulty": [
+     "for-researchers"
+    ],
+    "domain": [
+     "llm-models"
+    ],
+    "topic-technology": [
+     "llm-models",
+     "knowledge-cutoff",
+     "open-weights",
+     "model-release",
+     "pretraining",
+     "model-pricing"
+    ],
+    "trending-emerging": [
+     "open-weights"
+    ]
+   }
+  },
+  {
+   "id": 22957,
+   "url": "https://chaty2k.com",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "General Reasoning launches a model stuck in the 1990s",
+   "titlePt": "General Reasoning lança modelo preso nos anos 1990",
+   "summaryPt": "A General Reasoning apresentou o ChatY2K, um assistente experimental de linguagem natural que simula estar vivendo em 31 de dezembro de 1999, com contagem regressiva para o ano 2000. O modelo foi treinado apenas com dados até essa data, então, para ele, o boom das pontocom ainda está em pleno andamento. A interface remete ao visual de páginas antigas e ao saudoso mensageiro AOL Instant Messenger, com direito a avisos de \"site em construção\", contador de visitantes e até hamsters dançantes. O projeto faz parte de uma nova classe de modelos chamados \"point-in-time\", usados por pesquisadores para investigar se LLMs conseguem descobrir ideias novas quando recebem informações limitadas. Além do experimento técnico, o ChatY2K funciona como uma cápsula do tempo interativa, capaz de despertar memórias que muita gente nem lembrava que tinha.",
+   "snippet": "ChatY2K was trained on data up until December 31st, 1999, so as far as it knows, the dot-com boom is still in full swing. It belongs to an emerging class of “point-in-time” models, which researchers use to test whether LLMs can discover new ideas when given limited information. ChatY2K’s user interface is a throwback to AOL Instant Messenger, and using it will likely spark memories you forgot you",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "ChatY2K was trained on data up until December 31st, 1999, so as far as it knows, the dot-com boom is still in full swing. It belongs to an emerging class of “point-in-time” models, which researchers use to test whether LLMs can discover new ideas when given limited information. ChatY2K’s user interface is a throwback to AOL Instant Messenger, and using it will likely spark memories you forgot you had.",
+   "kind": "news",
+   "section": "TODAY IN AI",
+   "date": "2026-12-18",
+   "verifyStatus": "suspect",
+   "tags": {
+    "content-type": [
+     "product-launch"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "llm-models",
+     "ai-general"
+    ],
+    "topic-technology": [
+     "natural-language-processing",
+     "model-release"
+    ],
+    "trending-emerging": [
+     "generative-ui"
+    ]
+   }
+  },
+  {
+   "id": 22958,
+   "url": "https://archive.superhuman.ai/2132582066567123369",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "How to build and deploy a job application tracking app with Grok Bot",
+   "titlePt": "Como criar e implantar um app de rastreamento de candidaturas com o Grok Bot",
+   "summaryPt": "O Grok Bot agora é capaz de criar e implantar aplicativos completos, com hospedagem, banco de dados e login de usuário integrados. Para construir um rastreador de candidaturas de emprego, basta abrir o Grok Bot e pedir que ele crie o app, usando um prompt detalhado que especifique os campos desejados (empresa, cargo, local, URL da vaga, salário, status, data de inscrição, próximos passos, contato, anotações), filtros por status e data de acompanhamento, além de um painel com contagens por etapa e fluxo de edição/exclusão. O processo inclui revisar o modelo de dados para garantir que cada candidatura seja vinculada ao usuário autenticado, evitando que um usuário veja os registros de outro. Em seguida, o Grok Bot gera as telas principais (login, painel, adicionar candidatura, detalhes e edição) e o fluxo completo de criar, salvar, editar e excluir é testado. Também é recomendado semear dados de teste, sair e entrar novamente para verificar a persistência no banco, e, por fim, fazer o deploy, abrir o link em uma janela anônima e executar um teste final com uma nova conta antes de compartilhar o app.",
+   "snippet": "Open Grok Bot and start a new app-building task, then ask it to create a job application tracker with built-in hosting, a database, and user sign-in. See a visual demo here. Sample Prompt: \"Build a responsive job application tracker with user sign-in and persistent saved data. Let users add Company, Role, Location, Job URL, Salary, Status, Date Applied, Next Step, Follow-Up Date, Contact, and Note",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "Open Grok Bot and start a new app-building task, then ask it to create a job application tracker with built-in hosting, a database, and user sign-in. See a visual demo here. Sample Prompt: \"Build a responsive job application tracker with user sign-in and persistent saved data. Let users add Company, Role, Location, Job URL, Salary, Status, Date Applied, Next Step, Follow-Up Date, Contact, and Notes. Add filters for status and follow-up date, a dashboard with application counts by stage, and an edit/delete flow. Keep the design clean and simple.\" Review the generated data model and confirm that each application is tied to the signed-in user so one user cannot see another user’s records. Ask Grok Bot to generate the main screens: Sign In, Dashboard, Add Application, Application Detail, and Edit Application, then test the full ‘create > save > edit > delete’ flow. Have Grok Bot seed a few test applications, refresh the app, sign out and back in, and verify that the saved records persist correctly in the database. Click Deploy/Publish, open the hosted URL in a private browser window, create a fresh account, and run one final end-to-end test before sharing the app.",
+   "kind": "news",
+   "section": "TUTORIAL",
+   "date": "2026-12-18",
+   "verifyStatus": "suspect",
+   "tags": {
+    "company-vendor-model": [
+     "xai",
+     "grok"
+    ],
+    "concept-theme": [
+     "authentication",
+     "ci-cd",
+     "cloud",
+     "developer-productivity"
+    ],
+    "content-type": [
+     "release-announcement"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "ai-general",
+     "llm-models"
+    ],
+    "framework-library-tool": [
+     "grok"
+    ],
+    "topic-technology": [
+     "ai-agents",
+     "tool-calling",
+     "software-development",
+     "deployment",
+     "databases",
+     "authentication"
+    ],
+    "trending-emerging": [
+     "ai-coding-agents",
+     "agentic-ai"
+    ]
+   }
+  },
+  {
+   "id": 22959,
+   "url": "https://archive.superhuman.ai/2132156440534270400",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Identify handwriting without seeing the paper",
+   "titlePt": "Identificar escrita à mão sem ver o papel",
+   "summaryPt": "O artigo descreve como o modelo GPT-6.3 Astra conseguiu reconhecer o que a pessoa estava escrevendo ou desenhando apenas a partir dos movimentos da mão e da caneta, sem precisar visualizar o papel. A técnica utiliza dados de movimento (como trajetória, velocidade e pressão) para inferir o conteúdo gráfico, abrindo possibilidades para interfaces sem contato visual direto com a superfície de escrita. A abordagem demonstra um avanço em reconhecimento de gestos e escrita por sensores inerciais ou ópticos, com potencial aplicação em realidade aumentada, acessibilidade e dispositivos vestíveis.",
+   "snippet": "GPT-6.3 Astra figured out what I was writing and drawing from the way I moved my hand and pen",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": null,
+   "kind": "news",
+   "section": "FROM THE FRONTIER",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "gpt"
+    ],
+    "content-type": [
+     "version-release",
+     "showcase"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "llm-models",
+     "ai-general"
+    ],
+    "topic-technology": [
+     "multimodal-ai",
+     "frontier-models",
+     "model-capabilities"
+    ],
+    "trending-emerging": [
+     "frontier-models",
+     "multimodal"
+    ]
+   }
+  },
+  {
+   "id": 22960,
+   "url": "https://archive.superhuman.ai/2133215167450169847",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "AI Writing",
+   "titlePt": "Escrita com IA",
+   "summaryPt": "Uma plataforma de marketing compilou uma lista com 148 palavras, expressões e padrões de escrita que fazem o conteúdo parecer gerado por IA. Para cada item, a lista explica por que soa robótico e sugere alternativas mais naturais, além de incluir exemplos de antes e depois, um checklist para copiar e um prompt para revisar rascunhos assistidos por IA. A publicação já acumula mais de 3 mil favoritos, sendo uma referência prática para quem quer evitar clichês típicos de ChatGPT e deixar o texto mais humano.",
+   "snippet": "A marketing platform has documented a list of 148 AI phrases to avoid, with examples of what to write instead. It’s likely worth bookmarking and feeding to your agent; the list has over 3K bookmarks.",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "A marketing platform has documented a list of 148 AI phrases to avoid, with examples of what to write instead. It’s likely worth bookmarking and feeding to your agent; the list has over 3K bookmarks.",
+   "kind": "news",
+   "section": "IN THE KNOW",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "guardrails",
+     "transparency",
+     "ai-ethics",
+     "evaluation"
+    ],
+    "content-type": [
+     "anti-patterns",
+     "guide"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "generative-ai",
+     "prompt-engineering"
+    ]
+   }
+  },
+  {
+   "id": 22961,
+   "url": "https://archive.superhuman.ai/2133306912720486587",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "3D Mario",
+   "titlePt": "Mario 3D no NES",
+   "summaryPt": "Usando o Codex (GPT-6.3 Astra) e uma ideia incomum sobre bibliotecas de gradiente, o desenvolvedor criou o BX3D, um protótipo de engine 3D para NES que roda em hardware original (cartucho MMC5) sem aceleração 3D. O motor é capaz de exibir objetos 3D e pode servir de base para um platformer no estilo Mario 64. O projeto faz parte do desafio 'Buildermas', dia 10, e chamou a atenção do público antes mesmo do lançamento oficial. Ainda não há versão final, mas há muitas possibilidades de otimização. O autor compartilhou detalhes no site bxfoundry.com/bx3d/ e mostrou o sistema rodando em um NES real.",
+   "snippet": "Tech writer Benj Edwards is giving old-school Nintendo games a new twist by making the gameplay 3D using GPT-6.3 in Codex. It’s part of a series he calls the 12 Days of Buildermas, where he builds one new thing with AI per day (1M views).",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "Tech writer Benj Edwards is giving old-school Nintendo games a new twist by making the gameplay 3D using GPT-6.3 in Codex. It’s part of a series he calls the 12 Days of Buildermas, where he builds one new thing with AI per day (1M views).",
+   "kind": "news",
+   "section": "IN THE KNOW",
+   "date": "2026-12-18",
+   "verifyStatus": "suspect",
+   "tags": {
+    "company-vendor-model": [
+     "codex",
+     "openai",
+     "gpt"
+    ],
+    "concept-theme": [
+     "optimization",
+     "performance"
+    ],
+    "content-type": [
+     "showcase",
+     "demo"
+    ],
+    "difficulty": [
+     "expert"
+    ],
+    "domain": [
+     "llm-models"
+    ],
+    "topic-technology": [
+     "software-development",
+     "system-design",
+     "performance-optimization"
+    ],
+    "trending-emerging": [
+     "ai-coding-agents",
+     "vibe-coding"
+    ]
+   }
+  },
+  {
+   "id": 22962,
+   "url": "https://archive.superhuman.ai/2133326417085505596",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Affleck’s Back",
+   "titlePt": "Affleck está de volta",
+   "summaryPt": "Ben Affleck criticou a Anthropic por sugerir que seus modelos de IA possam ser 'sencientes'. Em sua declaração, ele reforça que máquinas são apenas cálculos de ponto flutuante e álgebra linear — não seres vivos, nem pessoas, relações ou divindades. Para ele, 'vida baseada em silício' é uma contradição em termos. O comentário entra no debate sobre senciência em IA com uma visão pragmática e técnica.",
+   "snippet": "Nervous that AI might be sentient? This Ben Affleck clip will help ease your concerns. It’s safe to say where he stands on the “is AI sentient?” debate.",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "Nervous that AI might be sentient? This Ben Affleck clip will help ease your concerns. It’s safe to say where he stands on the “is AI sentient?” debate.",
+   "kind": "news",
+   "section": "IN THE KNOW",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "anthropic"
+    ],
+    "concept-theme": [
+     "ai-ethics",
+     "responsible-ai",
+     "transparency",
+     "explainability"
+    ],
+    "content-type": [
+     "opinion",
+     "commentary"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "llm-models"
+    ],
+    "topic-technology": [
+     "ai-ethics",
+     "ai-safety",
+     "model-capabilities"
+    ],
+    "trending-emerging": [
+     "ai-governance"
+    ]
+   }
+  },
+  {
+   "id": 22963,
+   "url": "https://archive.superhuman.ai/2133382277115900379",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Painting Pro",
+   "titlePt": "Pintura Pro",
+   "summaryPt": "Uma demonstração viral mostra como o Skydive, da OpenAI, pode ajudar na criação de arte. No vídeo, o usuário aponta a webcam para uma tela em branco e pede que a IA ensine a pintar uma captura de tela. O sistema observa o processo e oferece sugestões de estilos, detalhes e cores. Embora ainda seja incerto se a IA pode criar arte por conta própria, a ferramenta demonstra seu potencial como assistente criativo, auxiliando artistas em tempo real.",
+   "snippet": "Can AI create art? We might never know. But it can certainly help you create art. A viral demo shows how OpenAI’s Skydive can watch you paint and offer advice on styles, details, and colors. See how it works.",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "Can AI create art? We might never know. But it can certainly help you create art. A viral demo shows how OpenAI’s Skydive can watch you paint and offer advice on styles, details, and colors. See how it works.",
+   "kind": "news",
+   "section": "IN THE KNOW",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "content-type": [
+     "demo",
+     "showcase"
+    ],
+    "difficulty": [
+     "all-levels"
+    ],
+    "domain": [
+     "ai-general"
+    ],
+    "topic-technology": [
+     "computer-vision",
+     "image-generation",
+     "generative-ai"
+    ],
+    "trending-emerging": [
+     "computer-use",
+     "vision-language-models",
+     "ai-agents",
+     "multimodal"
+    ]
+   }
+  },
+  {
+   "id": 22964,
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Rethinking Claude",
+   "titlePt": "Repensando o Claude",
+   "summaryPt": "O artigo da Anthropic mostra como as boas práticas do Claude Code mudaram em 2025. Antes, o foco era escrever prompts detalhados e guiar o modelo passo a passo; agora, com modelos mais capazes (como o Opus 5.5), o essencial é configurar um ambiente seguro e verificado para sessões longas e autônomas. Em vez de instruções exageradas no CLAUDE.md, recomenda-se remover regras obsoletas (como “IMPORTANT” ou “sempre use X”) e deixar o modelo entender o contexto pelo próprio código. Ferramentas como /doctor prompt-audit ajudam a identificar o que não é mais necessário. A segunda parte trata da aprovação de comandos: o modo automático (auto mode), que virou padrão, usa um classificador para liberar ações seguras (como rodar testes) e bloquear perigosas (como force push). O artigo compara a eficácia do modo automático com a de humanos em um teste — ele bloqueou 89% dos comandos maliciosos, contra 14% das pessoas. Ainda assim, é preciso revisar regras antigas de permissão (allow rules) e configurar o autoMode com lista de ambientes, ações permitidas e bloqueios rígidos (hard_deny), além de usar deny rules, hooks e verificações de CI para garantir qualidade e segurança sem supervisão constante.",
+   "snippet": "Anthropic says Claude Code’s best practices have shifted significantly this year. Today’s models are so smart that they don’t need ultra-strong prompts. Instead, they need a detailed setup to stay on track while they work. Their new blog article explains more.",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "Anthropic says Claude Code’s best practices have shifted significantly this year. Today’s models are so smart that they don’t need ultra-strong prompts. Instead, they need a detailed setup to stay on track while they work. Their new blog article explains more.",
+   "kind": "news",
+   "section": "IN THE KNOW",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "anthropic",
+     "claude",
+     "claude-opus"
+    ],
+    "concept-theme": [
+     "agentops",
+     "security",
+     "context-engineering",
+     "validation"
+    ],
+    "content-type": [
+     "best-practices"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "llm-models"
+    ],
+    "topic-technology": [
+     "code-models",
+     "ai-agents",
+     "agentic-ai",
+     "model-capabilities",
+     "frontier-models"
+    ],
+    "trending-emerging": [
+     "ai-coding-agents",
+     "agent-orchestration",
+     "multi-agent"
+    ]
+   }
+  },
+  {
+   "id": 22965,
+   "url": "https://www.heylemon.ai/private",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Lemon Private",
+   "titlePt": "Lemon Private: escrita por voz 100% offline no Mac",
+   "summaryPt": "O Lemon Private é um assistente de escrita por voz que roda inteiramente no seu Mac com chip Apple silicon (M1 a M4) e macOS 14 ou superior. Ele permite ditar e-mails, mensagens e prompts diretamente em qualquer aplicativo, apenas segurando uma tecla e falando. Tudo é processado localmente: o áudio, o texto e os metadados nunca saem do dispositivo, funcionando até com o Wi-Fi desligado ou em modo avião. O objetivo é oferecer privacidade total para conteúdos sensíveis, como trabalho de clientes, planos não divulgados, código proprietário e reflexões pessoais. O produto é uma versão 100% local do Lemon, que já existia na nuvem. Enquanto o Lemon tradicional usa modelos de fronteira em servidores na nuvem e requer internet, o Lemon Private mantém o mesmo fluxo de uso (duas teclas, velocidade de cursor) mas executa a fala e a geração de texto no próprio hardware, usando o Neural Engine e a GPU do Mac. A configuração inicial exige uma breve conexão para baixar os modelos, mas depois o app funciona indefinidamente offline. O acesso está sendo liberado em lotes, e o usuário pode excluir a conta a qualquer momento. Recomenda-se pelo menos 16 GB de memória unificada para melhor desempenho.",
+   "snippet": "The AI voice writing assistant that runs completely offline on your Mac to help you write emails and prompts 12x faster than typing.",
+   "issueUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+   "blurb": "The AI voice writing assistant that runs completely offline on your Mac to help you write emails and prompts 12x faster than typing.",
+   "kind": "tool",
+   "section": "PRODUCTIVITY",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "privacy",
+     "data-privacy"
+    ],
+    "content-type": [
+     "product-launch"
+    ],
+    "difficulty": [
+     "beginner"
+    ],
+    "domain": [
+     "local-llm"
+    ],
+    "topic-technology": [
+     "local-inference",
+     "offline-inference",
+     "speech-to-text",
+     "generative-ai",
+     "llm-models",
+     "apple-silicon"
+    ],
+    "trending-emerging": [
+     "local-llm",
+     "on-device-ai"
+    ]
+   }
+  },
+  {
+   "id": 22966,
+   "url": "https://github.com/Vets-Who-Code/ai-era-job-kit",
+   "sourceId": 4,
+   "sourceName": "React Status",
+   "title": "ai-era-job-kit",
+   "titlePt": "Kit de Emprego para a Era da IA",
+   "summaryPt": "O ai-era-job-kit é um conjunto gratuito de ferramentas, focado no portfólio, para conseguir um emprego em engenharia de software na era da IA. A ideia central é que o portfólio é a base; currículo, LinkedIn e GitHub são avaliados contra o mercado e reconstruídos a partir dele. O kit inclui uma cadeia de avaliação com 7 habilidades, 7 agentes, 4 comandos e 12 scripts Python sem dependências externas. Todos os dados de mercado são públicos, sem necessidade de chaves de API, e são buscados ao vivo a cada execução. O projeto segue três leis: medir tudo, nunca listar o que não se pode defender e distribuição supera talento. A instalação é flexível: pode ser usado como plugin do Claude Code, copiado para a configuração do usuário ou integrado a outras ferramentas de IA via instruções Markdown. Requer apenas Python 3.10+ e, opcionalmente, a CLI do GitHub e o pdftotext para ler PDFs. O kit estabelece quatro fontes de verdade: o portfólio (portfolio.json e o Brag Database), o GitHub, o currículo e o LinkedIn, todos sincronizados a partir do portfólio. A cadeia de avaliação é composta por sete etapas: avaliador de currículo, avaliador de LinkedIn, avaliador de GitHub, avaliador de portfólio, avaliador composto, plano de melhoria e reconstrutor de currículo. Cada etapa gera pontuações de 0 a 100, com uma calibração de 10 pontos. O avaliador composto gera duas pontuações: uma para leitura por máquinas (pesos: currículo 40, LinkedIn 35, GitHub 15, portfólio 10) e outra para leitura humana (pesos: portfólio 35, GitHub 30, currículo 20, LinkedIn 15), além de um limite mínimo de 70 para o currículo. O guia rápido mostra como avaliar um currículo em 5 minutos, usando um comando simples que retorna a pontuação, as habilidades com seus níveis (comprovada, aplicada, listada, desatualizada ou inexistente) e correções de formato. Depois, é possível executar a cadeia completa com um único comando, avaliando também LinkedIn, GitHub e portfólio. O kit também oferece um plano de aula para um workshop, com módulos que vão desde a introdução até a negociação de ofertas, incluindo laboratórios práticos para casa. O objetivo é ajudar profissionais a medir e melhorar sua presença profissional de forma transparente e baseada em dados.",
+   "snippet": "Bottom line: a free, portfolio-first toolkit for getting a software engineering job in the AI era. Your portfolio is the base; your resume, LinkedIn and GitHub are scored against the market and rebuilt from it. One scoring chain of 7 skills, 7 agents that use those skills, 4 commands and 12 no-dependency Python scripts. All market data is public, keyless and pulled live on every run. Every number",
+   "issueUrl": "https://master.dev/courses/getting-a-job-v4",
+   "blurb": null,
+   "kind": "tool",
+   "section": null,
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "company-vendor-model": [
+     "anthropic",
+     "claude",
+     "github"
+    ],
+    "concept-theme": [
+     "careers",
+     "hiring-trends"
+    ],
+    "content-type": [
+     "tool-release",
+     "getting-started"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "python",
+     "ai-general"
+    ],
+    "ecosystem-language": [
+     "python",
+     "markdown"
+    ],
+    "topic-technology": [
+     "ai-careers",
+     "ai-adoption",
+     "ai-in-business",
+     "automation",
+     "software-development"
+    ],
+    "trending-emerging": [
+     "ai-agents",
+     "agentic-ai"
+    ]
+   }
+  },
+  {
+   "id": 22967,
+   "url": "https://go.dev/doc/go1.28",
+   "sourceId": 6,
+   "sourceName": "Golang Weekly",
+   "title": "Go 1.28 Release Candidate 1",
+   "titlePt": "Go 1.28 Release Candidate 1",
+   "summaryPt": "O Go 1.28 teve sua primeira versão candidata (RC1) lançada, com previsão de lançamento final para fevereiro de 2027. As notas de versão preliminares destacam builds cerca de 20% mais rápidos, redução de cerca de 20% no tamanho dos arquivos objeto e melhorias no cache de build, especialmente úteis em ambientes restritos ou com muitos agentes em paralelo. Na linguagem, agora é possível omitir o tipo em literais compostos quando ele pode ser inferido pelo contexto, e conversões de inteiros para string foram restringidas a valores com tipo subjacente byte ou rune, ou constantes rune não tipadas. A versão traz também novas APIs SIMD para acelerar operações por vetorização, um novo sync.Counter para contadores muito disputados, um perfil de memória de processo para medir o uso real de RAM e um pool de conexões reescrito no net/http. Na segurança, há avanços na transição para criptografia pós-quântica, com ML-DSA-44 na verificação do sum.golang.org, otimizações para ML-KEM, ML-DSA e SHA-3, e verificação automática de revogação de certificados TLS. Dois experimentos importantes são apresentados: GOEXPERIMENT=vetfiles permite que pacotes publiquem analisadores estáticos executados automaticamente pelo go test, e GOEXPERIMENT=cgobindings permite usar bibliotecas C pré-compiladas sem precisar de toolchain C no build. Há ainda novas análises no go vet, mudanças no formato de dados de exportação de tipos e o novo pacote go/types/exportdata. O resumo das notas completas inclui otimizações para WebAssembly, com um novo port wasip1/wasm32 e suporte experimental a stack switching.",
+   "snippet": "The first release candidate has been released, and the draft release notes now begin with a tour of what's set to land in February. Builds are 'typically about 20% faster', composite literals can drop their type (when Go can infer it), and more.",
+   "issueUrl": "https://golangweekly.com/issues/629",
+   "blurb": "The first release candidate has been released, and the draft release notes now begin with a tour of what's set to land in February. Builds are 'typically about 20% faster', composite literals can drop their type (when Go can infer it), and more.",
+   "kind": "release",
+   "section": null,
+   "date": "2026-12-18",
+   "verifyStatus": "suspect",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "security",
+     "optimization",
+     "concurrency"
+    ],
+    "content-type": [
+     "version-release"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "go",
+     "wasm"
+    ],
+    "topic-technology": [
+     "software-development",
+     "concurrency",
+     "webassembly",
+     "performance-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22968,
+   "url": "https://go.dev/blog/go-256ecc-pqc",
+   "sourceId": 6,
+   "sourceName": "Golang Weekly",
+   "title": "The Go team explains what changed in Go's cryptography",
+   "titlePt": "Equipe do Go detalha mudanças na criptografia da linguagem",
+   "summaryPt": "Após o alerta da NSA recomendando transição imediata para criptografia pós-quântica, a equipe do Go anunciou atualizações importantes nas versões 1.26.12, 1.27.5 e 1.28. O foco é proteger usuários contra ataques do tipo \"coletar agora, descriptografar depois\" (harvest-now-decrypt-later). As principais mudanças incluem verificação dupla de assinaturas no Go Checksum Database (legada Ed25519 e nova ML-DSA-44), preferência por trocas de chaves híbridas pós-quânticas (X25519MLKEM768) no crypto/tls e ajustes nos padrões de curvas elípticas usadas em handshakes TLS 1.3, com opção de restaurar o comportamento anterior via GODEBUG. A atualização também introduz configurações opt-in para políticas mais rígidas: tlskex=pq e tlskex=no256ecc para confidencialidade, e tlsauth=no256ecc e tlsauth=pq para autenticação. No SSH, o pacote golang.org/x/crypto passou a preferir trocas de chaves pós-quânticas (mlkem768x25519-sha256) e suporta chaves compostas ssh-mldsa44-ed25519. Há, porém, custos de desempenho: o handshake TLS pode ficar até 175% mais lento em conexões com servidores não pós-quânticos, o que Filippo Valsorda chamou de \"a maior regressão de performance que já enviamos\". A equipe promete continuar otimizando e monitorando o cenário para facilitar a migração da comunidade.",
+   "snippet": "After the NSA's recent post-quantum advisory, including a TLS handshake slowdown Filippo Valsorda calls 'the largest performance regression we have ever shipped.'",
+   "issueUrl": "https://golangweekly.com/issues/629",
+   "blurb": "After the NSA's recent post-quantum advisory, including a TLS handshake slowdown Filippo Valsorda calls 'the largest performance regression we have ever shipped.'",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "security",
+     "encryption"
+    ],
+    "content-type": [
+     "security-advisory",
+     "version-release"
+    ],
+    "difficulty": [
+     "for-practitioners"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "go"
+    ],
+    "topic-technology": [
+     "encryption",
+     "supply-chain-security",
+     "software-development"
+    ]
+   }
+  },
+  {
+   "id": 22969,
+   "url": "https://talks.antonz.org",
+   "sourceId": 6,
+   "sourceName": "Golang Weekly",
+   "title": "Go Talks",
+   "titlePt": "Go Talks: Catálogo de Palestras",
+   "summaryPt": "Este é um catálogo de palestras de conferências de Go, organizado por Anton Zhiyanov, com foco em talks a partir de 2022. A lista reúne apresentações de eventos como GopherCon EU, GopherCon UK, GoLab, GopherCon Singapore e GopherCon Africa, abordando temas como performance, runtime, concorrência, compiladores, IA/ML, arquitetura, segurança e ferramentas. Cada entrada inclui título, palestrante, duração e, em alguns casos, número de visualizações.",
+   "snippet": "A catalog of Go conference talks put together by Anton Zhiyanov. It focuses on talks from 2022 onward with useful summaries. If you're short of things to watch over the holidays...",
+   "issueUrl": "https://golangweekly.com/issues/629",
+   "blurb": "A catalog of Go conference talks put together by Anton Zhiyanov. It focuses on talks from 2022 onward with useful summaries. If you're short of things to watch over the holidays...",
+   "kind": "tool",
+   "section": "IN BRIEF",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "concurrency",
+     "architecture",
+     "security"
+    ],
+    "content-type": [
+     "conference-talk"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "go"
+    ],
+    "topic-technology": [
+     "software-development",
+     "performance-optimization",
+     "concurrency",
+     "system-design"
+    ]
+   }
+  },
+  {
+   "id": 22970,
+   "url": "https://go.dev/gopls/release/v0.25.0",
+   "sourceId": 6,
+   "sourceName": "Golang Weekly",
+   "title": "gopls 0.25",
+   "titlePt": "gopls 0.25 adiciona ação de mover declarações entre arquivos e pacotes",
+   "summaryPt": "O gopls 0.25, servidor de linguagem oficial de Go, foi lançado com destaque para a nova ação de código interativa “Move declaration” (refactor.move.moveDeclaration), que permite mover declarações de funções, métodos, tipos, variáveis e constantes para outro arquivo, inclusive em um pacote diferente. O recurso move automaticamente símbolos acoplados e dependentes, atualiza referências e imports, e recusa a operação se ela quebrar a compilação (ciclos de importação, conflitos de nome etc.). Também está disponível via linha de comando com o subcomando `gopls move_decl`. Outras mudanças incluem: o analisador `unusedfunc` agora também aponta campos não exportados nunca utilizados; o gopls passou a retornar semantic tokens por padrão quando solicitado; e há novo ajuste `watchedFileDelay` para evitar recomputações excessivas de diagnósticos após rajadas de notificações de arquivos (como em git checkout). A CLI ganhou um novo tipo de argumento posicional, as “target queries”, que permitem referenciar símbolos pelo nome (ex.: `x/a.A`) em vez de arquivo:linha:col, e o comando `gopls references` foi atualizado (com quebra) para usar esse formato. Por fim, as ferramentas MCP agora informam `readOnlyHint`, já que nenhuma modifica o workspace.",
+   "snippet": "Latest release of Go's official language server which adds a refactoring for moving declarations between files and packages, among other minor enhancements.",
+   "issueUrl": "https://golangweekly.com/issues/629",
+   "blurb": "Latest release of Go's official language server which adds a refactoring for moving declarations between files and packages, among other minor enhancements.",
+   "kind": "release",
+   "section": "IN BRIEF",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "static-analysis",
+     "dev-experience",
+     "debugging"
+    ],
+    "content-type": [
+     "tool-release"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "go"
+    ],
+    "topic-technology": [
+     "software-development",
+     "cli-tools"
+    ]
+   }
+  },
+  {
+   "id": 22971,
+   "url": "https://github.com/golang/go/issues/83966",
+   "sourceId": 6,
+   "sourceName": "Golang Weekly",
+   "title": "A generic container/deque package",
+   "titlePt": "Pacote genérico container/deque para Go",
+   "summaryPt": "A proposta sugere adicionar à biblioteca padrão do Go o pacote container/deque, uma fila duplamente terminada (deque) genérica implementada como um ring buffer com capacidade em potências de dois. O objetivo é oferecer uma estrutura de dados única que sirva tanto como fila (FIFO) quanto como pilha (LIFO), com operações O(1) amortizadas em ambas as extremidades, sem as desvantagens de usar slices, container/list ou canais — como realocações frequentes, alocação por elemento ou falta de suporte a indexação. A API proposta é um subconjunto do pacote github.com/gammazero/deque, que já é usado em produção por vários projetos, com ajustes de nomenclatura para seguir as convenções atuais da biblioteca padrão, como All, Backward e DrainFront. O pacote inclui métodos como PushFront/PushBack, PopFront/PopBack, Front/Back, At/Set, iteração com range-over-func, Clear, Grow e SetBaseCap. O zero value já é utilizável, e o deque não é seguro para concorrência. A justificativa responde a discussões anteriores (#27935 e #81370): um deque genérico agora é viável graças aos generics do Go 1.18 e aos iteradores do Go 1.23. O ring buffer reaproveita espaço liberado nas pontas, evita alocações em estado estável e mantém os elementos armazenados de forma contígua, o que é mais eficiente para cache e GC do que uma lista encadeada. Operações no meio (Insert, Remove, Swap) foram omitidas por serem O(n) e fora do escopo central da estrutura.",
+   "snippet": "Has been proposed.",
+   "issueUrl": "https://golangweekly.com/issues/629",
+   "blurb": "Has been proposed.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "api-design",
+     "type-safety",
+     "performance"
+    ],
+    "content-type": [
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "topic-technology": [
+     "software-development",
+     "system-design",
+     "performance-optimization",
+     "concurrency"
+    ]
+   }
+  },
+  {
+   "id": 22972,
+   "url": "https://utcc.utoronto.ca/~cks/space/blog/programming/GoMapsAndEmptyStructElements",
+   "sourceId": 6,
+   "sourceName": "Golang Weekly",
+   "title": "The Memory Cost of map[K]struct{}",
+   "titlePt": "O custo de memória de map[K]struct{}",
+   "summaryPt": "O artigo discute o custo de memória de usar map[K]struct{} em Go, uma prática comum para implementar conjuntos. Embora struct{} seja um tipo vazio, seus elementos não são totalmente gratuitos devido ao padding (alinhamento de memória), o que pode gerar consumo adicional. A novidade é que o Go 1.28 traz melhorias nesse aspecto, reduzindo esse overhead. O texto aborda o impacto desse detalhe na alocação de memória e como a nova versão da linguagem ajuda a mitigar o problema.",
+   "snippet": "Empty struct elements aren't free due to padding, but Go 1.28 improves things.",
+   "issueUrl": "https://golangweekly.com/issues/629",
+   "blurb": "Empty struct elements aren't free due to padding, but Go 1.28 improves things.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "performance",
+     "optimization"
+    ],
+    "content-type": [
+     "deep-dive",
+     "analysis"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "go"
+    ],
+    "topic-technology": [
+     "performance-optimization"
+    ]
+   }
+  },
+  {
+   "id": 22973,
+   "url": "https://depot.dev/blog/optimizing-log-block-worker",
+   "sourceId": 6,
+   "sourceName": "Golang Weekly",
+   "title": "From 13 Minutes to 8 Seconds: Optimizing a Go Log Worker",
+   "titlePt": "De 13 minutos a 8 segundos: otimizando um worker de logs em Go",
+   "summaryPt": "O artigo mostra como um worker de logs em Go, responsável por transformar jornais OTLP compactados no S3 em blocos Parquet ordenados, teve sua latência p99 reduzida de 13,6 minutos para cerca de 8 segundos. A melhoria não veio de algoritmos sofisticados, mas de perfilagem contínua em produção, uso de fuzzing e da remoção de otimizações que pareciam óbvias, mas não ajudavam no cenário real. Entre as principais mudanças estão: substituir o proto.Unmarshal por um scanner baseado em protowire para evitar a explosão de memória causada pela árvore de objetos Go; separar as fases de decodificação e codificação; limitar o buffer de ordenação com spill para disco; paralelizar a codificação Parquet; criar bibliotecas próprias para ler e escrever apenas o necessário; e ajustar o ingestor para agrupar e ordenar jornais por partição, reduzindo drasticamente as requisições ao S3. O texto também destaca que agents de código ajudaram em otimizações locais, mas as decisões de arquitetura que consideram o sistema como um todo ainda vieram de pessoas.",
+   "snippet": "The speedups came from 'a continuous profiler, a fuzzer, and deleting an optimization that looked obvious.'",
+   "issueUrl": "https://golangweekly.com/issues/629",
+   "blurb": "The speedups came from 'a continuous profiler, a fuzzer, and deleting an optimization that looked obvious.'",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "optimization",
+     "latency",
+     "profiling",
+     "parallelism"
+    ],
+    "content-type": [
+     "deep-dive"
+    ],
+    "difficulty": [
+     "advanced"
+    ],
+    "domain": [
+     "backend"
+    ],
+    "ecosystem-language": [
+     "go",
+     "protobuf"
+    ],
+    "framework-library-tool": [
+     "opentelemetry",
+     "aws"
+    ],
+    "topic-technology": [
+     "software-development",
+     "system-design"
+    ]
+   }
+  },
+  {
+   "id": 22974,
+   "url": "https://internals-for-interns.com/posts/analyzers-and-go-vet",
+   "sourceId": 6,
+   "sourceName": "Golang Weekly",
+   "title": "How go vet and Its Analyzers Work",
+   "titlePt": "Como o go vet e seus analisadores funcionam",
+   "summaryPt": "O artigo explica o funcionamento interno do go vet, o analisador estático embutido no ecossistema Go. Ele roda automaticamente antes dos testes e aponta erros que compilam, mas quase sempre são bugs, como argumentos errados em Printf, comparação de função com nil ou conversões string(n) indevidas. O texto é baseado na versão Go 1.27.5 e mostra que o vet não é um monólito: o binário apenas orquestra uma lista de 35 analisadores independentes, definidos em vet.Suite. Cada analisador é um struct analysis.Analyzer, com campos como Name, Doc, Flags e Run. O artigo detalha dois mecanismos de compartilhamento de informação: Requires, que permite que analisadores do mesmo pacote compartilhem resultados (como o inspector usado por quase todos), e FactTypes, que permite que fatos sobre funções e tipos sejam propagados entre pacotes por meio de arquivos vet.out. Um exemplo prático é o analisador printf, que usa fatos para descobrir wrappers de funções como fmt.Printf, como logger.Logf, mesmo quando esses wrappers estão em pacotes importados. Também são apresentados o analisador inspect, que constrói uma slice de eventos para percorrer a árvore sintática de forma eficiente, e o analisador assign, que detecta auto-atribuições inúteis como x = x. A conclusão mostra que a arquitetura baseada em analisadores plugáveis é simples, modular e permite que cada verificação seja pequena e reutilizável.",
+   "snippet": "Some useful background for Go 1.28's experimental package-shipped vet checks.",
+   "issueUrl": "https://golangweekly.com/issues/629",
+   "blurb": "Some useful background for Go 1.28's experimental package-shipped vet checks.",
+   "kind": "news",
+   "section": "IN BRIEF",
+   "date": "2026-12-18",
+   "verifyStatus": "ok",
+   "tags": {
+    "concept-theme": [
+     "static-analysis"
+    ],
+    "content-type": [
+     "explainer"
+    ],
+    "difficulty": [
+     "intermediate"
+    ],
+    "ecosystem-language": [
+     "go"
+    ],
+    "topic-technology": [
+     "software-development"
     ]
    }
   }

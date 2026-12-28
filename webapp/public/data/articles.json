@@ -915356,5 +915356,216 @@
     "automation"
    ]
   }
+ },
+ {
+  "id": 23166,
+  "source_id": 10,
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "title_pt": "Salvaguardas dedicadas de criptoanálise para o Gemini",
+  "summary_pt": "O Google anunciou uma atualização em sua Política de Uso Proibido de IA Generativa para deixar explícito que o Gemini não pode ser usado para reduzir a segurança de esquemas criptográficos amplamente utilizados. A medida foi motivada por avanços recentes em criptoanálise, especialmente com o uso de IA, que aceleram o risco de quebra da criptografia atual, e por um comunicado de dezembro das agências de segurança dos EUA recomendando a migração acelerada para a criptografia pós-quântica. Novas salvaguardas já estão sendo implementadas nos modelos mais recentes do Gemini (atualmente Carbon e Neon) para impedir o uso da ferramenta na quebra de esquemas criptográficos, no enfraquecimento de hipóteses de dificuldade ou na redução de lacunas entre classes de complexidade computacional que possam afetar a criptografia. O Google afirma que tomou cuidado para minimizar o impacto das novas restrições em áreas legítimas. Defensores de segurança cibernética continuarão podendo usar o Gemini para portar código para criptografia pós-quântica, usar bibliotecas criptográficas, fazer revisões de segurança e realizar operações defensivas. Na pesquisa acadêmica, o Gemini seguirá apoiando o estudo educacional de criptografia e criptoanálise, além da geração e verificação de provas matemáticas. A empresa reconhece que salvaguardas podem gerar recusas desnecessárias em casos de duplo uso e afirma que está refinando continuamente esses mecanismos para reduzir falsos positivos, seguindo também o trabalho com defensores por meio do programa Fairwind.",
+  "snippet": "Preventing the use of Gemini for breaking widely used cryptographic schemes Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in cryptanalysis, the field studying attacks on cryptographic schemes, shows that some widespread cryptographic schemes a",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-27",
+  "kind": "tool",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "google",
+    "gemini"
+   ],
+   "concept-theme": [
+    "security",
+    "encryption",
+    "guardrails",
+    "ai-safety"
+   ],
+   "content-type": [
+    "announcement",
+    "news"
+   ],
+   "difficulty": [
+    "for-practitioners"
+   ],
+   "domain": [
+    "llm-models",
+    "ai-general"
+   ],
+   "framework-library-tool": [
+    "gemini"
+   ],
+   "topic-technology": [
+    "ai-safety",
+    "model-safety",
+    "ai-policy",
+    "generative-ai",
+    "ai-ethics"
+   ],
+   "trending-emerging": [
+    "ai-governance"
+   ]
+  }
+ },
+ {
+  "id": 23167,
+  "source_id": 10,
+  "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+  "title": "Pulling Up the Ladder, Locking Down the Future",
+  "title_pt": "Puxando a escada, trancando o futuro",
+  "summary_pt": "O autor parte da visão da tecnologia como um equalizador: por muito tempo, qualquer pessoa com dedicação e tempo podia estudar, replicar e competir usando as mesmas ferramentas básicas das grandes empresas. Com os LLMs, essa sensação de empoderamento ficou ainda mais forte, mas agora gigantes como Anthropic e OpenAI estão impondo limites cada vez maiores sobre o que usuários comuns podem fazer — sob o argumento de segurança. Ele cita aberturas de bloqueio, como impedir agentes de acessarem a Amazon sem explicação, proibir que modelos ajudem a criar outros modelos ou impedir que os usuários encontrem e corrijam bugs no próprio código. Para o autor, as restrições ao \"pré-treinamento\" e o controle de acesso aos modelos mais avançados são uma jogada anticompetitiva: as empresas estão puxando a escada depois de subir, criando um abismo ainda maior entre quem tem recursos e quem não tem. Ele aponta que já existem programas especiais para parceiros \"confiáveis\" acessarem versões menos limitadas dos modelos, o que indica um futuro em que recursos poderosos ficam atrás de paywalls ou restritos a poucos. Isso, na visão dele, abre caminho para captura regulatória e para uma vigilância e controle ainda maiores, onde governos poderiam distorcer verdades e perseguir dissidentes. O texto também conecta esse movimento a um padrão mais amplo de controle da computação: do chip Fritz que limita cópias às lojas de aplicativos que decidem o que roda, agora os LLMs decidiram o que se pode aprender ou criar. Como exemplo, o autor menciona as câmeras da rede Flock, que sob o pretexto de segurança vigiam cidadãos e já foram abusadas centenas de vezes. Para ele, uma sociedade sem crimes é uma ilusão perigosa, e o progresso sempre veio da desobediência. A saída, conclui, são os modelos abertos — e é por isso que ele espera que as restrições contra eles fracassem.",
+  "snippet": "Technology, to me at least, has always been a sort of equalizer. I’ve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny Facebook clone back in high school just to see how it worked and I remember a friend asking me “how do you know how to do this?” and I told them “I don’t, but Facebook is doing it so it’s possible”. While",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-27",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "anthropic",
+    "openai"
+   ],
+   "concept-theme": [
+    "ai-ethics",
+    "guardrails",
+    "ai-safety",
+    "open-source"
+   ],
+   "content-type": [
+    "opinion",
+    "commentary"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "llm-models"
+   ],
+   "topic-technology": [
+    "llm-models",
+    "ai-agents",
+    "ai-safety",
+    "ai-policy",
+    "frontier-models",
+    "ai-ethics"
+   ],
+   "trending-emerging": [
+    "ai-governance",
+    "ai-agents",
+    "frontier-models",
+    "open-weights"
+   ]
+  }
+ },
+ {
+  "id": 23168,
+  "source_id": 10,
+  "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+  "title": "25 Things AI won’t do in 2027",
+  "title_pt": "25 coisas que a IA não fará em 2027",
+  "summary_pt": "O autor faz uma lista provocadora de 25 tarefas que, segundo ele, a inteligência artificial não será capaz de realizar até 2027. Entre elas estão resolver grandes debates históricos, como as causas da Revolução Industrial ou da Grande Depressão, e realizar atividades físicas complexas, como pescar em um barco, jogar bridge ou cuidar de pacientes dependentes. Também inclui funções práticas como organizar festas, reformar banheiros e dar consultoria para pequenos negócios. A lista ainda menciona desafios em áreas como medicina — curar doenças como esquizofrenia e Parkinson —, persuasão de pessoas em situações delicadas e a capacidade de fazer políticos chegarem a acordos em temas polêmicos. O autor aposta que pouquíssimas dessas previsões serão refutadas e critica o discurso exagerado sobre a proximidade da singularidade, concluindo que quem acredita nisso está fora da realidade.",
+  "snippet": "Sorry, but I don’t care about the Riemann hypothesis. And I don’t think it cares about me. What would impress me would be if AI comes up with a proposal that helps end the major league baseball lockout. I predict it won’t. Here are some more predictions of things AI won’t do in 2027. Write the definitive research paper that settles what caused: The industrial revolution in Britain The Great Dep",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-26",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "content-type": [
+    "opinion",
+    "hot-take"
+   ],
+   "difficulty": [
+    "all-levels"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "agi",
+    "robotics"
+   ]
+  }
+ },
+ {
+  "id": 23169,
+  "source_id": 10,
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "title": "Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity",
+  "title_pt": "Chips de IA da Nvidia consomem parcela crescente da capacidade EUV mundial",
+  "summary_pt": "O gráfico do artigo mostra a estimativa da parcela da capacidade mundial de litografia EUV (ultravioleta extremo) necessária para fabricar os chips de IA da Nvidia, trimestre a trimestre, de 2023 até meados de 2027. Os dados são divididos entre os dies lógicos e a memória de alta largura de banda (HBM), e cada barra representa a média estimada de exposições de wafers da Nvidia dividida pelo ponto médio da capacidade mundial de EUV. As barras de erro indicam o intervalo de 5% a 95% da estimativa, combinando incertezas nas exposições e na capacidade global. A análise parte do pressuposto de que as exposições ocorrem dois trimestres antes da venda dos chips, ou seja, a partir do segundo trimestre de 2026 os dados dependem parcialmente de previsões de vendas. Uma exposição equivale a um wafer passando uma vez pelo scanner EUV, e o total inclui também exposições de dies defeituosos ou repetições de processo. A conclusão principal é que a produção dos chips de IA da Nvidia está ocupando uma fatia cada vez maior da capacidade EUV do mundo, refletindo a crescente demanda por esses componentes.",
+  "snippet": "The chart shows the estimated share of the world’s EUV lithography capacity that was needed to make Nvidia’s flagship AI chips, by the quarter in which their wafers were exposed, from 2023 to mid-2027, split into the chips’ logic dies and their high-bandwidth memory (HBM). Each bar is our mean estimate of the exposures for Nvidia’s chips in that quarter, divided by the midpoint of our low and high",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-12-22",
+  "kind": "news",
+  "section": null,
+  "verify_status": "ok",
+  "verify_notes": null,
+  "tags": {
+   "company-vendor-model": [
+    "nvidia"
+   ],
+   "content-type": [
+    "analysis",
+    "deep-dive"
+   ],
+   "difficulty": [
+    "advanced"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-chips",
+    "gpu"
+   ],
+   "trending-emerging": [
+    "gpu-economics"
+   ]
+  }
+ },
+ {
+  "id": 23170,
+  "source_id": 10,
+  "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+  "title": "US AI Compute to More Than Quintuple by 2028",
+  "title_pt": "Computação de IA nos EUA deve quintuplicar até 2028",
+  "summary_pt": "O artigo destaca a projeção de que a capacidade de computação voltada para inteligência artificial nos Estados Unidos deve mais do que quintuplicar até 2028. A estimativa, apresentada pela Apollo Global Management, aponta um crescimento acelerado da infraestrutura de IA, impulsionado por investimentos em data centers, chips especializados e demanda crescente por processamento. Esse aumento expressivo reflete a corrida das grandes empresas de tecnologia por mais poder computacional para treinar e operar modelos de IA cada vez maiores. A expectativa é que o setor continue atraindo capital e recursos, embora a análise ressalte que projeções futuras estão sujeitas a riscos e incertezas do mercado.",
+  "snippet": "This presentation may not be distributed, transmitted or otherwise communicated to others in whole or in part without the express consent of Apollo Global Management, Inc. (together with its subsidiaries, “Apollo”). Apollo makes no representation or warranty, expressed or implied, with respect to the accuracy, reasonableness, or completeness of any of the statements made during this presentation,",
+  "issue_url": "https://llmnews.ai",
+  "blurb": null,
+  "date_iso": "2026-09-10",
+  "kind": "news",
+  "section": null,
+  "verify_status": "junk",
+  "verify_notes": "Conteúdo contém apenas aviso legal/disclaimer, sem o texto do artigo; Título não corresponde ao conteúdo capturado",
+  "tags": {
+   "content-type": [
+    "analysis"
+   ],
+   "difficulty": [
+    "for-leaders"
+   ],
+   "domain": [
+    "ai-general"
+   ],
+   "topic-technology": [
+    "ai-infrastructure",
+    "ai-hardware",
+    "gpu",
+    "ai-accelerators"
+   ],
+   "trending-emerging": [
+    "ai-data-centers",
+    "gpu-economics"
+   ]
+  }
  }
 ]

@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T08:07:07.218Z",
+ "generatedAt": "2027-01-01T08:02:30.305Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 22909,
+  "articles": 22925,
   "summaries": 22909,
   "classified": 22909,
   "byKind": {
    "news": 13724,
    "tool": 5178,
    "release": 3348,
-   "unknown": 659
+   "unknown": 675
   }
  },
  "dates": {
   "min": "2022-10-06",
-  "max": "2026-12-30"
+  "max": "2026-12-31"
  },
  "sources": [
   {
@@ -27,7 +27,7 @@
   {
    "id": 9,
    "name": "Superhuman",
-   "count": 5383
+   "count": 5391
   },
   {
    "id": 8,
@@ -42,7 +42,7 @@
   {
    "id": 10,
    "name": "llmnews.ai",
-   "count": 1765
+   "count": 1772
   },
   {
    "id": 3,
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 454
+   "count": 455
   },
   {
    "id": 11,
@@ -923964,6 +923964,278 @@
      "software-development"
     ]
    }
+  },
+  {
+   "id": 23252,
+   "url": "https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "The Rundown's 2026 year in review",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 5,882 new readers. We’ve spent all week looking back at AI’s unrelenting year of news and advances. For our last send of 2026, we’re turning the camera around, both on us and on you. Thank you to the millions in our community who read, built, and shared with us all year, helping us build The Rundown into what it is today. We’ll see you in 2027! I",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-31",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23253,
+   "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/are-companies-benefiting-from-ai-adoption",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Are companies benefiting from AI adoption?",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Successful long-term investing requires identifying which companies are gaining a durable competitive advantage AI adoption and monetization are distinct concepts, with only adoption happening at scale in Corporate America. Roughly two-thirds of S&P 500 companies discuss AI on earnings calls, but only 17% have offered specific evidence from its usage, and just 2% have quantified its",
+   "issueUrl": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-10-16",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23254,
+   "url": "https://archive.superhuman.ai/2138184689110405281",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Qwen (@Alibaba_Qwen) on X",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! It supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution. Main upgrades: - Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.",
+   "issueUrl": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-10-16",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23255,
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence",
+   "issueUrl": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-30",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23256,
+   "url": "https://www.arageek.com/en/anthropic-reportedly-foiled-hacking-attempts-similar-to-the-google-gemini-breach",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Anthropic reportedly foiled hacking attempts similar to the Google Gemini breach",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Anthropic reportedly detected and kept out attackers trying to break into its systems Its source code, models, model weights and customer data were reportedly not affected An attacker copied code from two Gemini 4 models at Google between 24 and 25 December Alphabet reported the breach to the SEC as a material cybersecurity incident It is not known whether the same attacker targeted both companies",
+   "issueUrl": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-30",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23257,
+   "url": "https://www.instagram.com/p/DhitTQMna3b",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "AI / Tech on Instagram: \"Someone used GPT-6.3 Astra to recreate a song carved into marble nearly 2,000 years ago. 🎶\n\nKnown as the Seikilos Epitaph, it’s widely considered the oldest surviving complete musical composition in the world, with both its lyrics and musical notation preserved.\n\nThe message behind the song is surprisingly timeless. Enjoy life while you can, because time waits for no one.\n\nWhich song from today would you want people to hear 2,000 years from now? 👀\n\nFollow @chatgptricks for more AI news, tools and tricks.\n\n#chatgpt #openai #artificialintelligence #music\"",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Someone used GPT-6.3 Astra to recreate a song carved into marble nearly 2,000 years ago. 🎶 Known as the Seikilos Epitaph, it’s widely considered the oldest surviving complete musical composition in the world, with both its lyrics and musical notation preserved. The message behind the song is surprisingly timeless. Enjoy life while you can, because time waits for no one. Which song from today would",
+   "issueUrl": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-10-16",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23258,
+   "url": "https://agentfirst.ai/?shad=1",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "AgentFirst: Is your business agent-first?",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "More and more customers will be using AI agents to find, evaluate and buy products. To drive growth, you need to be agent-first. Get a free, detailed report with a grade from 0-100 and tips on being more agent-first. hubspot.comSample report 79/100 Better than 91% Findability24/25 Legibility28/30 Chatability6/10 Convertability21/35 Full report → How it works AgentFirst analyzes your site and",
+   "issueUrl": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-10-16",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23259,
+   "url": "https://archive.superhuman.ai/2138338069463912780",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "Elon Musk (@elonmusk) on X",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication. Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant. I was the one who briefly cut Anthropi",
+   "issueUrl": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-10-16",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23260,
+   "url": "https://river.ai/river-1-base",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Training a 50×-Sparse Model at 57% MFU Making frontier open-weight models practical comes down to two numbers that multiply together during pretraining: Sample Efficiency Learning more per token Dense and moderately sparse models usually need 30+ trillion tokens to reach frontier coding and reasoning quality. Scaling total parameter",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-31",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23261,
+   "url": "https://awfulaitools.com/blog",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "Most frontier labs are tracking you, and you cannot stop them · Awful AI Tools",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Austin Theriault / U.S. only / 31 December 2026 TL;DR The AI labs are feudal landlords looking to keep you dispossessed. Even after we opted out of analytics, Codex CLI and Claude Code still included stable IDs in prompts. Google's Antigravity IDE kept a machine ID on events marked as redacted. Two versions of Cursor could also track your usage of Claude Code and Codex. There have been a",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-09-10",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23262,
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "Sri Lankan ‘academy’ trains hundreds to flood Britain with AI hate",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Geeth Sooriyapura, in a photograph shared on his social media accounts. Hundreds of people are paying a Sri Lankan influencer to learn how to profit from racist AI-generated videos aimed at British Facebook users, an investigation by The Times has found, more than a year after Meta said it had removed pages linked to his network. Nearly 300 people were logged on to an online class run by Geeth S",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-09-10",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23263,
+   "url": "https://github.com/pgmesa/raxis",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "GitHub - pgmesa/raxis: A readable re-implementation of PyTorch's core (ATen tensors + autograd) in C++20 with Python bindings, aiming at PyTorch-level performance.",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "PyTorch's core, reforged one axis at a time. Raxis is a from-scratch re-implementation of the core of PyTorch, the ATen tensor library and the autograd engine, in C++20 with Python bindings. It is distilled from the PyTorch source: it keeps the techniques that make ATen fast (TensorIterator, vectorized kernels with runtime CPU dispatch, BLAS/MKL) without the breadth and indirection t",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-09-10",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23264,
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History — and It Still Wants to Go Public.",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Number That Matters: $13.5 Billion OpenAI lost $13.5 billion at the operating level in a single quarter. A Dec. 28 Financial Times report put the third-quarter operating loss at that figure, including stock-based compensation. It is larger than all of the operating losses Anthropic (NASDAQ:ANT) has recorded since it was founded in 2021. One quarter of OpenAI’s spending exceeded Anthropic’s entire",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-30",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23265,
+   "url": "https://arcade.superhuman.ai/?g=hunt",
+   "sourceId": 9,
+   "sourceName": "Superhuman",
+   "title": "The Hunt · Superhuman Arcade",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Superhuman ArcadeSee all games0 day hunt streak Business · Marketing Follow the trail, solve the mystery Dive into the archive →No new The Hunt today. A fresh one drops soon. Every past edition is ready to replay. Step 1Search the grid There’s no word list. Real words are hidden in the letters — across, down or diagonally, always reading forwards — along with a handful of decoys. Step 2Follow",
+   "issueUrl": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-10-16",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23266,
+   "url": "https://alexalejandre.com/interviews/doug-moen",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "Open Source is Not Enough: Doug Moen on Curv and STEPS",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Dec 2026 - Alex AlejandreDoug Moen can freely read and modify his computer’s source code, yet doesn’t feel in control. What good is open source access to millions of lines of source code if no single person can comprehend them? Inspired by Ted Nelson’s Computer Lib and Alan Kay’s STEPS, he imagines a computer small enough to understand, where you can inspect and modify the source of anything on yo",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-22",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23267,
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Picture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop, you turn off every privacy control available: you disable all model-training permissions in your account settings, and you write [analytics] enabled = false in ~/.codex/config.toml to disable local telemetry. Then you send a single word in the chat window: hi. You do not ask the assistant to re",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-31",
+   "verifyStatus": null,
+   "tags": {}
   }
  ]
 }

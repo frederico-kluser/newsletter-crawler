@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T08:02:30.305Z",
+ "generatedAt": "2027-01-02T08:02:13.168Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 22925,
+  "articles": 22930,
   "summaries": 22909,
   "classified": 22909,
   "byKind": {
    "news": 13724,
    "tool": 5178,
    "release": 3348,
-   "unknown": 675
+   "unknown": 680
   }
  },
  "dates": {
   "min": "2022-10-06",
-  "max": "2026-12-31"
+  "max": "2027-01-01"
  },
  "sources": [
   {
@@ -42,7 +42,7 @@
   {
    "id": 10,
    "name": "llmnews.ai",
-   "count": 1772
+   "count": 1775
   },
   {
    "id": 3,
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 455
+   "count": 457
   },
   {
    "id": 11,
@@ -924234,6 +924234,91 @@
    "kind": null,
    "section": null,
    "date": "2026-12-31",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23268,
+   "url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "The Rundown’s 2027 AI predictions",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Happy New Year, AI enthusiasts, and welcome to our 5,796 new readers. On Wednesday, we graded our 2026 AI predictions, and now it’s time to put our 2027 picks on the record. This year’s batch includes AI curing a major disease, a robot takeover (hopefully the consumer kind), and a make-or-break moment for a legacy creative giant. Anthropic, meanwhile, is starting 2027 with a trust problem. Two s",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2027-01-01",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23269,
+   "url": "https://www.therundown.ai/articles/robotics-wild-2026-in-7-stories",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Robotics' wild 2026, in 7 stories",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, robotics enthusiasts. In 2026, China’s Unitree was briefly worth $66B, Figure built its 1,000th humanoid, and Tesla retooled its Model S line to build Optimus. Meanwhile, the robots putting in the hours were driving cabs, assisting surgeons, and hauling supplies to the front lines in Ukraine. Here are the seven stories that defined a truly wild year in robotics. In today’s robotic",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-31",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23270,
+   "url": "https://arxiv.org/abs/2612.49265",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "View PDF HTML (experimental) Abstract:Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that rea",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-09-10",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23271,
+   "url": "https://microsoft.github.io/TRELLIS.3",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "A Unified 3D Generation Model for the Agent Era",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Composing 3D Workflows with Agents An agent inspects the current geometry, decides what to change, and invokes TRELLIS.3 to generate or modify the selected region. Each result becomes the starting point for the next operation. Flexible Conditioning Interface Start with the same image. Add clay renders, close-ups, or other views to see how each changes the shape",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-09-10",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 23272,
+   "url": "https://opengamemaster.com",
+   "sourceId": 10,
+   "sourceName": "llmnews.ai",
+   "title": "Open Game Master - AI Game Master for D&D 5e, on your machine",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "AI Game Master · D&D 5e · Runs on your machine Multiplayer D&D 5e campaigns run by an AI Game Master, or by a human one. The AI tells the story and the app enforces the rules, so play stays fair, consistent and accurate. Bring a local model, an API key, or the ChatGPT or Grok subscription you already pay for. Free & open source · MIT licensed · system requirements",
+   "issueUrl": "https://llmnews.ai",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-09-10",
    "verifyStatus": null,
    "tags": {}
   }
